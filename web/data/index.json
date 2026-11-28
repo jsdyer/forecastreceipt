@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-28T14:25:42Z",
+ "checked": "2026-11-28T19:57:44Z",
  "stations": {
   "langley": {
    "name": "Langley Regional",
@@ -438,9 +438,23 @@
    "capture": "2026-11-28T14:25:40Z",
    "count": 40,
    "path": "receipts/2026-11/20261128T12-langley-noaa-gfs.json"
+  },
+  {
+   "station": "halifax",
+   "provider": "noaa-gfs",
+   "capture": "2026-11-28T19:57:44Z",
+   "count": 40,
+   "path": "receipts/2026-11/20261128T18-halifax-noaa-gfs.json"
+  },
+  {
+   "station": "langley",
+   "provider": "noaa-gfs",
+   "capture": "2026-11-28T19:57:42Z",
+   "count": 40,
+   "path": "receipts/2026-11/20261128T18-langley-noaa-gfs.json"
   }
  ],
  "first_capture": "2026-11-19T04:43:08Z",
- "last_capture": "2026-11-28T14:25:42Z",
- "forecast_points": 2320
+ "last_capture": "2026-11-28T19:57:44Z",
+ "forecast_points": 2400
 }

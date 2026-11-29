@@ -3,7 +3,7 @@
   "month": "2026-11",
   "day": 1,
   "period": "Afternoon",
-  "eligible": 52,
+  "eligible": 60,
   "matched": 52,
   "sum_error": -63.8,
   "sum_absolute": 75.0,
@@ -95,7 +95,7 @@
   "month": "2026-11",
   "day": 2,
   "period": "Afternoon",
-  "eligible": 44,
+  "eligible": 52,
   "matched": 44,
   "sum_error": -62.8,
   "sum_absolute": 68.8,
@@ -187,7 +187,7 @@
   "month": "2026-11",
   "day": 3,
   "period": "Afternoon",
-  "eligible": 36,
+  "eligible": 44,
   "matched": 36,
   "sum_error": -58.5,
   "sum_absolute": 59.7,
@@ -279,7 +279,7 @@
   "month": "2026-11",
   "day": 4,
   "period": "Afternoon",
-  "eligible": 28,
+  "eligible": 36,
   "matched": 28,
   "sum_error": -53.8,
   "sum_absolute": 54.6,
@@ -371,7 +371,7 @@
   "month": "2026-11",
   "day": 5,
   "period": "Afternoon",
-  "eligible": 21,
+  "eligible": 28,
   "matched": 21,
   "sum_error": -50.9,
   "sum_absolute": 54.3,
@@ -462,6 +462,29 @@
  {
   "month": "2026-12",
   "day": 3,
+  "period": "Afternoon",
+  "eligible": 0,
+  "matched": 0,
+  "sum_error": 0,
+  "sum_absolute": 0,
+  "largest_revision": {
+   "valid": "2026-12-01T21:00:00Z",
+   "change": 0.3,
+   "before": {
+    "capture": "2026-11-28T19:57:42Z",
+    "forecast": 6.8,
+    "path": "receipts/2026-11/20261128T18-langley-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-11-29T02:21:49Z",
+    "forecast": 7.1,
+    "path": "receipts/2026-11/20261129T00-langley-noaa-gfs.json"
+   }
+  }
+ },
+ {
+  "month": "2026-12",
+  "day": 3,
   "period": "Morning",
   "eligible": 0,
   "matched": 0,
@@ -492,16 +515,16 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2026-12-01T12:00:00Z",
-   "change": -0.4,
+   "change": 0.4,
    "before": {
-    "capture": "2026-11-28T14:25:40Z",
-    "forecast": 7.4,
-    "path": "receipts/2026-11/20261128T12-langley-noaa-gfs.json"
-   },
-   "after": {
     "capture": "2026-11-28T19:57:42Z",
     "forecast": 7.0,
     "path": "receipts/2026-11/20261128T18-langley-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-11-29T02:21:49Z",
+    "forecast": 7.4,
+    "path": "receipts/2026-11/20261129T00-langley-noaa-gfs.json"
    }
   }
  },

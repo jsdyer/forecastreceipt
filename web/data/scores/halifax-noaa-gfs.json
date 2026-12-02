@@ -463,22 +463,22 @@
   "month": "2026-12",
   "day": 1,
   "period": "Afternoon",
-  "eligible": 8,
+  "eligible": 12,
   "matched": 8,
   "sum_error": -6.2,
   "sum_absolute": 6.2,
   "largest_revision": {
-   "valid": "2026-12-01T18:00:00Z",
-   "change": 0.3,
+   "valid": "2026-12-03T18:00:00Z",
+   "change": -0.4,
    "before": {
-    "capture": "2026-12-01T01:56:20Z",
-    "forecast": 2.7,
-    "path": "receipts/2026-12/20261201T00-halifax-noaa-gfs.json"
+    "capture": "2026-12-02T14:29:52Z",
+    "forecast": 6.4,
+    "path": "receipts/2026-12/20261202T12-halifax-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-01T08:26:45Z",
-    "forecast": 3.0,
-    "path": "receipts/2026-12/20261201T06-halifax-noaa-gfs.json"
+    "capture": "2026-12-02T20:30:27Z",
+    "forecast": 6.0,
+    "path": "receipts/2026-12/20261202T18-halifax-noaa-gfs.json"
    }
   }
  },
@@ -509,22 +509,22 @@
   "month": "2026-12",
   "day": 1,
   "period": "Morning",
-  "eligible": 12,
+  "eligible": 16,
   "matched": 8,
   "sum_error": -9.7,
   "sum_absolute": 9.7,
   "largest_revision": {
-   "valid": "2026-12-02T12:00:00Z",
-   "change": -0.3,
+   "valid": "2026-12-03T15:00:00Z",
+   "change": -0.4,
    "before": {
-    "capture": "2026-12-01T20:26:14Z",
-    "forecast": -2.7,
-    "path": "receipts/2026-12/20261201T18-halifax-noaa-gfs.json"
+    "capture": "2026-12-02T14:29:52Z",
+    "forecast": 5.0,
+    "path": "receipts/2026-12/20261202T12-halifax-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-02T02:15:30Z",
-    "forecast": -3.0,
-    "path": "receipts/2026-12/20261202T00-halifax-noaa-gfs.json"
+    "capture": "2026-12-02T20:30:27Z",
+    "forecast": 4.6,
+    "path": "receipts/2026-12/20261202T18-halifax-noaa-gfs.json"
    }
   }
  },
@@ -555,7 +555,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Afternoon",
-  "eligible": 8,
+  "eligible": 12,
   "matched": 8,
   "sum_error": -5.9,
   "sum_absolute": 5.9,
@@ -601,7 +601,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Morning",
-  "eligible": 12,
+  "eligible": 16,
   "matched": 8,
   "sum_error": -7.6,
   "sum_absolute": 7.6,
@@ -647,7 +647,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Afternoon",
-  "eligible": 8,
+  "eligible": 12,
   "matched": 8,
   "sum_error": -3.7,
   "sum_absolute": 3.7,
@@ -693,7 +693,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Morning",
-  "eligible": 12,
+  "eligible": 16,
   "matched": 8,
   "sum_error": -3.2,
   "sum_absolute": 3.4,
@@ -739,7 +739,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Afternoon",
-  "eligible": 8,
+  "eligible": 12,
   "matched": 8,
   "sum_error": -4.2,
   "sum_absolute": 4.2,
@@ -785,7 +785,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Morning",
-  "eligible": 12,
+  "eligible": 16,
   "matched": 8,
   "sum_error": -6.6,
   "sum_absolute": 6.6,
@@ -831,7 +831,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Afternoon",
-  "eligible": 8,
+  "eligible": 12,
   "matched": 8,
   "sum_error": -7.8,
   "sum_absolute": 7.8,
@@ -877,7 +877,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Morning",
-  "eligible": 12,
+  "eligible": 16,
   "matched": 8,
   "sum_error": -10.2,
   "sum_absolute": 10.2,

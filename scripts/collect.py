@@ -12,9 +12,22 @@ from score import scores
 
 DATA = Path(__file__).resolve().parents[1] / "web/data"
 UTC = timezone.utc
+# These records begin after the 2026 changes in BC, AB and NT. Explicit
+# year-round offsets also work on browsers and runners with older time rules.
 STATIONS = {
-    "langley": dict(name="Langley Regional", climate_id="1104570", lat=49.100833, lon=-122.630833, zone="America/Vancouver"),
-    "halifax": dict(name="Halifax Stanfield", climate_id="8202251", lat=44.881111, lon=-63.508611, zone="America/Halifax"),
+    "langley": dict(name="Langley Regional, BC", climate_id="1104570", lat=49.100833, lon=-122.630833, zone="Etc/GMT+7"),
+    "halifax": dict(name="Halifax Stanfield, NS", climate_id="8202251", lat=44.881111, lon=-63.508611, zone="America/Halifax"),
+    "calgary": dict(name="Calgary International, AB", climate_id="3031092", lat=51.122500, lon=-114.013333, zone="Etc/GMT+6"),
+    "regina": dict(name="Regina International, SK", climate_id="4016566", lat=50.432222, lon=-104.666111, zone="America/Regina"),
+    "winnipeg": dict(name="Winnipeg International, MB", climate_id="5023227", lat=49.910000, lon=-97.240000, zone="America/Winnipeg"),
+    "toronto": dict(name="Toronto Pearson, ON", climate_id="6158731", lat=43.676667, lon=-79.630556, zone="America/Toronto"),
+    "montreal": dict(name="Montréal–Trudeau, QC", climate_id="7025251", lat=45.470556, lon=-73.740833, zone="America/Toronto"),
+    "moncton": dict(name="Greater Moncton, NB", climate_id="8103201", lat=46.112222, lon=-64.678611, zone="America/Moncton"),
+    "charlottetown": dict(name="Charlottetown, PE", climate_id="8300301", lat=46.289167, lon=-63.119167, zone="America/Halifax"),
+    "stjohns": dict(name="St. John’s International, NL", climate_id="8403505", lat=47.618611, lon=-52.752500, zone="America/St_Johns"),
+    "whitehorse": dict(name="Whitehorse, YT", climate_id="2101303", lat=60.709444, lon=-135.067222, zone="America/Whitehorse"),
+    "yellowknife": dict(name="Yellowknife, NT", climate_id="2204101", lat=62.463056, lon=-114.440278, zone="Etc/GMT+6"),
+    "iqaluit": dict(name="Iqaluit, NU", climate_id="2402596", lat=63.756667, lon=-68.556111, zone="America/Iqaluit"),
 }
 GFS = "noaa-gfs"
 OWM = "openweather"

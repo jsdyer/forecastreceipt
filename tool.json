@@ -1,7 +1,7 @@
 {
   "id": "forecastreceipt",
   "title": "Forecast Receipt",
-  "description": "Follow one weather hour at Langley or Halifax from its first saved temperature forecast through later revisions to the airport reading.",
+  "description": "How close was the forecast? Pick an airport in any Canadian province or territory and compare saved temperature forecasts with the actual reading.",
   "category": "places",
   "tags": [
     "weather",
@@ -16,7 +16,7 @@
   "access": "browser",
   "data_info": {
     "mode": "snapshot",
-    "detail": "Six-hourly forecast receipts are matched to hourly temperatures from Environment and Climate Change Canada at two airports.",
+    "detail": "One airport per province and territory. Forecasts are saved every six hours and matched to hourly Environment and Climate Change Canada readings. Start dates vary by airport and source.",
     "cadence": "Every 6 hours",
     "probes": [
       {

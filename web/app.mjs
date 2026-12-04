@@ -125,6 +125,7 @@ async function changeSeries() {
   const mine = ++selection; ++version; ++hourRequest;
   el('hour-panel').hidden = true;
   const station = el('station').value, provider = el('provider').value;
+  text('history-start', '');
   text('example', 'Reading the selected airport’s forecasts…');
   el('example-link').hidden = true;
   el('example-link').onclick = null;
@@ -145,9 +146,11 @@ async function changeSeries() {
     const measured = Object.entries(observed).filter(([,o])=> Number.isFinite(o[0]) && !o[1]).sort(([a],[b])=>b.localeCompare(a));
     const last = measured[0];
     const st = catalog.stations[station];
-    text('availability', `${receipts.length} saved ${receipts.length === 1 ? 'receipt' : 'receipts'}. ${state[provider]} ` +
-      (receipts.length ? 'First capture ' + utc(receipts.at(-1).capture) + '.' : ''));
-    text('station-note', `ECCC climate ID ${st.climate_id} · ${st.zone}. ` +
+    text('history-start', receipts.length
+      ? `First saved forecast here from ${catalog.providers[provider]} · ${utc(receipts.at(-1).capture)}`
+      : 'History starts with the first saved forecast for this airport and source.');
+    text('availability', `${receipts.length} saved ${receipts.length === 1 ? 'receipt' : 'receipts'}. ${state[provider]}`);
+    text('station-note', `ECCC climate ID ${st.climate_id} · ${st.zone.replace('Etc/GMT+', 'UTC−')}. ` +
       (last ? `Latest saved station reading: ${temp(last[1][0])} at ${utc(last[0])}. ` : 'No station readings available. ') +
       (state.observed === 'Retrieved' ? '' : state.observed));
     const example = cells.map(cell => cell.largest_revision)
@@ -193,7 +196,15 @@ async function start() {
       el('provider').value = initial.provider;
     }
     text('status', `Archive checked ${utc(catalog.checked)} · Captures scheduled every six hours.`);
-    for (const id of ['station','provider']) el(id).addEventListener('change', changeSeries);
+    el('station').addEventListener('change', () => {
+      // A newly added airport can have receipts for only one provider so far.
+      const available = catalog.receipts.filter(r => r.station === el('station').value);
+      if (available.length && !available.some(r => r.provider === el('provider').value)) {
+        el('provider').value = available[0].provider;
+      }
+      changeSeries();
+    });
+    el('provider').addEventListener('change', changeSeries);
     for (const id of ['month','day','period']) el(id).addEventListener('change', () => { if (series) metrics(); });
     el('receipt').addEventListener('change', () => receipt());
     el('valid-hour').addEventListener('change', showHour);

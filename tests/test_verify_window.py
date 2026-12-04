@@ -5,13 +5,13 @@ from pathlib import Path
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from collect import DATA, GFS, OWM, parse, load
+from collect import DATA, GFS, OWM, STATIONS, parse, load
 from verify_window import verify
 
 
 class Monitoring(unittest.TestCase):
     def setUp(self):
-        self.slot = parse("2026-11-22T06:00:00Z")
+        self.slot = parse("2026-12-04T12:00:00Z")
         self.index = load(DATA / "index.json")
 
     def read(self, path):
@@ -19,6 +19,13 @@ class Monitoring(unittest.TestCase):
 
     def test_existing_receipts_satisfy_repeat_run(self):
         verify(self.slot, [GFS], self.read)
+
+    def test_every_jurisdiction_required(self):
+        self.assertEqual({s["name"].split(", ")[-1] for s in STATIONS.values()},
+                         set("AB BC MB NB NL NS NT NU ON PE QC SK YT".split()))
+        self.index["receipts"] = [r for r in self.index["receipts"] if r["station"] != "iqaluit"]
+        with self.assertRaisesRegex(ValueError, "iqaluit"):
+            verify(self.slot, [GFS], self.read)
 
     def test_partial_commit_rejected(self):
         self.index["receipts"] = [r for r in self.index["receipts"] if r["station"] == "langley"]

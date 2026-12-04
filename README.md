@@ -1,22 +1,24 @@
 # Forecast Receipt
 
-[Open Forecast Receipt](https://coolcode.ca/forecastreceipt/) to audit temperature forecasts at Langley Regional, BC (ECCC climate ID 1104570) and Halifax Stanfield, NS (8202251). When the archive has a measured example among its saved revisions, the opening comparison shows the forecast and the thermometer reading for the same local hour. Follow the link to its timestamped receipts, or change the airport and forecast source. [Weather Archive](https://coolcode.ca/weatherarchive/) explores daily records and station normals.
+[Open Forecast Receipt](https://coolcode.ca/forecastreceipt/) to audit temperature forecasts at one airport in each Canadian province and territory. When the archive has a measured example among its saved revisions, the opening comparison shows the forecast and the thermometer reading for the same local hour. Follow the link to its timestamped receipts, or change the airport and forecast source. [Weather Archive](https://coolcode.ca/weatherarchive/) explores daily records and station normals.
 
 <!-- coolcode:guide -->
-Choose a receipt and a station-local hour. The hour history links every available prediction for that hour, its lead time and its error when ECCC has an unflagged reading. The first Langley GFS receipt predicted 3.8 °C for 06:00 UTC on November 19, 2026.
+Pick an airport and a forecast source to see when its history begins. Choose a receipt and a station-local hour. The hour history links every available prediction for that hour, its lead time and its error when ECCC has an unflagged reading. The first Langley GFS receipt predicted 3.8 °C for 06:00 UTC on November 19, 2026.
 <!-- /coolcode:guide -->
 
 ## Reading a receipt
 
 Each UTC six-hour window can add one immutable five-day receipt per station and provider. A new receipt saves up to 40 future temperatures at three-hour intervals. The slot name identifies the scheduled window, while the JSON records actual wall-clock capture time. It also records the exact GFS model initialization if supplied. The OpenWeather endpoint reports UTC valid times but omits a provider issue timestamp. All lead times therefore use capture to valid time, across both providers.
 
-The pilot began on 19 November 2026. Earlier measured readings give station context. A receipt can earn its first score only after a valid hour passes and ECCC publishes that hour. Occasional outages and source delays can leave gaps. The archive never fills a missed capture with a later download. When assessing two providers, select each separately and compare their dates and counts.
+Langley Regional and Halifax Stanfield began on 19 November 2026. On 4 December the GFS archive added Calgary, Regina, Winnipeg, Toronto Pearson, Montréal–Trudeau, Greater Moncton, Charlottetown, St. John’s, Whitehorse, Yellowknife and Iqaluit. Each airport represents one measuring site. The first receipt date is specific to the airport and provider. Earlier measured readings give station context. A receipt can earn its first score only after a valid hour passes and ECCC publishes that hour. Occasional outages and source delays can leave gaps. The archive never fills a missed capture with a later download. When assessing two providers, select each separately and compare their dates and counts.
 
 - Signed bias is mean forecast minus observation. Positive bias indicates warm forecasts.
 - Mean absolute error is the mean of the absolute differences, in degrees Celsius. Each eligible saved forecast counts separately, even when several receipts cover the same valid hour.
 - A matched pair needs an exact UTC timestamp, a numerical ECCC temperature and an empty temperature flag. Flagged station values are displayed but excluded from scoring. Missing hours remain blank.
 - Day 1 covers positive lead through 24 hours and each following bin covers the next 24 hours. Valid month and overnight (00–06), morning (06–12), afternoon (12–18) and evening (18–24) use the station’s local civil time.
 - A revision compares two adjacent available receipts for the same station, forecast provider and valid UTC time. Filters apply to the newer receipt. The largest absolute change links to both original records; a tie uses one of the tied records.
+
+The [station list](scripts/collect.py) uses the coordinates and climate IDs from ECCC hourly records. For this archive, [Langley](https://news.gov.bc.ca/releases/2026AG0013-000209) uses UTC−7 and [Calgary](https://www.alberta.ca/albertas-new-time-system-abt) and [Yellowknife](https://www.gov.nt.ca/en/newsroom/northwest-territories-ends-seasonal-time-change) use UTC−6 all year. These explicit offsets keep scores and local displays consistent on devices with older time-zone rules.
 
 ## Data and reuse
 
@@ -48,7 +50,7 @@ The build and application tests also work offline with the committed archive. Fo
 
 Create a check at [Healthchecks.io](https://healthchecks.io/), select **Cron**, set the expression to `17 */6 * * *` in **UTC**, and allow 90 minutes of grace for GitHub scheduling delays. Enable your preferred notification channel. Copy the check’s complete ping URL into this repository under **Settings → Secrets and variables → Actions → New repository secret**, named `HEALTHCHECKS_PING_URL`. Keep the URL private. Run **Browser tool · Check and publish → Run workflow** on `main` once to test it.
 
-A successful check means the saved Git revision on main contains a complete, indexed forecast for Langley and Halifax in the collector’s six-hour UTC slot. It checks NOAA GFS and, when configured, OpenWeather. Reruns verify the existing receipts for that slot. A failed collection, push or verification sends a failure signal. A run that never starts produces a missed-run alert after grace. This check measures forecast capture. ECCC observation availability is reported separately in the tool. Without a ping URL, archive verification and publication still run.
+A successful check means the saved Git revision on main contains a complete, indexed forecast for each configured airport in the collector’s six-hour UTC slot. It checks NOAA GFS and, when configured, OpenWeather. Reruns verify the existing receipts for that slot. A failed collection, push or verification sends a failure signal. A run that never starts produces a missed-run alert after grace. This check measures forecast capture. ECCC observation availability is reported separately in the tool. Without a ping URL, archive verification and publication still run.
 
 <!-- schedule-reliability -->
 ## Schedule reliability

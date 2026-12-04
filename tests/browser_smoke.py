@@ -40,6 +40,14 @@ def main():
                 page.locator("#valid-hour").select_option(index=1)
                 page.wait_for_selector("#hour-rows tr")
                 assert page.locator("#hour-rows a").first.get_attribute("href").startswith("./data/receipts/")
+                assert page.locator("#station option").count() == 13
+                for station, climate_id in [("toronto", "6158731"), ("iqaluit", "2402596")]:
+                    page.select_option("#station", station)
+                    page.wait_for_function("id => document.querySelector('#station-note').textContent.includes(id)", arg=climate_id)
+                    page.wait_for_selector("#rows tr")
+                    assert page.locator("#history-start").is_visible()
+                    assert "2026" in page.locator("#history-start").inner_text()
+                    assert "noaa-gfs" in page.locator("#download").get_attribute("href")
                 page.select_option("#station", "halifax")
                 page.wait_for_function("document.querySelector('#station-note').textContent.includes('8202251')")
                 page.select_option("#day", "5")

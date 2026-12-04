@@ -1,19 +1,96 @@
 {
- "checked": "2026-12-04T14:19:39Z",
+ "checked": "2026-12-04T14:42:33Z",
  "stations": {
   "langley": {
-   "name": "Langley Regional",
+   "name": "Langley Regional, BC",
    "climate_id": "1104570",
    "lat": 49.100833,
    "lon": -122.630833,
-   "zone": "America/Vancouver"
+   "zone": "Etc/GMT+7"
   },
   "halifax": {
-   "name": "Halifax Stanfield",
+   "name": "Halifax Stanfield, NS",
    "climate_id": "8202251",
    "lat": 44.881111,
    "lon": -63.508611,
    "zone": "America/Halifax"
+  },
+  "calgary": {
+   "name": "Calgary International, AB",
+   "climate_id": "3031092",
+   "lat": 51.1225,
+   "lon": -114.013333,
+   "zone": "Etc/GMT+6"
+  },
+  "regina": {
+   "name": "Regina International, SK",
+   "climate_id": "4016566",
+   "lat": 50.432222,
+   "lon": -104.666111,
+   "zone": "America/Regina"
+  },
+  "winnipeg": {
+   "name": "Winnipeg International, MB",
+   "climate_id": "5023227",
+   "lat": 49.91,
+   "lon": -97.24,
+   "zone": "America/Winnipeg"
+  },
+  "toronto": {
+   "name": "Toronto Pearson, ON",
+   "climate_id": "6158731",
+   "lat": 43.676667,
+   "lon": -79.630556,
+   "zone": "America/Toronto"
+  },
+  "montreal": {
+   "name": "Montréal–Trudeau, QC",
+   "climate_id": "7025251",
+   "lat": 45.470556,
+   "lon": -73.740833,
+   "zone": "America/Toronto"
+  },
+  "moncton": {
+   "name": "Greater Moncton, NB",
+   "climate_id": "8103201",
+   "lat": 46.112222,
+   "lon": -64.678611,
+   "zone": "America/Moncton"
+  },
+  "charlottetown": {
+   "name": "Charlottetown, PE",
+   "climate_id": "8300301",
+   "lat": 46.289167,
+   "lon": -63.119167,
+   "zone": "America/Halifax"
+  },
+  "stjohns": {
+   "name": "St. John’s International, NL",
+   "climate_id": "8403505",
+   "lat": 47.618611,
+   "lon": -52.7525,
+   "zone": "America/St_Johns"
+  },
+  "whitehorse": {
+   "name": "Whitehorse, YT",
+   "climate_id": "2101303",
+   "lat": 60.709444,
+   "lon": -135.067222,
+   "zone": "America/Whitehorse"
+  },
+  "yellowknife": {
+   "name": "Yellowknife, NT",
+   "climate_id": "2204101",
+   "lat": 62.463056,
+   "lon": -114.440278,
+   "zone": "Etc/GMT+6"
+  },
+  "iqaluit": {
+   "name": "Iqaluit, NU",
+   "climate_id": "2402596",
+   "lat": 63.756667,
+   "lon": -68.556111,
+   "zone": "America/Iqaluit"
   }
  },
  "providers": {
@@ -27,6 +104,61 @@
    "observed": "Retrieved"
   },
   "halifax": {
+   "noaa-gfs": "Captured for this six-hour window.",
+   "openweather": "Awaiting a configured OpenWeather feed.",
+   "observed": "Retrieved"
+  },
+  "calgary": {
+   "noaa-gfs": "Captured for this six-hour window.",
+   "openweather": "Awaiting a configured OpenWeather feed.",
+   "observed": "Retrieved"
+  },
+  "regina": {
+   "noaa-gfs": "Captured for this six-hour window.",
+   "openweather": "Awaiting a configured OpenWeather feed.",
+   "observed": "Retrieved"
+  },
+  "winnipeg": {
+   "noaa-gfs": "Captured for this six-hour window.",
+   "openweather": "Awaiting a configured OpenWeather feed.",
+   "observed": "Retrieved"
+  },
+  "moncton": {
+   "noaa-gfs": "Captured for this six-hour window.",
+   "openweather": "Awaiting a configured OpenWeather feed.",
+   "observed": "Retrieved"
+  },
+  "montreal": {
+   "noaa-gfs": "Captured for this six-hour window.",
+   "openweather": "Awaiting a configured OpenWeather feed.",
+   "observed": "Retrieved"
+  },
+  "toronto": {
+   "noaa-gfs": "Captured for this six-hour window.",
+   "openweather": "Awaiting a configured OpenWeather feed.",
+   "observed": "Retrieved"
+  },
+  "whitehorse": {
+   "noaa-gfs": "Captured for this six-hour window.",
+   "openweather": "Awaiting a configured OpenWeather feed.",
+   "observed": "Retrieved"
+  },
+  "charlottetown": {
+   "noaa-gfs": "Captured for this six-hour window.",
+   "openweather": "Awaiting a configured OpenWeather feed.",
+   "observed": "Retrieved"
+  },
+  "stjohns": {
+   "noaa-gfs": "Captured for this six-hour window.",
+   "openweather": "Awaiting a configured OpenWeather feed.",
+   "observed": "Retrieved"
+  },
+  "iqaluit": {
+   "noaa-gfs": "Captured for this six-hour window.",
+   "openweather": "Awaiting a configured OpenWeather feed.",
+   "observed": "Retrieved"
+  },
+  "yellowknife": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Awaiting a configured OpenWeather feed.",
    "observed": "Retrieved"
@@ -762,6 +894,20 @@
    "path": "receipts/2026-12/20261204T06-langley-noaa-gfs.json"
   },
   {
+   "station": "calgary",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-04T14:41:49Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261204T12-calgary-noaa-gfs.json"
+  },
+  {
+   "station": "charlottetown",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-04T14:42:18Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261204T12-charlottetown-noaa-gfs.json"
+  },
+  {
    "station": "halifax",
    "provider": "noaa-gfs",
    "capture": "2026-12-04T14:19:38Z",
@@ -769,14 +915,77 @@
    "path": "receipts/2026-12/20261204T12-halifax-noaa-gfs.json"
   },
   {
+   "station": "iqaluit",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-04T14:42:28Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261204T12-iqaluit-noaa-gfs.json"
+  },
+  {
    "station": "langley",
    "provider": "noaa-gfs",
    "capture": "2026-12-04T14:19:37Z",
    "count": 40,
    "path": "receipts/2026-12/20261204T12-langley-noaa-gfs.json"
+  },
+  {
+   "station": "moncton",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-04T14:42:06Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261204T12-moncton-noaa-gfs.json"
+  },
+  {
+   "station": "montreal",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-04T14:42:06Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261204T12-montreal-noaa-gfs.json"
+  },
+  {
+   "station": "regina",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-04T14:41:49Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261204T12-regina-noaa-gfs.json"
+  },
+  {
+   "station": "stjohns",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-04T14:42:18Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261204T12-stjohns-noaa-gfs.json"
+  },
+  {
+   "station": "toronto",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-04T14:42:05Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261204T12-toronto-noaa-gfs.json"
+  },
+  {
+   "station": "whitehorse",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-04T14:42:18Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261204T12-whitehorse-noaa-gfs.json"
+  },
+  {
+   "station": "winnipeg",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-04T14:41:49Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261204T12-winnipeg-noaa-gfs.json"
+  },
+  {
+   "station": "yellowknife",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-04T14:42:28Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261204T12-yellowknife-noaa-gfs.json"
   }
  ],
  "first_capture": "2026-11-19T04:43:08Z",
- "last_capture": "2026-12-04T14:19:38Z",
- "forecast_points": 4240
+ "last_capture": "2026-12-04T14:42:28Z",
+ "forecast_points": 4680
 }

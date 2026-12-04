@@ -3,11 +3,24 @@
   "month": "2026-12",
   "day": 1,
   "period": "Afternoon",
-  "eligible": 0,
+  "eligible": 1,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-05T18:00:00Z",
+   "change": 0.8,
+   "before": {
+    "capture": "2026-12-04T14:41:49Z",
+    "forecast": -0.1,
+    "path": "receipts/2026-12/20261204T12-regina-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-04T20:24:12Z",
+    "forecast": 0.7,
+    "path": "receipts/2026-12/20261204T18-regina-noaa-gfs.json"
+   }
+  }
  },
  {
   "month": "2026-12",
@@ -17,17 +30,43 @@
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-05T00:00:00Z",
+   "change": -0.2,
+   "before": {
+    "capture": "2026-12-04T14:41:49Z",
+    "forecast": -1.1,
+    "path": "receipts/2026-12/20261204T12-regina-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-04T20:24:12Z",
+    "forecast": -1.3,
+    "path": "receipts/2026-12/20261204T18-regina-noaa-gfs.json"
+   }
+  }
  },
  {
   "month": "2026-12",
   "day": 1,
   "period": "Morning",
-  "eligible": 0,
+  "eligible": 1,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-05T15:00:00Z",
+   "change": 0.3,
+   "before": {
+    "capture": "2026-12-04T14:41:49Z",
+    "forecast": -1.8,
+    "path": "receipts/2026-12/20261204T12-regina-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-04T20:24:12Z",
+    "forecast": -1.5,
+    "path": "receipts/2026-12/20261204T18-regina-noaa-gfs.json"
+   }
+  }
  },
  {
   "month": "2026-12",
@@ -37,7 +76,20 @@
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-05T06:00:00Z",
+   "change": -0.1,
+   "before": {
+    "capture": "2026-12-04T14:41:49Z",
+    "forecast": -1.6,
+    "path": "receipts/2026-12/20261204T12-regina-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-04T20:24:12Z",
+    "forecast": -1.7,
+    "path": "receipts/2026-12/20261204T18-regina-noaa-gfs.json"
+   }
+  }
  },
  {
   "month": "2026-12",
@@ -47,7 +99,20 @@
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-05T21:00:00Z",
+   "change": 0.4,
+   "before": {
+    "capture": "2026-12-04T14:41:49Z",
+    "forecast": 1.8,
+    "path": "receipts/2026-12/20261204T12-regina-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-04T20:24:12Z",
+    "forecast": 2.2,
+    "path": "receipts/2026-12/20261204T18-regina-noaa-gfs.json"
+   }
+  }
  },
  {
   "month": "2026-12",
@@ -57,7 +122,20 @@
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-06T00:00:00Z",
+   "change": 0.5,
+   "before": {
+    "capture": "2026-12-04T14:41:49Z",
+    "forecast": -0.8,
+    "path": "receipts/2026-12/20261204T12-regina-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-04T20:24:12Z",
+    "forecast": -0.3,
+    "path": "receipts/2026-12/20261204T18-regina-noaa-gfs.json"
+   }
+  }
  },
  {
   "month": "2026-12",
@@ -67,7 +145,20 @@
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-06T12:00:00Z",
+   "change": 0.1,
+   "before": {
+    "capture": "2026-12-04T14:41:49Z",
+    "forecast": -3.1,
+    "path": "receipts/2026-12/20261204T12-regina-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-04T20:24:12Z",
+    "forecast": -3.0,
+    "path": "receipts/2026-12/20261204T18-regina-noaa-gfs.json"
+   }
+  }
  },
  {
   "month": "2026-12",
@@ -77,7 +168,20 @@
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-06T06:00:00Z",
+   "change": -0.2,
+   "before": {
+    "capture": "2026-12-04T14:41:49Z",
+    "forecast": -1.5,
+    "path": "receipts/2026-12/20261204T12-regina-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-04T20:24:12Z",
+    "forecast": -1.7,
+    "path": "receipts/2026-12/20261204T18-regina-noaa-gfs.json"
+   }
+  }
  },
  {
   "month": "2026-12",
@@ -87,7 +191,20 @@
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-07T18:00:00Z",
+   "change": -0.7,
+   "before": {
+    "capture": "2026-12-04T14:41:49Z",
+    "forecast": -1.2,
+    "path": "receipts/2026-12/20261204T12-regina-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-04T20:24:12Z",
+    "forecast": -1.9,
+    "path": "receipts/2026-12/20261204T18-regina-noaa-gfs.json"
+   }
+  }
  },
  {
   "month": "2026-12",
@@ -97,7 +214,20 @@
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-07T03:00:00Z",
+   "change": 0.2,
+   "before": {
+    "capture": "2026-12-04T14:41:49Z",
+    "forecast": -1.7,
+    "path": "receipts/2026-12/20261204T12-regina-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-04T20:24:12Z",
+    "forecast": -1.5,
+    "path": "receipts/2026-12/20261204T18-regina-noaa-gfs.json"
+   }
+  }
  },
  {
   "month": "2026-12",
@@ -107,7 +237,20 @@
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-07T12:00:00Z",
+   "change": -1.3,
+   "before": {
+    "capture": "2026-12-04T14:41:49Z",
+    "forecast": -2.5,
+    "path": "receipts/2026-12/20261204T12-regina-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-04T20:24:12Z",
+    "forecast": -3.8,
+    "path": "receipts/2026-12/20261204T18-regina-noaa-gfs.json"
+   }
+  }
  },
  {
   "month": "2026-12",
@@ -117,7 +260,20 @@
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-07T09:00:00Z",
+   "change": 0.7,
+   "before": {
+    "capture": "2026-12-04T14:41:49Z",
+    "forecast": -2.7,
+    "path": "receipts/2026-12/20261204T12-regina-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-04T20:24:12Z",
+    "forecast": -2.0,
+    "path": "receipts/2026-12/20261204T18-regina-noaa-gfs.json"
+   }
+  }
  },
  {
   "month": "2026-12",
@@ -127,7 +283,20 @@
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-08T18:00:00Z",
+   "change": 0.7,
+   "before": {
+    "capture": "2026-12-04T14:41:49Z",
+    "forecast": 0.7,
+    "path": "receipts/2026-12/20261204T12-regina-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-04T20:24:12Z",
+    "forecast": 1.4,
+    "path": "receipts/2026-12/20261204T18-regina-noaa-gfs.json"
+   }
+  }
  },
  {
   "month": "2026-12",
@@ -137,7 +306,20 @@
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-08T00:00:00Z",
+   "change": 0.4,
+   "before": {
+    "capture": "2026-12-04T14:41:49Z",
+    "forecast": -2.8,
+    "path": "receipts/2026-12/20261204T12-regina-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-04T20:24:12Z",
+    "forecast": -2.4,
+    "path": "receipts/2026-12/20261204T18-regina-noaa-gfs.json"
+   }
+  }
  },
  {
   "month": "2026-12",
@@ -147,7 +329,20 @@
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-08T15:00:00Z",
+   "change": 0.5,
+   "before": {
+    "capture": "2026-12-04T14:41:49Z",
+    "forecast": -3.0,
+    "path": "receipts/2026-12/20261204T12-regina-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-04T20:24:12Z",
+    "forecast": -2.5,
+    "path": "receipts/2026-12/20261204T18-regina-noaa-gfs.json"
+   }
+  }
  },
  {
   "month": "2026-12",
@@ -157,7 +352,20 @@
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-08T09:00:00Z",
+   "change": 0.1,
+   "before": {
+    "capture": "2026-12-04T14:41:49Z",
+    "forecast": -2.6,
+    "path": "receipts/2026-12/20261204T12-regina-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-04T20:24:12Z",
+    "forecast": -2.5,
+    "path": "receipts/2026-12/20261204T18-regina-noaa-gfs.json"
+   }
+  }
  },
  {
   "month": "2026-12",
@@ -167,7 +375,20 @@
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-08T21:00:00Z",
+   "change": 0.6,
+   "before": {
+    "capture": "2026-12-04T14:41:49Z",
+    "forecast": 2.3,
+    "path": "receipts/2026-12/20261204T12-regina-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-04T20:24:12Z",
+    "forecast": 2.9,
+    "path": "receipts/2026-12/20261204T18-regina-noaa-gfs.json"
+   }
+  }
  },
  {
   "month": "2026-12",
@@ -177,7 +398,20 @@
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-09T03:00:00Z",
+   "change": 0.3,
+   "before": {
+    "capture": "2026-12-04T14:41:49Z",
+    "forecast": -1.1,
+    "path": "receipts/2026-12/20261204T12-regina-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-04T20:24:12Z",
+    "forecast": -0.8,
+    "path": "receipts/2026-12/20261204T18-regina-noaa-gfs.json"
+   }
+  }
  },
  {
   "month": "2026-12",
@@ -187,7 +421,20 @@
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-09T12:00:00Z",
+   "change": 2.7,
+   "before": {
+    "capture": "2026-12-04T14:41:49Z",
+    "forecast": -0.2,
+    "path": "receipts/2026-12/20261204T12-regina-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-04T20:24:12Z",
+    "forecast": 2.5,
+    "path": "receipts/2026-12/20261204T18-regina-noaa-gfs.json"
+   }
+  }
  },
  {
   "month": "2026-12",
@@ -197,6 +444,19 @@
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-09T09:00:00Z",
+   "change": 1.5,
+   "before": {
+    "capture": "2026-12-04T14:41:49Z",
+    "forecast": -1.5,
+    "path": "receipts/2026-12/20261204T12-regina-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-04T20:24:12Z",
+    "forecast": -0.0,
+    "path": "receipts/2026-12/20261204T18-regina-noaa-gfs.json"
+   }
+  }
  }
 ]

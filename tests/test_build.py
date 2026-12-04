@@ -34,6 +34,22 @@ class BuildTests(unittest.TestCase):
         self.assertFalse((self.root / "dist/private.txt").exists())
         self.assertTrue((self.root / "dist/.nojekyll").exists())
 
+    def test_daily_scores_reconcile_and_airport_links_are_published(self):
+        build(self.root)
+        site = self.root / "dist"
+        catalog = json.loads((site / "data/index.json").read_text())
+        sitemap = (site / "sitemap.xml").read_text()
+        for station in catalog["stations"]:
+            self.assertIn(f"/airports/{station}/", sitemap)
+            page = (site / f"airports/{station}/index.html").read_text()
+            self.assertIn('rel="canonical"', page)
+            for provider in catalog["providers"]:
+                def read(folder):
+                    return json.loads((site / f"data/{folder}/{station}-{provider}.json").read_text())
+                for field in ["eligible", "matched", "sum_error", "sum_absolute"]:
+                    self.assertAlmostEqual(sum(r[field] for r in read("scores")),
+                                           sum(r[field] for r in read("daily")))
+
     def test_url_matches_tool_id(self):
         self.edit(url="/different/")
         with self.assertRaises(ValueError): metadata(self.root)

@@ -17,7 +17,7 @@ class Bin:
     largest_revision: dict | None = None
 
 
-def scores(receipts, observations, zone, asof):
+def scores(receipts, observations, zone, asof, *, daily=False):
     bins, previous = {}, {}
     tz = ZoneInfo(zone)
     for entry, receipt in sorted(receipts, key=lambda pair: pair[1]["capture_utc"]):
@@ -29,7 +29,7 @@ def scores(receipts, observations, zone, asof):
             local = when.astimezone(tz)
             day = ((when - capture).total_seconds() - 1) // 86400 + 1
             period = ("Overnight", "Morning", "Afternoon", "Evening")[local.hour // 6]
-            key = (local.strftime("%Y-%m"), int(day), period)
+            key = (local.strftime("%Y-%m-%d" if daily else "%Y-%m"), int(day), period)
             cell = bins.setdefault(key, Bin(*key))
             if when <= asof:
                 cell.eligible += 1
@@ -39,6 +39,8 @@ def scores(receipts, observations, zone, asof):
                     cell.matched += 1
                     cell.sum_error += error
                     cell.sum_absolute += abs(error)
+            if daily:
+                continue
             older = previous.get(valid)
             if older and (cell.largest_revision is None or abs(forecast - older["forecast"]) > abs(cell.largest_revision["change"])):
                 cell.largest_revision = dict(valid=valid, change=round(forecast - older["forecast"], 2),
@@ -49,5 +51,11 @@ def scores(receipts, observations, zone, asof):
         row = asdict(cell)
         row["sum_error"] = round(row["sum_error"], 5)
         row["sum_absolute"] = round(row["sum_absolute"], 5)
+        if daily:
+            if not row["eligible"]:
+                continue
+            row["date"] = row.pop("month")
+            row["month"] = row["date"][:7]
+            row.pop("largest_revision")
         rows.append(row)
     return rows

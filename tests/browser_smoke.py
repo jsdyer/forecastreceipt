@@ -2,6 +2,7 @@
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+import os
 import shutil
 import tempfile
 import threading
@@ -24,7 +25,7 @@ def main():
         threading.Thread(target=server.serve_forever, daemon=True).start()
         try:
             with sync_playwright() as p:
-                browser = p.chromium.launch()
+                browser = p.chromium.launch(executable_path=os.environ.get("CHROMIUM_PATH"))
                 page = browser.new_page(viewport={"width": 1280, "height": 1000})
                 errors = []
                 page.on("pageerror", lambda error: errors.append(str(error)))
@@ -61,6 +62,24 @@ def main():
                 page.set_viewport_size({"width": 390, "height": 844})
                 assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
                 page.screenshot(path=str(screenshots / "mobile.png"), full_page=True)
+                page.set_viewport_size({"width":320,"height":800})
+                page.goto(f"http://127.0.0.1:{server.server_port}/example-tool/airports/halifax/")
+                page.locator('a[href*="noaa-gfs"]').first.click()
+                page.wait_for_selector('#graph g')
+                assert page.locator('#station').input_value() == 'halifax'
+                assert 'CYHZ' in page.locator('#flight-link').get_attribute('href')
+                page.select_option('#group','lead')
+                assert page.locator('#day').input_value() == ''
+                page.select_option('#month','2026-11')
+                assert page.locator('#graph g').count() == 5
+                assert '0.82' in page.locator('#chart-rows').text_content()
+                page.select_option('#metric','bias')
+                page.goto(page.locator('#share-chart').get_attribute('href'))
+                page.wait_for_selector('#graph g')
+                assert page.locator('#metric').input_value() == 'bias'
+                assert page.locator('#month').input_value() == '2026-11'
+                assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
+                page.locator('#accuracy').screenshot(path=str(screenshots/'errors.png'))
                 assert not errors, errors
                 browser.close()
             print("Browser checks passed: project subpath, source, station, filters, receipts and mobile layout")

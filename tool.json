@@ -1,13 +1,18 @@
 {
   "id": "forecastreceipt",
   "title": "Forecast Receipt",
-  "description": "How close was the forecast? Pick an airport in any Canadian province or territory and compare saved temperature forecasts with the actual reading.",
+  "description": "How far off was the temperature forecast? Graph daily errors at Canadian airports, compare one to five days ahead and see whether forecasts ran warm or cold.",
   "category": "places",
   "tags": [
     "weather",
     "forecasts",
     "stations",
-    "temperature"
+    "temperature",
+    "forecast accuracy",
+    "Halifax",
+    "Langley",
+    "forecast error",
+    "weather bias"
   ],
   "icon": "history",
   "url": "/forecastreceipt/",

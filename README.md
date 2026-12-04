@@ -3,8 +3,16 @@
 [Open Forecast Receipt](https://coolcode.ca/forecastreceipt/) to audit temperature forecasts at one airport in each Canadian province and territory. When the archive has a measured example among its saved revisions, the opening comparison shows the forecast and the thermometer reading for the same local hour. Follow the link to its timestamped receipts, or change the airport and forecast source. [Weather Archive](https://coolcode.ca/weatherarchive/) explores daily records and station normals.
 
 <!-- coolcode:guide -->
-Pick an airport and a forecast source to see when its history begins. Choose a receipt and a station-local hour. The hour history links every available prediction for that hour, its lead time and its error when ECCC has an unflagged reading. The first Langley GFS receipt predicted 3.8 °C for 06:00 UTC on November 19, 2026.
+Try Halifax Stanfield and compare one to five days ahead. Switch from the average size of a miss to warm or cold bias. Compare two seven-day windows or look for a particular time of day. Follow the same airport into Flight Weather where available.
 <!-- /coolcode:guide -->
+
+## Accuracy charts
+
+The opening chart limits lead to 24 hours. Compare local dates, months, lead days or local time blocks. Selecting a grouping clears the corresponding filter so every category can appear. Choose a narrower subset afterward. Use **Link to this chart** to share the airport, source, grouping, measure and filters. The chart draws on the latest edition each visit.
+
+The week comparison ends on the latest matched local date in the selection. It pools individual errors in two adjacent seven-calendar-day windows and shows how many dates contributed. A missing day has no score. Coverage, repeated predictions, weather and incomplete days affect both windows. Two windows alone cannot establish an improvement in the model.
+
+The offline build recomputes daily sums from saved receipts with the same eligibility rules as the monthly archive. It emits `data/daily/`, a summary page per airport and `sitemap.xml`. To add an airport, configure the collector and add its verified ICAO match to `CODES` in `scripts/airport_pages.py` if Flight Weather carries it. The link opens the public aviation archive at that airport. The temperature scores still use ECCC observations.
 
 ## Reading a receipt
 

@@ -1,4 +1,7 @@
 import {selectCells, summarize, utc, temp, signed, statusFor} from './model.mjs';
+import {plot} from './chart.mjs';
+const params = new URLSearchParams(location.search);
+let codes = {};
 const el = id => document.getElementById(id);
 const text = (id, value) => { el(id).textContent = value; };
 const option = (label, value) => new Option(label, value);
@@ -57,12 +60,30 @@ async function showHour() {
   text('history-result', summary + ' ' + outcome + (missing ? ' Some receipt files could not be loaded.' : ''));
 }
 
+function chart() {
+  if (!series) return;
+  const settings = new URL(location.href);
+  settings.search = '';
+  for (const id of ['station','provider','group','metric','month','day','period']) settings.searchParams.set(id,el(id).value);
+  settings.hash='accuracy';
+  el('share-chart').href=settings.href;
+  text('chart-name',catalog.stations[series.station].name + ' · ' + catalog.providers[series.provider]);
+  if (series.daily) plot(selectCells(series.daily,el('month').value,el('day').value,el('period').value));
+  else {
+    el('plot-area').hidden=true;
+    text('comparison','The daily chart could not load. The archive scores below are still available.');
+  }
+}
+
 function metrics() {
+  chart();
   const rows = selectCells(series.cells, el('month').value, el('day').value, el('period').value);
   const {matched, eligible, mae, bias, revision} = summarize(rows);
   text('matched', String(matched));
-  text('mae', temp(mae)); text('bias', signed(bias));
-  text('score-note', matched ? `${matched} of ${eligible} past forecast points have an unflagged ECCC reading. Positive bias means forecasts ran warm.` :
+  text('mae', mae == null ? '—' : mae.toFixed(2)+' °C');
+  const rounded = Number(bias?.toFixed(2));
+  text('bias', bias == null ? '—' : (rounded>0?'+':'')+rounded.toFixed(2)+' °C');
+  text('score-note', matched ? `${matched} of ${eligible} past forecast points have an unflagged ECCC reading. Each saved prediction counts, including repeat estimates for the same hour. Positive bias means forecasts ran warm.` :
     eligible ? `Awaiting station observations for ${eligible} past forecast points in this selection.` :
     'No verified pairs yet for this selection. Scores begin after a saved forecast reaches its valid hour and ECCC publishes a reading.');
   const target = el('revision');
@@ -124,20 +145,34 @@ async function receipt(exampleHour = '') {
 async function changeSeries() {
   const mine = ++selection; ++version; ++hourRequest;
   el('hour-panel').hidden = true;
+  series=null;
+  el('accuracy').hidden=true;
+  el('receipt').disabled=true;
+  el('rows').replaceChildren();
+  el('download').hidden=true;
+  text('receipt-info','');
   const station = el('station').value, provider = el('provider').value;
+  el('airport-link').href='./airports/'+station+'/';
+  const code=codes[station];
+  el('flight-link').hidden=!code;
+  if(code){
+    el('flight-link').href='https://coolcode.ca/flightweather/?airport='+code+'#workspace';
+    text('flight-link','Flight Weather at '+code+' ↗');
+  }
   text('history-start', '');
   text('example', 'Reading the selected airport’s forecasts…');
   el('example-link').hidden = true;
   el('example-link').onclick = null;
   try {
-    const [cells, observed] = await Promise.all([json(`scores/${station}-${provider}.json`), json(`observed/${station}.json`)]);
+    const [cells, observed, daily] = await Promise.all([json(`scores/${station}-${provider}.json`), json(`observed/${station}.json`),json(`daily/${station}-${provider}.json`).catch(()=>null)]);
     if (mine !== selection) return;
     const receipts = catalog.receipts.filter(x => x.station === station && x.provider === provider).sort((a,b) => b.capture.localeCompare(a.capture));
-    series = {station, provider, cells, observed, receipts};
+    series = {station, provider, cells, observed, receipts, daily};
+    el("accuracy").hidden=false;
     el('gfs-credit').hidden = provider !== 'noaa-gfs';
     el('ow-credit').hidden = provider !== 'openweather';
     const months = [...new Set(cells.map(c => c.month))].sort().reverse();
-    const oldMonth = el('month').value;
+    const oldMonth = mine===1 ? params.get('month') : el('month').value;
     el('month').replaceChildren(option('All months',''), ...months.map(m => option(m,m)));
     el('month').value = months.includes(oldMonth) ? oldMonth : '';
     el('receipt').replaceChildren(...receipts.map(r => option(utc(r.capture),r.path)));
@@ -188,6 +223,10 @@ async function start() {
     catalog = await json('index.json');
     el('station').replaceChildren(...Object.entries(catalog.stations).map(([k,s]) => option(s.name,k)));
     el('provider').replaceChildren(...Object.entries(catalog.providers).map(([k,name]) => option(name,k)));
+    codes=await json('flight-codes.json').catch(()=>({}));
+    for (const id of ['station','group','metric','day','period']) {
+      if ([...el(id).options].some(o=>o.value===params.get(id))) el(id).value=params.get(id);
+    }
     const firstStation = el('station').value;
     const available = catalog.receipts.filter(r => r.station === firstStation);
     const initial = available.find(r => r.provider === 'openweather') ?? available[0] ?? catalog.receipts[0];
@@ -195,6 +234,13 @@ async function start() {
       el('station').value = initial.station;
       el('provider').value = initial.provider;
     }
+    if(Object.hasOwn(catalog.providers,params.get('provider'))) el('provider').value=params.get('provider');
+    el('group').addEventListener('change',()=>{
+      const filter={lead:'day',period:'period',month:'month'}[el('group').value];
+      if(filter)el(filter).value='';
+      if(series)metrics();
+    });
+    el('metric').addEventListener('change',chart);
     text('status', `Archive checked ${utc(catalog.checked)} · Captures scheduled every six hours.`);
     el('station').addEventListener('change', () => {
       // A newly added airport can have receipts for only one provider so far.
@@ -209,6 +255,7 @@ async function start() {
     el('receipt').addEventListener('change', () => receipt());
     el('valid-hour').addEventListener('change', showHour);
     await changeSeries();
+    if(location.hash==="#accuracy")el("accuracy").scrollIntoView();
   } catch { text('status','The archive could not be loaded. Reload to retry.'); }
 }
 start();

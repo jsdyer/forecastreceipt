@@ -31,17 +31,17 @@
   "sum_error": -38.5,
   "sum_absolute": 38.5,
   "largest_revision": {
-   "valid": "2026-12-05T03:00:00Z",
-   "change": 0.8,
+   "valid": "2026-12-06T06:00:00Z",
+   "change": 2.0,
    "before": {
-    "capture": "2026-12-04T14:42:18Z",
-    "forecast": -8.3,
-    "path": "receipts/2026-12/20261204T12-whitehorse-noaa-gfs.json"
+    "capture": "2026-12-05T14:25:12Z",
+    "forecast": -8.5,
+    "path": "receipts/2026-12/20261205T12-whitehorse-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-04T20:24:45Z",
-    "forecast": -7.5,
-    "path": "receipts/2026-12/20261204T18-whitehorse-noaa-gfs.json"
+    "capture": "2026-12-05T20:22:12Z",
+    "forecast": -6.5,
+    "path": "receipts/2026-12/20261205T18-whitehorse-noaa-gfs.json"
    }
   }
  },
@@ -49,22 +49,22 @@
   "month": "2026-12",
   "day": 1,
   "period": "Morning",
-  "eligible": 2,
+  "eligible": 10,
   "matched": 2,
   "sum_error": -7.9,
   "sum_absolute": 7.9,
   "largest_revision": {
-   "valid": "2026-12-05T18:00:00Z",
-   "change": 0.8,
+   "valid": "2026-12-06T18:00:00Z",
+   "change": 2.1,
    "before": {
-    "capture": "2026-12-05T07:39:29Z",
-    "forecast": -7.8,
-    "path": "receipts/2026-12/20261205T06-whitehorse-noaa-gfs.json"
+    "capture": "2026-12-05T14:25:12Z",
+    "forecast": -9.9,
+    "path": "receipts/2026-12/20261205T12-whitehorse-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-05T14:25:12Z",
-    "forecast": -7.0,
-    "path": "receipts/2026-12/20261205T12-whitehorse-noaa-gfs.json"
+    "capture": "2026-12-05T20:22:12Z",
+    "forecast": -7.8,
+    "path": "receipts/2026-12/20261205T18-whitehorse-noaa-gfs.json"
    }
   }
  },
@@ -100,17 +100,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-06T00:00:00Z",
-   "change": 0.9,
+   "valid": "2026-12-06T21:00:00Z",
+   "change": 1.1,
    "before": {
-    "capture": "2026-12-04T14:42:18Z",
-    "forecast": -7.8,
-    "path": "receipts/2026-12/20261204T12-whitehorse-noaa-gfs.json"
+    "capture": "2026-12-05T14:25:12Z",
+    "forecast": -6.7,
+    "path": "receipts/2026-12/20261205T12-whitehorse-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-04T20:24:45Z",
-    "forecast": -6.9,
-    "path": "receipts/2026-12/20261204T18-whitehorse-noaa-gfs.json"
+    "capture": "2026-12-05T20:22:12Z",
+    "forecast": -5.6,
+    "path": "receipts/2026-12/20261205T18-whitehorse-noaa-gfs.json"
    }
   }
  },
@@ -141,7 +141,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Morning",
-  "eligible": 0,
+  "eligible": 2,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -170,16 +170,16 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2026-12-07T09:00:00Z",
-   "change": 1.5,
+   "change": -1.7,
    "before": {
-    "capture": "2026-12-05T07:39:29Z",
-    "forecast": -8.7,
-    "path": "receipts/2026-12/20261205T06-whitehorse-noaa-gfs.json"
-   },
-   "after": {
     "capture": "2026-12-05T14:25:12Z",
     "forecast": -7.2,
     "path": "receipts/2026-12/20261205T12-whitehorse-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-05T20:22:12Z",
+    "forecast": -8.9,
+    "path": "receipts/2026-12/20261205T18-whitehorse-noaa-gfs.json"
    }
   }
  },
@@ -262,16 +262,16 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2026-12-08T09:00:00Z",
-   "change": -1.7,
+   "change": -1.9,
    "before": {
-    "capture": "2026-12-05T07:39:29Z",
-    "forecast": -7.6,
-    "path": "receipts/2026-12/20261205T06-whitehorse-noaa-gfs.json"
-   },
-   "after": {
     "capture": "2026-12-05T14:25:12Z",
     "forecast": -9.3,
     "path": "receipts/2026-12/20261205T12-whitehorse-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-05T20:22:12Z",
+    "forecast": -11.2,
+    "path": "receipts/2026-12/20261205T18-whitehorse-noaa-gfs.json"
    }
   }
  },
@@ -445,17 +445,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-09T12:00:00Z",
-   "change": 1.8,
+   "valid": "2026-12-10T12:00:00Z",
+   "change": 2.6,
    "before": {
-    "capture": "2026-12-05T02:21:17Z",
-    "forecast": -11.7,
-    "path": "receipts/2026-12/20261205T00-whitehorse-noaa-gfs.json"
+    "capture": "2026-12-05T14:25:12Z",
+    "forecast": -13.6,
+    "path": "receipts/2026-12/20261205T12-whitehorse-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-05T07:39:29Z",
-    "forecast": -9.9,
-    "path": "receipts/2026-12/20261205T06-whitehorse-noaa-gfs.json"
+    "capture": "2026-12-05T20:22:12Z",
+    "forecast": -11.0,
+    "path": "receipts/2026-12/20261205T18-whitehorse-noaa-gfs.json"
    }
   }
  }

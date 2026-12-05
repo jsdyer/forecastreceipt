@@ -3,7 +3,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Afternoon",
-  "eligible": 3,
+  "eligible": 7,
   "matched": 3,
   "sum_error": -15.9,
   "sum_absolute": 15.9,
@@ -49,7 +49,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Morning",
-  "eligible": 5,
+  "eligible": 9,
   "matched": 1,
   "sum_error": -9.0,
   "sum_absolute": 9.0,
@@ -95,7 +95,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Afternoon",
-  "eligible": 0,
+  "eligible": 1,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -141,7 +141,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Morning",
-  "eligible": 0,
+  "eligible": 1,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -284,17 +284,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-08T21:00:00Z",
-   "change": 2.6,
+   "valid": "2026-12-09T18:00:00Z",
+   "change": -6.0,
    "before": {
-    "capture": "2026-12-04T20:24:47Z",
-    "forecast": -4.5,
-    "path": "receipts/2026-12/20261204T18-iqaluit-noaa-gfs.json"
+    "capture": "2026-12-05T14:25:39Z",
+    "forecast": -3.9,
+    "path": "receipts/2026-12/20261205T12-iqaluit-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-05T02:21:47Z",
-    "forecast": -1.9,
-    "path": "receipts/2026-12/20261205T00-iqaluit-noaa-gfs.json"
+    "capture": "2026-12-05T20:22:15Z",
+    "forecast": -9.9,
+    "path": "receipts/2026-12/20261205T18-iqaluit-noaa-gfs.json"
    }
   }
  },
@@ -331,16 +331,16 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2026-12-09T12:00:00Z",
-   "change": 4.3,
+   "change": -7.5,
    "before": {
-    "capture": "2026-12-05T07:39:57Z",
-    "forecast": -6.8,
-    "path": "receipts/2026-12/20261205T06-iqaluit-noaa-gfs.json"
-   },
-   "after": {
     "capture": "2026-12-05T14:25:39Z",
     "forecast": -2.5,
     "path": "receipts/2026-12/20261205T12-iqaluit-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-05T20:22:15Z",
+    "forecast": -10.0,
+    "path": "receipts/2026-12/20261205T18-iqaluit-noaa-gfs.json"
    }
   }
  },

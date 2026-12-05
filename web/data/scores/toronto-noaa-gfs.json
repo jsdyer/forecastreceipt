@@ -4,9 +4,9 @@
   "day": 1,
   "period": "Afternoon",
   "eligible": 3,
-  "matched": 0,
-  "sum_error": 0,
-  "sum_absolute": 0,
+  "matched": 3,
+  "sum_error": -0.1,
+  "sum_absolute": 0.5,
   "largest_revision": {
    "valid": "2026-12-04T21:00:00Z",
    "change": 0.5,
@@ -27,9 +27,9 @@
   "day": 1,
   "period": "Evening",
   "eligible": 5,
-  "matched": 0,
-  "sum_error": 0,
-  "sum_absolute": 0,
+  "matched": 5,
+  "sum_error": 0.8,
+  "sum_absolute": 2.8,
   "largest_revision": {
    "valid": "2026-12-05T03:00:00Z",
    "change": 1.1,
@@ -49,10 +49,10 @@
   "month": "2026-12",
   "day": 1,
   "period": "Morning",
-  "eligible": 1,
-  "matched": 0,
-  "sum_error": 0,
-  "sum_absolute": 0,
+  "eligible": 5,
+  "matched": 1,
+  "sum_error": -0.5,
+  "sum_absolute": 0.5,
   "largest_revision": {
    "valid": "2026-12-05T15:00:00Z",
    "change": -0.7,
@@ -72,7 +72,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 3,
+  "eligible": 7,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -124,16 +124,16 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2026-12-07T03:00:00Z",
-   "change": -1.1,
+   "change": 1.8,
    "before": {
-    "capture": "2026-12-05T02:20:16Z",
-    "forecast": 12.4,
-    "path": "receipts/2026-12/20261205T00-toronto-noaa-gfs.json"
-   },
-   "after": {
     "capture": "2026-12-05T07:38:59Z",
     "forecast": 11.3,
     "path": "receipts/2026-12/20261205T06-toronto-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-05T14:25:07Z",
+    "forecast": 13.1,
+    "path": "receipts/2026-12/20261205T12-toronto-noaa-gfs.json"
    }
   }
  },
@@ -146,17 +146,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-06T15:00:00Z",
-   "change": 0.2,
+   "valid": "2026-12-07T12:00:00Z",
+   "change": -0.5,
    "before": {
-    "capture": "2026-12-05T02:20:16Z",
-    "forecast": 5.5,
-    "path": "receipts/2026-12/20261205T00-toronto-noaa-gfs.json"
+    "capture": "2026-12-05T07:38:59Z",
+    "forecast": 4.5,
+    "path": "receipts/2026-12/20261205T06-toronto-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-05T07:38:59Z",
-    "forecast": 5.7,
-    "path": "receipts/2026-12/20261205T06-toronto-noaa-gfs.json"
+    "capture": "2026-12-05T14:25:07Z",
+    "forecast": 4.0,
+    "path": "receipts/2026-12/20261205T12-toronto-noaa-gfs.json"
    }
   }
  },
@@ -169,17 +169,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-06T09:00:00Z",
-   "change": 0.5,
+   "valid": "2026-12-07T06:00:00Z",
+   "change": -0.9,
    "before": {
-    "capture": "2026-12-05T02:20:16Z",
-    "forecast": 4.6,
-    "path": "receipts/2026-12/20261205T00-toronto-noaa-gfs.json"
+    "capture": "2026-12-05T07:38:59Z",
+    "forecast": 9.6,
+    "path": "receipts/2026-12/20261205T06-toronto-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-05T07:38:59Z",
-    "forecast": 5.1,
-    "path": "receipts/2026-12/20261205T06-toronto-noaa-gfs.json"
+    "capture": "2026-12-05T14:25:07Z",
+    "forecast": 8.7,
+    "path": "receipts/2026-12/20261205T12-toronto-noaa-gfs.json"
    }
   }
  },
@@ -307,17 +307,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-09T00:00:00Z",
-   "change": 0.3,
+   "valid": "2026-12-09T03:00:00Z",
+   "change": -0.4,
    "before": {
-    "capture": "2026-12-04T20:24:14Z",
-    "forecast": 3.9,
-    "path": "receipts/2026-12/20261204T18-toronto-noaa-gfs.json"
+    "capture": "2026-12-05T07:38:59Z",
+    "forecast": 3.1,
+    "path": "receipts/2026-12/20261205T06-toronto-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-05T02:20:16Z",
-    "forecast": 4.2,
-    "path": "receipts/2026-12/20261205T00-toronto-noaa-gfs.json"
+    "capture": "2026-12-05T14:25:07Z",
+    "forecast": 2.7,
+    "path": "receipts/2026-12/20261205T12-toronto-noaa-gfs.json"
    }
   }
  },
@@ -330,17 +330,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-08T15:00:00Z",
-   "change": 0.3,
+   "valid": "2026-12-09T12:00:00Z",
+   "change": 2.5,
    "before": {
-    "capture": "2026-12-04T14:42:05Z",
-    "forecast": 3.3,
-    "path": "receipts/2026-12/20261204T12-toronto-noaa-gfs.json"
+    "capture": "2026-12-05T07:38:59Z",
+    "forecast": 1.4,
+    "path": "receipts/2026-12/20261205T06-toronto-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-04T20:24:14Z",
-    "forecast": 3.6,
-    "path": "receipts/2026-12/20261204T18-toronto-noaa-gfs.json"
+    "capture": "2026-12-05T14:25:07Z",
+    "forecast": 3.9,
+    "path": "receipts/2026-12/20261205T12-toronto-noaa-gfs.json"
    }
   }
  },
@@ -422,17 +422,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-09T12:00:00Z",
-   "change": -0.6,
+   "valid": "2026-12-09T15:00:00Z",
+   "change": 0.9,
    "before": {
-    "capture": "2026-12-04T14:42:05Z",
-    "forecast": 1.9,
-    "path": "receipts/2026-12/20261204T12-toronto-noaa-gfs.json"
+    "capture": "2026-12-05T07:38:59Z",
+    "forecast": 3.3,
+    "path": "receipts/2026-12/20261205T06-toronto-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-04T20:24:14Z",
-    "forecast": 1.3,
-    "path": "receipts/2026-12/20261204T18-toronto-noaa-gfs.json"
+    "capture": "2026-12-05T14:25:07Z",
+    "forecast": 4.2,
+    "path": "receipts/2026-12/20261205T12-toronto-noaa-gfs.json"
    }
   }
  },

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-05T02:21:47Z",
+ "checked": "2026-12-05T07:39:57Z",
  "stations": {
   "langley": {
    "name": "Langley Regional, BC",
@@ -1165,9 +1165,100 @@
    "capture": "2026-12-05T02:21:19Z",
    "count": 40,
    "path": "receipts/2026-12/20261205T00-yellowknife-noaa-gfs.json"
+  },
+  {
+   "station": "calgary",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-05T07:38:56Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261205T06-calgary-noaa-gfs.json"
+  },
+  {
+   "station": "charlottetown",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-05T07:39:27Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261205T06-charlottetown-noaa-gfs.json"
+  },
+  {
+   "station": "halifax",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-05T07:38:55Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261205T06-halifax-noaa-gfs.json"
+  },
+  {
+   "station": "iqaluit",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-05T07:39:57Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261205T06-iqaluit-noaa-gfs.json"
+  },
+  {
+   "station": "langley",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-05T07:38:54Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261205T06-langley-noaa-gfs.json"
+  },
+  {
+   "station": "moncton",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-05T07:39:26Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261205T06-moncton-noaa-gfs.json"
+  },
+  {
+   "station": "montreal",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-05T07:39:25Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261205T06-montreal-noaa-gfs.json"
+  },
+  {
+   "station": "regina",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-05T07:38:57Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261205T06-regina-noaa-gfs.json"
+  },
+  {
+   "station": "stjohns",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-05T07:39:28Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261205T06-stjohns-noaa-gfs.json"
+  },
+  {
+   "station": "toronto",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-05T07:38:59Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261205T06-toronto-noaa-gfs.json"
+  },
+  {
+   "station": "whitehorse",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-05T07:39:29Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261205T06-whitehorse-noaa-gfs.json"
+  },
+  {
+   "station": "winnipeg",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-05T07:38:58Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261205T06-winnipeg-noaa-gfs.json"
+  },
+  {
+   "station": "yellowknife",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-05T07:39:30Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261205T06-yellowknife-noaa-gfs.json"
   }
  ],
  "first_capture": "2026-11-19T04:43:08Z",
- "last_capture": "2026-12-05T02:21:47Z",
- "forecast_points": 5720
+ "last_capture": "2026-12-05T07:39:57Z",
+ "forecast_points": 6240
 }

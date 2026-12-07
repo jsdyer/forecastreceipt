@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 17,
+  "eligible": 21,
   "matched": 13,
   "sum_error": 6.6,
   "sum_absolute": 15.0,
@@ -72,7 +72,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 15,
+  "eligible": 19,
   "matched": 7,
   "sum_error": -6.8,
   "sum_absolute": 10.8,
@@ -100,17 +100,17 @@
   "sum_error": 0.6,
   "sum_absolute": 0.8,
   "largest_revision": {
-   "valid": "2026-12-08T18:00:00Z",
-   "change": -1.4,
+   "valid": "2026-12-08T21:00:00Z",
+   "change": -3.2,
    "before": {
-    "capture": "2026-12-06T14:20:23Z",
-    "forecast": -6.9,
-    "path": "receipts/2026-12/20261206T12-yellowknife-noaa-gfs.json"
+    "capture": "2026-12-07T02:21:33Z",
+    "forecast": -8.8,
+    "path": "receipts/2026-12/20261207T00-yellowknife-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-06T20:22:47Z",
-    "forecast": -8.3,
-    "path": "receipts/2026-12/20261206T18-yellowknife-noaa-gfs.json"
+    "capture": "2026-12-07T08:01:21Z",
+    "forecast": -12.0,
+    "path": "receipts/2026-12/20261207T06-yellowknife-noaa-gfs.json"
    }
   }
  },
@@ -118,22 +118,22 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 9,
+  "eligible": 13,
   "matched": 5,
   "sum_error": 7.0,
   "sum_absolute": 7.0,
   "largest_revision": {
-   "valid": "2026-12-08T03:00:00Z",
-   "change": -1.5,
+   "valid": "2026-12-09T00:00:00Z",
+   "change": -3.3,
    "before": {
-    "capture": "2026-12-06T02:21:54Z",
-    "forecast": -16.8,
-    "path": "receipts/2026-12/20261206T00-yellowknife-noaa-gfs.json"
+    "capture": "2026-12-07T02:21:33Z",
+    "forecast": -12.4,
+    "path": "receipts/2026-12/20261207T00-yellowknife-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-06T07:28:24Z",
-    "forecast": -18.3,
-    "path": "receipts/2026-12/20261206T06-yellowknife-noaa-gfs.json"
+    "capture": "2026-12-07T08:01:21Z",
+    "forecast": -15.7,
+    "path": "receipts/2026-12/20261207T06-yellowknife-noaa-gfs.json"
    }
   }
  },
@@ -164,7 +164,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Overnight",
-  "eligible": 7,
+  "eligible": 11,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -210,7 +210,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 2,
+  "eligible": 5,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -256,7 +256,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Overnight",
-  "eligible": 0,
+  "eligible": 3,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,

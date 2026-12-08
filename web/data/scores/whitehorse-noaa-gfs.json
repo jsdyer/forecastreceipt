@@ -72,7 +72,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 24,
+  "eligible": 32,
   "matched": 24,
   "sum_error": -105.4,
   "sum_absolute": 105.4,
@@ -164,7 +164,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Overnight",
-  "eligible": 16,
+  "eligible": 24,
   "matched": 16,
   "sum_error": -77.0,
   "sum_absolute": 77.0,
@@ -256,22 +256,22 @@
   "month": "2026-12",
   "day": 3,
   "period": "Overnight",
-  "eligible": 8,
+  "eligible": 16,
   "matched": 8,
   "sum_error": -40.4,
   "sum_absolute": 40.4,
   "largest_revision": {
-   "valid": "2026-12-08T12:00:00Z",
-   "change": 2.7,
+   "valid": "2026-12-11T12:00:00Z",
+   "change": -3.4,
    "before": {
-    "capture": "2026-12-06T02:21:52Z",
-    "forecast": -13.0,
-    "path": "receipts/2026-12/20261206T00-whitehorse-noaa-gfs.json"
+    "capture": "2026-12-08T08:23:54Z",
+    "forecast": -12.7,
+    "path": "receipts/2026-12/20261208T06-whitehorse-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-06T07:27:57Z",
-    "forecast": -10.3,
-    "path": "receipts/2026-12/20261206T06-whitehorse-noaa-gfs.json"
+    "capture": "2026-12-08T14:21:38Z",
+    "forecast": -16.1,
+    "path": "receipts/2026-12/20261208T12-whitehorse-noaa-gfs.json"
    }
   }
  },
@@ -330,17 +330,17 @@
   "sum_error": -9.3,
   "sum_absolute": 9.3,
   "largest_revision": {
-   "valid": "2026-12-10T15:00:00Z",
-   "change": 2.3,
+   "valid": "2026-12-11T15:00:00Z",
+   "change": -3.4,
    "before": {
-    "capture": "2026-12-06T14:20:22Z",
-    "forecast": -13.4,
-    "path": "receipts/2026-12/20261206T12-whitehorse-noaa-gfs.json"
+    "capture": "2026-12-08T08:23:54Z",
+    "forecast": -13.3,
+    "path": "receipts/2026-12/20261208T06-whitehorse-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-06T20:22:21Z",
-    "forecast": -11.1,
-    "path": "receipts/2026-12/20261206T18-whitehorse-noaa-gfs.json"
+    "capture": "2026-12-08T14:21:38Z",
+    "forecast": -16.7,
+    "path": "receipts/2026-12/20261208T12-whitehorse-noaa-gfs.json"
    }
   }
  },
@@ -348,7 +348,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Overnight",
-  "eligible": 0,
+  "eligible": 8,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,

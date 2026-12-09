@@ -464,9 +464,9 @@
   "day": 1,
   "period": "Afternoon",
   "eligible": 64,
-  "matched": 56,
-  "sum_error": -16.8,
-  "sum_absolute": 28.4,
+  "matched": 64,
+  "sum_error": -29.4,
+  "sum_absolute": 41.0,
   "largest_revision": {
    "valid": "2026-12-02T21:00:00Z",
    "change": 1.8,
@@ -486,10 +486,10 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 60,
-  "matched": 56,
-  "sum_error": 0.1,
-  "sum_absolute": 59.9,
+  "eligible": 64,
+  "matched": 64,
+  "sum_error": -7.6,
+  "sum_absolute": 67.6,
   "largest_revision": {
    "valid": "2026-12-02T06:00:00Z",
    "change": -1.8,
@@ -510,9 +510,9 @@
   "day": 1,
   "period": "Morning",
   "eligible": 64,
-  "matched": 56,
-  "sum_error": 41.6,
-  "sum_absolute": 66.8,
+  "matched": 64,
+  "sum_error": 38.3,
+  "sum_absolute": 70.9,
   "largest_revision": {
    "valid": "2026-12-02T15:00:00Z",
    "change": 2.4,
@@ -532,10 +532,10 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 64,
-  "matched": 56,
-  "sum_error": 51.6,
-  "sum_absolute": 81.6,
+  "eligible": 70,
+  "matched": 64,
+  "sum_error": 43.1,
+  "sum_absolute": 90.1,
   "largest_revision": {
    "valid": "2026-12-02T09:00:00Z",
    "change": -1.7,
@@ -556,21 +556,21 @@
   "day": 2,
   "period": "Afternoon",
   "eligible": 64,
-  "matched": 56,
-  "sum_error": -33.3,
-  "sum_absolute": 43.5,
+  "matched": 64,
+  "sum_error": -38.9,
+  "sum_absolute": 49.1,
   "largest_revision": {
-   "valid": "2026-12-06T21:00:00Z",
-   "change": 2.3,
+   "valid": "2026-12-10T21:00:00Z",
+   "change": -2.5,
    "before": {
-    "capture": "2026-12-05T07:38:54Z",
-    "forecast": 6.3,
-    "path": "receipts/2026-12/20261205T06-langley-noaa-gfs.json"
+    "capture": "2026-12-09T02:21:41Z",
+    "forecast": 10.8,
+    "path": "receipts/2026-12/20261209T00-langley-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-05T14:24:35Z",
-    "forecast": 8.6,
-    "path": "receipts/2026-12/20261205T12-langley-noaa-gfs.json"
+    "capture": "2026-12-09T14:29:52Z",
+    "forecast": 8.3,
+    "path": "receipts/2026-12/20261209T12-langley-noaa-gfs.json"
    }
   }
  },
@@ -578,22 +578,22 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 60,
-  "matched": 56,
-  "sum_error": -9.9,
-  "sum_absolute": 62.9,
+  "eligible": 64,
+  "matched": 64,
+  "sum_error": -16.9,
+  "sum_absolute": 69.9,
   "largest_revision": {
-   "valid": "2026-12-09T06:00:00Z",
-   "change": -1.2,
+   "valid": "2026-12-11T06:00:00Z",
+   "change": -1.3,
    "before": {
-    "capture": "2026-12-07T02:20:20Z",
-    "forecast": 6.9,
-    "path": "receipts/2026-12/20261207T00-langley-noaa-gfs.json"
+    "capture": "2026-12-09T02:21:41Z",
+    "forecast": 5.4,
+    "path": "receipts/2026-12/20261209T00-langley-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-07T08:00:11Z",
-    "forecast": 5.7,
-    "path": "receipts/2026-12/20261207T06-langley-noaa-gfs.json"
+    "capture": "2026-12-09T14:29:52Z",
+    "forecast": 4.1,
+    "path": "receipts/2026-12/20261209T12-langley-noaa-gfs.json"
    }
   }
  },
@@ -602,21 +602,21 @@
   "day": 2,
   "period": "Morning",
   "eligible": 64,
-  "matched": 56,
-  "sum_error": 38.3,
-  "sum_absolute": 71.1,
+  "matched": 64,
+  "sum_error": 32.4,
+  "sum_absolute": 77.0,
   "largest_revision": {
-   "valid": "2026-12-02T15:00:00Z",
-   "change": -1.2,
+   "valid": "2026-12-10T18:00:00Z",
+   "change": 1.9,
    "before": {
-    "capture": "2026-12-01T01:56:19Z",
-    "forecast": 5.3,
-    "path": "receipts/2026-12/20261201T00-langley-noaa-gfs.json"
+    "capture": "2026-12-09T02:21:41Z",
+    "forecast": 9.9,
+    "path": "receipts/2026-12/20261209T00-langley-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-01T08:26:43Z",
-    "forecast": 4.1,
-    "path": "receipts/2026-12/20261201T06-langley-noaa-gfs.json"
+    "capture": "2026-12-09T14:29:52Z",
+    "forecast": 11.8,
+    "path": "receipts/2026-12/20261209T12-langley-noaa-gfs.json"
    }
   }
  },
@@ -624,22 +624,22 @@
   "month": "2026-12",
   "day": 2,
   "period": "Overnight",
-  "eligible": 64,
-  "matched": 56,
-  "sum_error": 61.6,
-  "sum_absolute": 92.0,
+  "eligible": 72,
+  "matched": 64,
+  "sum_error": 50.5,
+  "sum_absolute": 103.1,
   "largest_revision": {
-   "valid": "2026-12-06T09:00:00Z",
-   "change": 1.6,
+   "valid": "2026-12-11T09:00:00Z",
+   "change": -1.9,
    "before": {
-    "capture": "2026-12-04T14:19:37Z",
-    "forecast": 4.5,
-    "path": "receipts/2026-12/20261204T12-langley-noaa-gfs.json"
+    "capture": "2026-12-09T02:21:41Z",
+    "forecast": 5.4,
+    "path": "receipts/2026-12/20261209T00-langley-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-04T20:24:08Z",
-    "forecast": 6.1,
-    "path": "receipts/2026-12/20261204T18-langley-noaa-gfs.json"
+    "capture": "2026-12-09T14:29:52Z",
+    "forecast": 3.5,
+    "path": "receipts/2026-12/20261209T12-langley-noaa-gfs.json"
    }
   }
  },
@@ -648,9 +648,9 @@
   "day": 3,
   "period": "Afternoon",
   "eligible": 64,
-  "matched": 56,
-  "sum_error": -53.8,
-  "sum_absolute": 54.2,
+  "matched": 64,
+  "sum_error": -57.3,
+  "sum_absolute": 58.5,
   "largest_revision": {
    "valid": "2026-12-10T21:00:00Z",
    "change": 2.7,
@@ -670,10 +670,10 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 60,
-  "matched": 56,
-  "sum_error": -26.1,
-  "sum_absolute": 59.9,
+  "eligible": 64,
+  "matched": 64,
+  "sum_error": -21.6,
+  "sum_absolute": 66.2,
   "largest_revision": {
    "valid": "2026-12-10T06:00:00Z",
    "change": -2.7,
@@ -694,9 +694,9 @@
   "day": 3,
   "period": "Morning",
   "eligible": 64,
-  "matched": 56,
-  "sum_error": 13.7,
-  "sum_absolute": 65.9,
+  "matched": 64,
+  "sum_error": 6.0,
+  "sum_absolute": 73.6,
   "largest_revision": {
    "valid": "2026-12-05T15:00:00Z",
    "change": 2.1,
@@ -716,10 +716,10 @@
   "month": "2026-12",
   "day": 3,
   "period": "Overnight",
-  "eligible": 64,
-  "matched": 56,
-  "sum_error": 35.5,
-  "sum_absolute": 90.3,
+  "eligible": 72,
+  "matched": 64,
+  "sum_error": 18.1,
+  "sum_absolute": 107.7,
   "largest_revision": {
    "valid": "2026-12-04T12:00:00Z",
    "change": 3.0,
@@ -740,9 +740,9 @@
   "day": 4,
   "period": "Afternoon",
   "eligible": 64,
-  "matched": 56,
-  "sum_error": -71.9,
-  "sum_absolute": 72.3,
+  "matched": 64,
+  "sum_error": -75.8,
+  "sum_absolute": 83.0,
   "largest_revision": {
    "valid": "2026-12-10T00:00:00Z",
    "change": 3.4,
@@ -762,10 +762,10 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 60,
-  "matched": 56,
-  "sum_error": -54.6,
-  "sum_absolute": 70.4,
+  "eligible": 64,
+  "matched": 64,
+  "sum_error": -52.6,
+  "sum_absolute": 74.4,
   "largest_revision": {
    "valid": "2026-12-09T06:00:00Z",
    "change": -3.9,
@@ -786,9 +786,9 @@
   "day": 4,
   "period": "Morning",
   "eligible": 64,
-  "matched": 56,
-  "sum_error": -25.0,
-  "sum_absolute": 85.0,
+  "matched": 64,
+  "sum_error": -44.4,
+  "sum_absolute": 104.4,
   "largest_revision": {
    "valid": "2026-12-04T15:00:00Z",
    "change": 3.5,
@@ -808,10 +808,10 @@
   "month": "2026-12",
   "day": 4,
   "period": "Overnight",
-  "eligible": 64,
-  "matched": 56,
-  "sum_error": -0.7,
-  "sum_absolute": 87.5,
+  "eligible": 72,
+  "matched": 64,
+  "sum_error": -26.7,
+  "sum_absolute": 113.5,
   "largest_revision": {
    "valid": "2026-12-10T12:00:00Z",
    "change": -2.8,
@@ -832,9 +832,9 @@
   "day": 5,
   "period": "Afternoon",
   "eligible": 64,
-  "matched": 56,
-  "sum_error": -77.1,
-  "sum_absolute": 90.9,
+  "matched": 64,
+  "sum_error": -96.0,
+  "sum_absolute": 110.4,
   "largest_revision": {
    "valid": "2026-12-01T21:00:00Z",
    "change": 3.2,
@@ -854,10 +854,10 @@
   "month": "2026-12",
   "day": 5,
   "period": "Evening",
-  "eligible": 60,
-  "matched": 56,
-  "sum_error": -79.9,
-  "sum_absolute": 105.1,
+  "eligible": 64,
+  "matched": 64,
+  "sum_error": -65.0,
+  "sum_absolute": 122.0,
   "largest_revision": {
    "valid": "2026-12-10T06:00:00Z",
    "change": 3.8,
@@ -878,9 +878,9 @@
   "day": 5,
   "period": "Morning",
   "eligible": 64,
-  "matched": 56,
-  "sum_error": -36.2,
-  "sum_absolute": 87.8,
+  "matched": 64,
+  "sum_error": -68.4,
+  "sum_absolute": 120.0,
   "largest_revision": {
    "valid": "2026-12-10T18:00:00Z",
    "change": 4.9,
@@ -900,10 +900,10 @@
   "month": "2026-12",
   "day": 5,
   "period": "Overnight",
-  "eligible": 64,
-  "matched": 56,
-  "sum_error": -11.0,
-  "sum_absolute": 109.2,
+  "eligible": 72,
+  "matched": 64,
+  "sum_error": -42.5,
+  "sum_absolute": 140.7,
   "largest_revision": {
    "valid": "2026-12-05T12:00:00Z",
    "change": -4.1,

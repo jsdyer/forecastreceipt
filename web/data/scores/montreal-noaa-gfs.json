@@ -49,7 +49,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Morning",
-  "eligible": 39,
+  "eligible": 43,
   "matched": 39,
   "sum_error": 46.0,
   "sum_absolute": 58.2,
@@ -72,7 +72,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 41,
+  "eligible": 45,
   "matched": 38,
   "sum_error": 35.8,
   "sum_absolute": 46.8,
@@ -141,7 +141,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Morning",
-  "eligible": 33,
+  "eligible": 36,
   "matched": 33,
   "sum_error": 21.6,
   "sum_absolute": 35.2,
@@ -164,7 +164,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Overnight",
-  "eligible": 35,
+  "eligible": 38,
   "matched": 31,
   "sum_error": 27.1,
   "sum_absolute": 33.5,
@@ -233,7 +233,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Morning",
-  "eligible": 25,
+  "eligible": 29,
   "matched": 25,
   "sum_error": 10.2,
   "sum_absolute": 41.0,
@@ -256,7 +256,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Overnight",
-  "eligible": 27,
+  "eligible": 31,
   "matched": 23,
   "sum_error": 7.8,
   "sum_absolute": 17.6,
@@ -325,7 +325,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Morning",
-  "eligible": 17,
+  "eligible": 21,
   "matched": 17,
   "sum_error": 33.3,
   "sum_absolute": 40.7,
@@ -348,7 +348,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Overnight",
-  "eligible": 19,
+  "eligible": 23,
   "matched": 15,
   "sum_error": 27.5,
   "sum_absolute": 27.5,
@@ -376,17 +376,17 @@
   "sum_error": 20.2,
   "sum_absolute": 20.2,
   "largest_revision": {
-   "valid": "2026-12-08T21:00:00Z",
-   "change": 1.4,
+   "valid": "2026-12-14T18:00:00Z",
+   "change": -1.8,
    "before": {
-    "capture": "2026-12-04T14:42:06Z",
-    "forecast": 3.3,
-    "path": "receipts/2026-12/20261204T12-montreal-noaa-gfs.json"
+    "capture": "2026-12-10T08:23:02Z",
+    "forecast": 7.9,
+    "path": "receipts/2026-12/20261210T06-montreal-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-04T20:24:40Z",
-    "forecast": 4.7,
-    "path": "receipts/2026-12/20261204T18-montreal-noaa-gfs.json"
+    "capture": "2026-12-10T14:25:13Z",
+    "forecast": 6.1,
+    "path": "receipts/2026-12/20261210T12-montreal-noaa-gfs.json"
    }
   }
  },
@@ -399,17 +399,17 @@
   "sum_error": 3.4,
   "sum_absolute": 11.0,
   "largest_revision": {
-   "valid": "2026-12-14T00:00:00Z",
-   "change": -1.4,
+   "valid": "2026-12-15T03:00:00Z",
+   "change": -3.3,
    "before": {
-    "capture": "2026-12-09T02:22:18Z",
-    "forecast": 4.6,
-    "path": "receipts/2026-12/20261209T00-montreal-noaa-gfs.json"
+    "capture": "2026-12-10T08:23:02Z",
+    "forecast": 11.4,
+    "path": "receipts/2026-12/20261210T06-montreal-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-09T14:30:29Z",
-    "forecast": 3.2,
-    "path": "receipts/2026-12/20261209T12-montreal-noaa-gfs.json"
+    "capture": "2026-12-10T14:25:13Z",
+    "forecast": 8.1,
+    "path": "receipts/2026-12/20261210T12-montreal-noaa-gfs.json"
    }
   }
  },
@@ -417,7 +417,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Morning",
-  "eligible": 9,
+  "eligible": 13,
   "matched": 9,
   "sum_error": 20.3,
   "sum_absolute": 20.3,
@@ -440,22 +440,22 @@
   "month": "2026-12",
   "day": 5,
   "period": "Overnight",
-  "eligible": 11,
+  "eligible": 15,
   "matched": 7,
   "sum_error": 11.4,
   "sum_absolute": 11.4,
   "largest_revision": {
-   "valid": "2026-12-10T06:00:00Z",
-   "change": -1.4,
+   "valid": "2026-12-15T06:00:00Z",
+   "change": -4.0,
    "before": {
-    "capture": "2026-12-05T07:39:25Z",
-    "forecast": 1.7,
-    "path": "receipts/2026-12/20261205T06-montreal-noaa-gfs.json"
+    "capture": "2026-12-10T08:23:02Z",
+    "forecast": 12.4,
+    "path": "receipts/2026-12/20261210T06-montreal-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-05T14:25:08Z",
-    "forecast": 0.3,
-    "path": "receipts/2026-12/20261205T12-montreal-noaa-gfs.json"
+    "capture": "2026-12-10T14:25:13Z",
+    "forecast": 8.4,
+    "path": "receipts/2026-12/20261210T12-montreal-noaa-gfs.json"
    }
   }
  }

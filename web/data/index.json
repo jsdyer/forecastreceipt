@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-12T03:15:54Z",
+ "checked": "2026-12-12T04:06:39Z",
  "stations": {
   "langley": {
    "name": "Langley Regional, BC",
@@ -101,79 +101,79 @@
  "status": {
   "langley": {
    "noaa-gfs": "Captured for this six-hour window.",
-   "openweather": "Awaiting a configured OpenWeather feed.",
+   "openweather": "Latest fetch unavailable (HTTP 401). Previous receipts are retained.",
    "metoffice-global-spot": "Captured for this six-hour window.",
    "observed": "Retrieved"
   },
   "halifax": {
    "noaa-gfs": "Captured for this six-hour window.",
-   "openweather": "Awaiting a configured OpenWeather feed.",
+   "openweather": "Latest fetch unavailable (HTTP 401). Previous receipts are retained.",
    "metoffice-global-spot": "Captured for this six-hour window.",
    "observed": "Retrieved"
   },
   "calgary": {
    "noaa-gfs": "Captured for this six-hour window.",
-   "openweather": "Awaiting a configured OpenWeather feed.",
+   "openweather": "Latest fetch unavailable (HTTP 401). Previous receipts are retained.",
    "metoffice-global-spot": "Captured for this six-hour window.",
    "observed": "Retrieved"
   },
   "regina": {
    "noaa-gfs": "Captured for this six-hour window.",
-   "openweather": "Awaiting a configured OpenWeather feed.",
+   "openweather": "Latest fetch unavailable (HTTP 401). Previous receipts are retained.",
    "metoffice-global-spot": "Captured for this six-hour window.",
    "observed": "Retrieved"
   },
   "winnipeg": {
    "noaa-gfs": "Captured for this six-hour window.",
-   "openweather": "Awaiting a configured OpenWeather feed.",
+   "openweather": "Latest fetch unavailable (HTTP 401). Previous receipts are retained.",
    "metoffice-global-spot": "Captured for this six-hour window.",
    "observed": "Retrieved"
   },
   "toronto": {
    "noaa-gfs": "Captured for this six-hour window.",
-   "openweather": "Awaiting a configured OpenWeather feed.",
+   "openweather": "Latest fetch unavailable (HTTP 401). Previous receipts are retained.",
    "metoffice-global-spot": "Captured for this six-hour window.",
    "observed": "Retrieved"
   },
   "montreal": {
    "noaa-gfs": "Captured for this six-hour window.",
-   "openweather": "Awaiting a configured OpenWeather feed.",
+   "openweather": "Latest fetch unavailable (HTTP 401). Previous receipts are retained.",
    "metoffice-global-spot": "Captured for this six-hour window.",
    "observed": "Retrieved"
   },
   "moncton": {
    "noaa-gfs": "Captured for this six-hour window.",
-   "openweather": "Awaiting a configured OpenWeather feed.",
+   "openweather": "Latest fetch unavailable (HTTP 401). Previous receipts are retained.",
    "metoffice-global-spot": "Captured for this six-hour window.",
    "observed": "Retrieved"
   },
   "charlottetown": {
    "noaa-gfs": "Captured for this six-hour window.",
-   "openweather": "Awaiting a configured OpenWeather feed.",
+   "openweather": "Latest fetch unavailable (HTTP 401). Previous receipts are retained.",
    "metoffice-global-spot": "Captured for this six-hour window.",
    "observed": "Retrieved"
   },
   "stjohns": {
    "noaa-gfs": "Captured for this six-hour window.",
-   "openweather": "Awaiting a configured OpenWeather feed.",
+   "openweather": "Latest fetch unavailable (HTTP 401). Previous receipts are retained.",
    "metoffice-global-spot": "Captured for this six-hour window.",
    "observed": "Retrieved"
   },
   "whitehorse": {
    "noaa-gfs": "Captured for this six-hour window.",
-   "openweather": "Awaiting a configured OpenWeather feed.",
+   "openweather": "Latest fetch unavailable (HTTP 401). Previous receipts are retained.",
    "metoffice-global-spot": "Captured for this six-hour window.",
    "observed": "Retrieved"
   },
   "yellowknife": {
    "noaa-gfs": "Captured for this six-hour window.",
-   "openweather": "Awaiting a configured OpenWeather feed.",
+   "openweather": "Latest fetch unavailable (HTTP 401). Previous receipts are retained.",
    "metoffice-global-spot": "Captured for this six-hour window.",
    "observed": "Retrieved"
   },
   "iqaluit": {
    "noaa-gfs": "Captured for this six-hour window.",
-   "openweather": "Awaiting a configured OpenWeather feed.",
+   "openweather": "Latest fetch unavailable (HTTP 401). Previous receipts are retained.",
    "metoffice-global-spot": "Captured for this six-hour window.",
    "observed": "Retrieved"
   }

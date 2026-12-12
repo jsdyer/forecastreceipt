@@ -1,0 +1,53 @@
+{
+ "provider": "metoffice-global-spot",
+ "station_id": "2101303",
+ "coordinates": {
+  "latitude": 60.709444,
+  "longitude": -135.067222
+ },
+ "capture_utc": "2026-12-12T20:23:15Z",
+ "model_initialization_utc": "2026-12-12T19:00:00Z",
+ "provider_issue_utc": null,
+ "units": "°C",
+ "attribution": "Powered by Met Office data",
+ "data_license": "https://datahub.metoffice.gov.uk/support/faqs",
+ "content_license": "https://datahub.metoffice.gov.uk/support/faqs",
+ "columns": [
+  "valid_utc",
+  "forecast_c"
+ ],
+ "points": [
+  [
+   "2026-12-12T21:00:00Z",
+   -2.11
+  ],
+  [
+   "2026-12-13T00:00:00Z",
+   -2.86
+  ],
+  [
+   "2026-12-13T03:00:00Z",
+   -3.84
+  ],
+  [
+   "2026-12-13T06:00:00Z",
+   -4.58
+  ],
+  [
+   "2026-12-13T09:00:00Z",
+   -4.54
+  ],
+  [
+   "2026-12-13T12:00:00Z",
+   -5.85
+  ],
+  [
+   "2026-12-13T15:00:00Z",
+   -6.1
+  ],
+  [
+   "2026-12-13T18:00:00Z",
+   -5.23
+  ]
+ ]
+}

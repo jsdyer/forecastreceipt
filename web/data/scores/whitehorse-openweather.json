@@ -8,17 +8,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-12T21:00:00Z",
-   "change": 0.75,
+   "valid": "2026-12-13T00:00:00Z",
+   "change": 3.79,
    "before": {
-    "capture": "2026-12-12T08:23:11Z",
-    "forecast": -8.49,
-    "path": "receipts/2026-12/20261212T06-whitehorse-openweather.json"
+    "capture": "2026-12-12T14:24:14Z",
+    "forecast": -9.29,
+    "path": "receipts/2026-12/20261212T12-whitehorse-openweather.json"
    },
    "after": {
-    "capture": "2026-12-12T14:24:14Z",
-    "forecast": -7.74,
-    "path": "receipts/2026-12/20261212T12-whitehorse-openweather.json"
+    "capture": "2026-12-12T20:23:14Z",
+    "forecast": -5.5,
+    "path": "receipts/2026-12/20261212T18-whitehorse-openweather.json"
    }
   }
  },
@@ -31,17 +31,17 @@
   "sum_error": 0.03,
   "sum_absolute": 0.03,
   "largest_revision": {
-   "valid": "2026-12-13T06:00:00Z",
-   "change": 0.78,
+   "valid": "2026-12-13T03:00:00Z",
+   "change": 2.33,
    "before": {
-    "capture": "2026-12-12T08:23:11Z",
-    "forecast": -10.72,
-    "path": "receipts/2026-12/20261212T06-whitehorse-openweather.json"
+    "capture": "2026-12-12T14:24:14Z",
+    "forecast": -10.38,
+    "path": "receipts/2026-12/20261212T12-whitehorse-openweather.json"
    },
    "after": {
-    "capture": "2026-12-12T14:24:14Z",
-    "forecast": -9.94,
-    "path": "receipts/2026-12/20261212T12-whitehorse-openweather.json"
+    "capture": "2026-12-12T20:23:14Z",
+    "forecast": -8.05,
+    "path": "receipts/2026-12/20261212T18-whitehorse-openweather.json"
    }
   }
  },
@@ -49,7 +49,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Morning",
-  "eligible": 0,
+  "eligible": 6,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -238,17 +238,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-14T15:00:00Z",
-   "change": -0.71,
+   "valid": "2026-12-15T15:00:00Z",
+   "change": -3.71,
    "before": {
-    "capture": "2026-12-12T08:23:11Z",
-    "forecast": -8.16,
-    "path": "receipts/2026-12/20261212T06-whitehorse-openweather.json"
+    "capture": "2026-12-12T14:24:14Z",
+    "forecast": -7.43,
+    "path": "receipts/2026-12/20261212T12-whitehorse-openweather.json"
    },
    "after": {
-    "capture": "2026-12-12T14:24:14Z",
-    "forecast": -8.87,
-    "path": "receipts/2026-12/20261212T12-whitehorse-openweather.json"
+    "capture": "2026-12-12T20:23:14Z",
+    "forecast": -11.14,
+    "path": "receipts/2026-12/20261212T18-whitehorse-openweather.json"
    }
   }
  },
@@ -261,17 +261,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-14T12:00:00Z",
-   "change": 3.01,
+   "valid": "2026-12-15T09:00:00Z",
+   "change": 4.16,
    "before": {
-    "capture": "2026-12-12T04:31:09Z",
-    "forecast": -10.54,
-    "path": "receipts/2026-12/20261212T00-whitehorse-openweather.json"
+    "capture": "2026-12-12T14:24:14Z",
+    "forecast": -11.52,
+    "path": "receipts/2026-12/20261212T12-whitehorse-openweather.json"
    },
    "after": {
-    "capture": "2026-12-12T08:23:11Z",
-    "forecast": -7.53,
-    "path": "receipts/2026-12/20261212T06-whitehorse-openweather.json"
+    "capture": "2026-12-12T20:23:14Z",
+    "forecast": -7.36,
+    "path": "receipts/2026-12/20261212T18-whitehorse-openweather.json"
    }
   }
  },

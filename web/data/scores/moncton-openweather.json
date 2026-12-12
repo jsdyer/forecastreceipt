@@ -3,7 +3,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Afternoon",
-  "eligible": 0,
+  "eligible": 3,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -31,17 +31,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-13T03:00:00Z",
-   "change": 1.91,
+   "valid": "2026-12-13T00:00:00Z",
+   "change": 2.71,
    "before": {
-    "capture": "2026-12-12T08:22:37Z",
-    "forecast": -1.98,
-    "path": "receipts/2026-12/20261212T06-moncton-openweather.json"
+    "capture": "2026-12-12T14:23:42Z",
+    "forecast": -0.71,
+    "path": "receipts/2026-12/20261212T12-moncton-openweather.json"
    },
    "after": {
-    "capture": "2026-12-12T14:23:42Z",
-    "forecast": -0.07,
-    "path": "receipts/2026-12/20261212T12-moncton-openweather.json"
+    "capture": "2026-12-12T20:22:43Z",
+    "forecast": 2,
+    "path": "receipts/2026-12/20261212T18-moncton-openweather.json"
    }
   }
  },
@@ -49,7 +49,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Morning",
-  "eligible": 2,
+  "eligible": 5,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -77,17 +77,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-13T06:00:00Z",
-   "change": 1.46,
+   "valid": "2026-12-13T09:00:00Z",
+   "change": -2.03,
    "before": {
-    "capture": "2026-12-12T04:31:08Z",
-    "forecast": -2.13,
-    "path": "receipts/2026-12/20261212T00-moncton-openweather.json"
+    "capture": "2026-12-12T14:23:42Z",
+    "forecast": -1.26,
+    "path": "receipts/2026-12/20261212T12-moncton-openweather.json"
    },
    "after": {
-    "capture": "2026-12-12T08:22:37Z",
-    "forecast": -0.67,
-    "path": "receipts/2026-12/20261212T06-moncton-openweather.json"
+    "capture": "2026-12-12T20:22:43Z",
+    "forecast": -3.29,
+    "path": "receipts/2026-12/20261212T18-moncton-openweather.json"
    }
   }
  },
@@ -124,16 +124,16 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2026-12-14T00:00:00Z",
-   "change": 0.15,
+   "change": 0.5,
    "before": {
-    "capture": "2026-12-12T08:22:37Z",
-    "forecast": -2.88,
-    "path": "receipts/2026-12/20261212T06-moncton-openweather.json"
-   },
-   "after": {
     "capture": "2026-12-12T14:23:42Z",
     "forecast": -2.73,
     "path": "receipts/2026-12/20261212T12-moncton-openweather.json"
+   },
+   "after": {
+    "capture": "2026-12-12T20:22:43Z",
+    "forecast": -2.23,
+    "path": "receipts/2026-12/20261212T18-moncton-openweather.json"
    }
   }
  },

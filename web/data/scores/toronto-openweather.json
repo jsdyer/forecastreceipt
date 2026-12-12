@@ -3,7 +3,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Afternoon",
-  "eligible": 0,
+  "eligible": 3,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -49,7 +49,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Morning",
-  "eligible": 2,
+  "eligible": 5,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -146,17 +146,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-13T12:00:00Z",
-   "change": 0.54,
+   "valid": "2026-12-14T12:00:00Z",
+   "change": 4.33,
    "before": {
-    "capture": "2026-12-12T04:31:07Z",
-    "forecast": 9,
-    "path": "receipts/2026-12/20261212T00-toronto-openweather.json"
+    "capture": "2026-12-12T14:23:37Z",
+    "forecast": 3.77,
+    "path": "receipts/2026-12/20261212T12-toronto-openweather.json"
    },
    "after": {
-    "capture": "2026-12-12T08:22:07Z",
-    "forecast": 9.54,
-    "path": "receipts/2026-12/20261212T06-toronto-openweather.json"
+    "capture": "2026-12-12T20:22:14Z",
+    "forecast": 8.1,
+    "path": "receipts/2026-12/20261212T18-toronto-openweather.json"
    }
   }
  },

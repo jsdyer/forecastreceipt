@@ -60,6 +60,27 @@ async function showHour() {
   text('history-result', summary + ' ' + outcome + (missing ? ' Some receipt files could not be loaded.' : ''));
 }
 
+function coverageLinks(station, provider) {
+  const counts = new Map();
+  for (const r of catalog.receipts) if(r.station===station) counts.set(r.provider,(counts.get(r.provider)||0)+1);
+  for(const opt of el('provider').options) {
+    const n=counts.get(opt.value)||0;
+    opt.textContent=catalog.providers[opt.value]+' · '+(n===1?'1 receipt':n+' receipts');
+  }
+  const links=[];
+  for(const [id,name] of Object.entries(catalog.providers)){
+    if(id===provider || !counts.has(id))continue;
+    const a=document.createElement('a');a.href='?'+new URLSearchParams({station,provider:id});
+    a.textContent=name+' ('+counts.get(id)+')';
+    a.addEventListener('click',event=>{
+      if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+      event.preventDefault();el('provider').value=id;changeSeries();
+    });
+    if(links.length)links.push(' · ');links.push(a);
+  }
+  el('other-sources').replaceChildren(...(links.length?['Other saved sources at this airport: ',...links]:[]));
+}
+
 function chart() {
   if (!series) return;
   const settings = new URL(location.href);
@@ -68,7 +89,14 @@ function chart() {
   settings.hash='accuracy';
   el('share-chart').href=settings.href;
   text('chart-name',catalog.stations[series.station].name + ' · ' + catalog.providers[series.provider]);
-  if (series.daily) plot(selectCells(series.daily,el('month').value,el('day').value,el('period').value));
+  if (series.daily) {
+    const chosen=selectCells(series.daily,el('month').value,el('day').value,el('period').value);
+    plot(chosen);
+    if (!chosen.some(row=>row.matched)) {
+      const hasMatches=series.cells.some(row=>row.matched);
+      text('comparison',hasMatches?'This filter excludes all matched readings. Choose all months, lead times and times of day to see the available pairs.':series.pending || 'Waiting for the first matching station reading.');
+    }
+  }
   else {
     el('plot-area').hidden=true;
     text('comparison','The daily chart could not load. The archive scores below are still available.');
@@ -146,6 +174,9 @@ async function changeSeries() {
   const mine = ++selection; ++version; ++hourRequest;
   el('hour-panel').hidden = true;
   series=null;
+  el('saved-receipts').hidden=false;
+  el('jump-scores').hidden=false;
+  text('other-sources','');
   el('accuracy').hidden=true;
   el('receipt').disabled=true;
   el('rows').replaceChildren();
@@ -168,7 +199,12 @@ async function changeSeries() {
     if (mine !== selection) return;
     const receipts = catalog.receipts.filter(x => x.station === station && x.provider === provider).sort((a,b) => b.capture.localeCompare(a.capture));
     series = {station, provider, cells, observed, receipts, daily};
-    el("accuracy").hidden=false;
+    coverageLinks(station,provider);
+    const url=new URL(location.href);
+    url.searchParams.set('station',station);url.searchParams.set('provider',provider);history.replaceState(null,'',url);
+    el('accuracy').hidden=!receipts.length;
+    el('jump-scores').hidden=!receipts.length;
+    el('saved-receipts').hidden=!receipts.length;
     const firstDayOnly = provider === 'metoffice-global-spot';
     el('met-view').href = '?station=' + encodeURIComponent(station) + '&provider=metoffice-global-spot';
     el('all-forecasts').href = '?station=' + encodeURIComponent(station);
@@ -202,6 +238,7 @@ async function changeSeries() {
       .filter(item => item && statusFor(item.valid, observed[item.valid], catalog.checked) === 'Matched')
       .sort((a, b) => b.valid.localeCompare(a.valid) || b.after.capture.localeCompare(a.after.capture))[0];
     if (example) {
+      el('example-link').href='#hour-panel';el('example-link').textContent='See the forecasts for this hour ↓';
       const local = new Intl.DateTimeFormat('en-CA', {timeZone: st.zone, dateStyle: 'medium', timeStyle: 'short'});
       text('example', `For ${local.format(new Date(example.valid))} at ${st.name}, ${catalog.providers[provider]} forecast ${temp(example.after.forecast)}. The airport measured ${temp(observed[example.valid][0])}.`);
       el('receipt').value = example.after.path;
@@ -214,10 +251,23 @@ async function changeSeries() {
       };
     } else {
       const score = summarize(cells);
+      if(receipts.length && !score.matched){
+        const oldest=await savedReceipt(receipts.at(-1).path);
+        if(mine!==selection)return;
+        const when=oldest.points[0]?.[0];
+        const local=new Intl.DateTimeFormat('en-CA',{timeZone:st.zone,month:'short',day:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'});
+        const points=receipts.reduce((n,r)=>n+r.count,0);
+        const source=catalog.providers[provider];
+        series.pending=source+' has '+points+' saved forecast points at '+st.name+'. '+
+          (when?'The first is for '+local.format(new Date(when))+'. ':'')+
+          (last?'The latest saved ECCC temperature is for '+local.format(new Date(last[0]))+'. ':'')+
+          'An accuracy score appears when a forecast hour and an unflagged station reading match.';
+        el('example-link').href='#saved-receipts';el('example-link').textContent='See the saved forecast hours ↓';el('example-link').hidden=false;
+      }
       text('example', score.matched
-        ? `At ${st.name}, the forecasts differed from the thermometer by ${temp(score.mae)} on average across ${score.matched} matched forecast points.`
-        : receipts.length ? `Forecasts for ${st.name} are saved. A comparison appears when a matching airport reading arrives.`
-        : `There are no saved forecasts from ${catalog.providers[provider]} at ${st.name}. Choose another forecast source.`);
+        ? `At ${st.name}, ${catalog.providers[provider]} forecasts differed from the thermometer by ${temp(score.mae)} on average across ${score.matched} matched forecast points.`
+        : receipts.length ? series.pending
+        : `There are no saved forecasts from ${catalog.providers[provider]} at ${st.name}. Choose one of the saved sources above.`);
     }
     metrics(); await receipt(example?.valid);
   } catch {
@@ -239,7 +289,7 @@ async function start() {
     }
     const firstStation = el('station').value;
     const available = catalog.receipts.filter(r => r.station === firstStation);
-    const initial = available.find(r => r.provider === 'openweather') ?? available[0] ?? catalog.receipts[0];
+    const initial = available.find(r => r.provider === 'noaa-gfs') ?? available[0];
     if (initial) {
       el('station').value = initial.station;
       el('provider').value = initial.provider;

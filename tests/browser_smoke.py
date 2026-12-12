@@ -56,8 +56,12 @@ def main():
                 page.select_option("#period", "Morning")
                 page.select_option("#provider", "openweather")
                 page.wait_for_function("document.querySelector('#receipt-info').textContent.includes('OpenWeather') || document.querySelector('#receipt-info').textContent.includes('no saved receipt')")
+                assert page.locator("#ow-credit .ow").is_visible()
+                assert "openweather-logo.png" in page.locator("#ow-credit .ow").evaluate(
+                    "link => getComputedStyle(link, '::before').backgroundImage")
                 page.select_option("#provider", "noaa-gfs")
                 page.wait_for_selector("#rows tr")
+                page.wait_for_selector("#ow-credit", state="hidden")
                 page.screenshot(path=str(screenshots / "desktop.png"), full_page=True)
                 page.set_viewport_size({"width": 390, "height": 844})
                 assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")

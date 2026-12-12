@@ -5,6 +5,8 @@ import json
 from score import scores
 
 BASE = "https://coolcode.ca/forecastreceipt/"
+OPENWEATHER_CREDIT = '<a class="ow" href="https://openweathermap.org/">Weather data provided by OpenWeather</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 content</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0 database</a>.'
+
 # Only airports with a matching observation series in Flight Weather.
 CODES = dict(halifax="CYHZ", calgary="CYYC", regina="CYQR", winnipeg="CYWG",
              toronto="CYYZ", montreal="CYUL", moncton="CYQM", charlottetown="CYYG",
@@ -51,6 +53,8 @@ def build_airports(stage):
             dates = sorted(r["date"] for r in cells if r["matched"])
             coverage = f"Matched local dates run from {dates[0]} to {dates[-1]}, with possible gaps." if dates else "Waiting for the first matching station reading."
             credit = '<p><a href="https://datahub.metoffice.gov.uk/">Powered by Met Office data</a>. First 24 hours.</p>' if provider == "metoffice-global-spot" else ""
+            if provider == "openweather":
+                credit = f"<p>{OPENWEATHER_CREDIT}</p>"
             parts.append(f'''<section class="card"><h2>{escape(label)}</h2>
 {credit}<p>{len(entries)} saved forecasts since {first} UTC. {coverage}</p>
 <p><a href="../../?station={key}&amp;provider={provider}&amp;day=1#accuracy">Graph daily errors at {name} →</a></p>
@@ -71,7 +75,7 @@ def build_airports(stage):
 <main><h1>{title}</h1><p>{desc}</p><p>Archive checked {checked:%Y-%m-%d %H:%M} UTC · ECCC climate station {escape(station["climate_id"])}</p>
 <p>Mean size is the average distance from the thermometer. Smaller is closer. Bias keeps the sign, so positive means too warm and negative means too cold. Each saved estimate with an unflagged reading counts, including repeated predictions for one hour. Lead starts at capture and includes the upper hour in each row. A dash means no matches. Dates and weather can differ across rows.</p>
 {''.join(parts)}<p>{flight}<a href="/weatherarchive/">Weather Archive</a> · <a href="../../#airports">Other airports</a></p>
-<p>By Jeffrey Dyer · Calculated from <a href="https://open-meteo.com/en/docs/single-runs-api">NOAA GFS via Open-Meteo</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), <a href="https://openweathermap.org/">© OpenWeather</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL</a>) where available and <a href="https://api.weather.gc.ca/collections/climate-hourly">Environment and Climate Change Canada hourly observations</a> under the <a href="https://eccc-msc.github.io/open-data/licence/readme_en/">ECCC licence</a>.</p></main></body></html>''')
+<p>By Jeffrey Dyer · Calculated from <a href="https://open-meteo.com/en/docs/single-runs-api">NOAA GFS via Open-Meteo</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>) and <a href="https://api.weather.gc.ca/collections/climate-hourly">Environment and Climate Change Canada hourly observations</a> under the <a href="https://eccc-msc.github.io/open-data/licence/readme_en/">ECCC licence</a>.</p></main></body></html>''')
     (data / "flight-codes.json").write_text(json.dumps(CODES))
     (stage / "sitemap.xml").write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
         "".join(f"<url><loc>{url}</loc></url>" for url in urls) + "</urlset>\n")

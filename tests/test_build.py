@@ -39,10 +39,16 @@ class BuildTests(unittest.TestCase):
         site = self.root / "dist"
         catalog = json.loads((site / "data/index.json").read_text())
         sitemap = (site / "sitemap.xml").read_text()
+        credit = '<a class="ow" href="https://openweathermap.org/">Weather data provided by OpenWeather</a>'
+        self.assertIn(credit, (site / "index.html").read_text())
+        self.assertIn("url(./openweather-logo.png)", (site / "style.css").read_text())
+        self.assertTrue((site / "openweather-logo.png").is_file())
         for station in catalog["stations"]:
             self.assertIn(f"/airports/{station}/", sitemap)
             page = (site / f"airports/{station}/index.html").read_text()
             self.assertIn('rel="canonical"', page)
+            has_ow = any(r["station"] == station and r["provider"] == "openweather" for r in catalog["receipts"])
+            self.assertEqual(page.count(credit), int(has_ow))
             for provider in catalog["providers"]:
                 def read(folder):
                     return json.loads((site / f"data/{folder}/{station}-{provider}.json").read_text())

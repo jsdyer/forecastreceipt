@@ -4,7 +4,7 @@
 
 <!-- coolcode:guide -->
 Try Halifax Stanfield and compare one to five days ahead. Switch from the average size of a miss to warm or cold bias. Compare two seven-day windows or look for a particular time of day. Follow the same airport into Flight Weather where available.
-Select UK Met Office Global Spot to see the next 24 hours at the same Canadian airports.
+Use the Met Office link at the top of the archive to see the next 24 hours at the same Canadian airports.
 <!-- /coolcode:guide -->
 
 ## UK Met Office forecasts at Canadian airports

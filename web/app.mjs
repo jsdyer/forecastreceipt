@@ -170,6 +170,10 @@ async function changeSeries() {
     series = {station, provider, cells, observed, receipts, daily};
     el("accuracy").hidden=false;
     const firstDayOnly = provider === 'metoffice-global-spot';
+    el('met-view').href = '?station=' + encodeURIComponent(station) + '&provider=metoffice-global-spot';
+    el('all-forecasts').href = '?station=' + encodeURIComponent(station);
+    el(firstDayOnly ? 'met-view' : 'all-forecasts').setAttribute('aria-current', 'page');
+    el(firstDayOnly ? 'all-forecasts' : 'met-view').removeAttribute('aria-current');
     el('met-credit').hidden = !firstDayOnly;
     for (const option of el('day').options) {
       option.disabled = firstDayOnly && Number(option.value) > 1;

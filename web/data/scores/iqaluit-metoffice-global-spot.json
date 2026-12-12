@@ -7,17 +7,43 @@
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-12T21:00:00Z",
+   "change": 0.85,
+   "before": {
+    "capture": "2026-12-12T01:35:35Z",
+    "forecast": -16.05,
+    "path": "receipts/2026-12/20261212T00-iqaluit-metoffice-global-spot.json"
+   },
+   "after": {
+    "capture": "2026-12-12T08:23:43Z",
+    "forecast": -15.2,
+    "path": "receipts/2026-12/20261212T06-iqaluit-metoffice-global-spot.json"
+   }
+  }
  },
  {
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
   "eligible": 1,
-  "matched": 0,
-  "sum_error": 0,
-  "sum_absolute": 0,
-  "largest_revision": null
+  "matched": 1,
+  "sum_error": 3.27,
+  "sum_absolute": 3.27,
+  "largest_revision": {
+   "valid": "2026-12-13T00:00:00Z",
+   "change": 1.66,
+   "before": {
+    "capture": "2026-12-12T01:35:35Z",
+    "forecast": -16.08,
+    "path": "receipts/2026-12/20261212T00-iqaluit-metoffice-global-spot.json"
+   },
+   "after": {
+    "capture": "2026-12-12T08:23:43Z",
+    "forecast": -14.42,
+    "path": "receipts/2026-12/20261212T06-iqaluit-metoffice-global-spot.json"
+   }
+  }
  },
  {
   "month": "2026-12",
@@ -27,16 +53,42 @@
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-12T12:00:00Z",
+   "change": 0.73,
+   "before": {
+    "capture": "2026-12-12T01:35:35Z",
+    "forecast": -17.77,
+    "path": "receipts/2026-12/20261212T00-iqaluit-metoffice-global-spot.json"
+   },
+   "after": {
+    "capture": "2026-12-12T08:23:43Z",
+    "forecast": -17.04,
+    "path": "receipts/2026-12/20261212T06-iqaluit-metoffice-global-spot.json"
+   }
+  }
  },
  {
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 0,
+  "eligible": 1,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-12T09:00:00Z",
+   "change": -0.65,
+   "before": {
+    "capture": "2026-12-12T01:35:35Z",
+    "forecast": -17.62,
+    "path": "receipts/2026-12/20261212T00-iqaluit-metoffice-global-spot.json"
+   },
+   "after": {
+    "capture": "2026-12-12T08:23:43Z",
+    "forecast": -18.27,
+    "path": "receipts/2026-12/20261212T06-iqaluit-metoffice-global-spot.json"
+   }
+  }
  }
 ]

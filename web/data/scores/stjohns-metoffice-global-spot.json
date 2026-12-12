@@ -7,17 +7,43 @@
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-12T21:00:00Z",
+   "change": -0.22,
+   "before": {
+    "capture": "2026-12-12T01:35:08Z",
+    "forecast": -0.54,
+    "path": "receipts/2026-12/20261212T00-stjohns-metoffice-global-spot.json"
+   },
+   "after": {
+    "capture": "2026-12-12T08:22:44Z",
+    "forecast": -0.76,
+    "path": "receipts/2026-12/20261212T06-stjohns-metoffice-global-spot.json"
+   }
+  }
  },
  {
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
   "eligible": 1,
-  "matched": 0,
-  "sum_error": 0,
-  "sum_absolute": 0,
-  "largest_revision": null
+  "matched": 1,
+  "sum_error": 1.42,
+  "sum_absolute": 1.42,
+  "largest_revision": {
+   "valid": "2026-12-13T00:00:00Z",
+   "change": -0.23,
+   "before": {
+    "capture": "2026-12-12T01:35:08Z",
+    "forecast": -0.66,
+    "path": "receipts/2026-12/20261212T00-stjohns-metoffice-global-spot.json"
+   },
+   "after": {
+    "capture": "2026-12-12T08:22:44Z",
+    "forecast": -0.89,
+    "path": "receipts/2026-12/20261212T06-stjohns-metoffice-global-spot.json"
+   }
+  }
  },
  {
   "month": "2026-12",
@@ -27,16 +53,42 @@
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-12T15:00:00Z",
+   "change": -0.52,
+   "before": {
+    "capture": "2026-12-12T01:35:08Z",
+    "forecast": 1.58,
+    "path": "receipts/2026-12/20261212T00-stjohns-metoffice-global-spot.json"
+   },
+   "after": {
+    "capture": "2026-12-12T08:22:44Z",
+    "forecast": 1.06,
+    "path": "receipts/2026-12/20261212T06-stjohns-metoffice-global-spot.json"
+   }
+  }
  },
  {
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 0,
+  "eligible": 1,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-12T09:00:00Z",
+   "change": 2.13,
+   "before": {
+    "capture": "2026-12-12T01:35:08Z",
+    "forecast": 4.89,
+    "path": "receipts/2026-12/20261212T00-stjohns-metoffice-global-spot.json"
+   },
+   "after": {
+    "capture": "2026-12-12T08:22:44Z",
+    "forecast": 7.02,
+    "path": "receipts/2026-12/20261212T06-stjohns-metoffice-global-spot.json"
+   }
+  }
  }
 ]

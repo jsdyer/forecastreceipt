@@ -7,17 +7,43 @@
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-12T21:00:00Z",
+   "change": 0.25,
+   "before": {
+    "capture": "2026-12-12T01:34:51Z",
+    "forecast": -3.86,
+    "path": "receipts/2026-12/20261212T00-winnipeg-metoffice-global-spot.json"
+   },
+   "after": {
+    "capture": "2026-12-12T08:22:05Z",
+    "forecast": -3.61,
+    "path": "receipts/2026-12/20261212T06-winnipeg-metoffice-global-spot.json"
+   }
+  }
  },
  {
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
   "eligible": 1,
-  "matched": 0,
-  "sum_error": 0,
-  "sum_absolute": 0,
-  "largest_revision": null
+  "matched": 1,
+  "sum_error": -1.29,
+  "sum_absolute": 1.29,
+  "largest_revision": {
+   "valid": "2026-12-13T00:00:00Z",
+   "change": 0.33,
+   "before": {
+    "capture": "2026-12-12T01:34:51Z",
+    "forecast": -5.0,
+    "path": "receipts/2026-12/20261212T00-winnipeg-metoffice-global-spot.json"
+   },
+   "after": {
+    "capture": "2026-12-12T08:22:05Z",
+    "forecast": -4.67,
+    "path": "receipts/2026-12/20261212T06-winnipeg-metoffice-global-spot.json"
+   }
+  }
  },
  {
   "month": "2026-12",
@@ -27,16 +53,42 @@
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-12T12:00:00Z",
+   "change": 0.25,
+   "before": {
+    "capture": "2026-12-12T01:34:51Z",
+    "forecast": -1.94,
+    "path": "receipts/2026-12/20261212T00-winnipeg-metoffice-global-spot.json"
+   },
+   "after": {
+    "capture": "2026-12-12T08:22:05Z",
+    "forecast": -1.69,
+    "path": "receipts/2026-12/20261212T06-winnipeg-metoffice-global-spot.json"
+   }
+  }
  },
  {
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 0,
+  "eligible": 1,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-12T09:00:00Z",
+   "change": 0.73,
+   "before": {
+    "capture": "2026-12-12T01:34:51Z",
+    "forecast": 0.06,
+    "path": "receipts/2026-12/20261212T00-winnipeg-metoffice-global-spot.json"
+   },
+   "after": {
+    "capture": "2026-12-12T08:22:05Z",
+    "forecast": 0.79,
+    "path": "receipts/2026-12/20261212T06-winnipeg-metoffice-global-spot.json"
+   }
+  }
  }
 ]

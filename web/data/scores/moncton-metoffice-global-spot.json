@@ -7,17 +7,43 @@
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-12T18:00:00Z",
+   "change": 0.1,
+   "before": {
+    "capture": "2026-12-12T01:34:57Z",
+    "forecast": 2.09,
+    "path": "receipts/2026-12/20261212T00-moncton-metoffice-global-spot.json"
+   },
+   "after": {
+    "capture": "2026-12-12T08:22:38Z",
+    "forecast": 2.19,
+    "path": "receipts/2026-12/20261212T06-moncton-metoffice-global-spot.json"
+   }
+  }
  },
  {
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
   "eligible": 1,
-  "matched": 0,
-  "sum_error": 0,
-  "sum_absolute": 0,
-  "largest_revision": null
+  "matched": 1,
+  "sum_error": 0.51,
+  "sum_absolute": 0.51,
+  "largest_revision": {
+   "valid": "2026-12-13T00:00:00Z",
+   "change": -0.16,
+   "before": {
+    "capture": "2026-12-12T01:34:57Z",
+    "forecast": 0.51,
+    "path": "receipts/2026-12/20261212T00-moncton-metoffice-global-spot.json"
+   },
+   "after": {
+    "capture": "2026-12-12T08:22:38Z",
+    "forecast": 0.35,
+    "path": "receipts/2026-12/20261212T06-moncton-metoffice-global-spot.json"
+   }
+  }
  },
  {
   "month": "2026-12",
@@ -27,16 +53,42 @@
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-12T15:00:00Z",
+   "change": 0.2,
+   "before": {
+    "capture": "2026-12-12T01:34:57Z",
+    "forecast": 1.47,
+    "path": "receipts/2026-12/20261212T00-moncton-metoffice-global-spot.json"
+   },
+   "after": {
+    "capture": "2026-12-12T08:22:38Z",
+    "forecast": 1.67,
+    "path": "receipts/2026-12/20261212T06-moncton-metoffice-global-spot.json"
+   }
+  }
  },
  {
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 0,
+  "eligible": 1,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-12T09:00:00Z",
+   "change": -0.18,
+   "before": {
+    "capture": "2026-12-12T01:34:57Z",
+    "forecast": 0.14,
+    "path": "receipts/2026-12/20261212T00-moncton-metoffice-global-spot.json"
+   },
+   "after": {
+    "capture": "2026-12-12T08:22:38Z",
+    "forecast": -0.04,
+    "path": "receipts/2026-12/20261212T06-moncton-metoffice-global-spot.json"
+   }
+  }
  }
 ]

@@ -7,17 +7,43 @@
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-12T18:00:00Z",
+   "change": -0.44,
+   "before": {
+    "capture": "2026-12-12T01:34:49Z",
+    "forecast": -11.01,
+    "path": "receipts/2026-12/20261212T00-regina-metoffice-global-spot.json"
+   },
+   "after": {
+    "capture": "2026-12-12T08:21:37Z",
+    "forecast": -11.45,
+    "path": "receipts/2026-12/20261212T06-regina-metoffice-global-spot.json"
+   }
+  }
  },
  {
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
   "eligible": 1,
-  "matched": 0,
-  "sum_error": 0,
-  "sum_absolute": 0,
-  "largest_revision": null
+  "matched": 1,
+  "sum_error": 2.03,
+  "sum_absolute": 2.03,
+  "largest_revision": {
+   "valid": "2026-12-13T00:00:00Z",
+   "change": -0.25,
+   "before": {
+    "capture": "2026-12-12T01:34:49Z",
+    "forecast": -12.41,
+    "path": "receipts/2026-12/20261212T00-regina-metoffice-global-spot.json"
+   },
+   "after": {
+    "capture": "2026-12-12T08:21:37Z",
+    "forecast": -12.66,
+    "path": "receipts/2026-12/20261212T06-regina-metoffice-global-spot.json"
+   }
+  }
  },
  {
   "month": "2026-12",
@@ -27,16 +53,42 @@
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-12T12:00:00Z",
+   "change": 0.17,
+   "before": {
+    "capture": "2026-12-12T01:34:49Z",
+    "forecast": -11.12,
+    "path": "receipts/2026-12/20261212T00-regina-metoffice-global-spot.json"
+   },
+   "after": {
+    "capture": "2026-12-12T08:21:37Z",
+    "forecast": -10.95,
+    "path": "receipts/2026-12/20261212T06-regina-metoffice-global-spot.json"
+   }
+  }
  },
  {
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 0,
+  "eligible": 1,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-12T09:00:00Z",
+   "change": 0.19,
+   "before": {
+    "capture": "2026-12-12T01:34:49Z",
+    "forecast": -10.32,
+    "path": "receipts/2026-12/20261212T00-regina-metoffice-global-spot.json"
+   },
+   "after": {
+    "capture": "2026-12-12T08:21:37Z",
+    "forecast": -10.13,
+    "path": "receipts/2026-12/20261212T06-regina-metoffice-global-spot.json"
+   }
+  }
  }
 ]

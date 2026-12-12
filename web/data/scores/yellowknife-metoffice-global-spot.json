@@ -7,17 +7,43 @@
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-12T18:00:00Z",
+   "change": 1.38,
+   "before": {
+    "capture": "2026-12-12T01:35:13Z",
+    "forecast": -27.38,
+    "path": "receipts/2026-12/20261212T00-yellowknife-metoffice-global-spot.json"
+   },
+   "after": {
+    "capture": "2026-12-12T08:23:15Z",
+    "forecast": -26.0,
+    "path": "receipts/2026-12/20261212T06-yellowknife-metoffice-global-spot.json"
+   }
+  }
  },
  {
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
   "eligible": 1,
-  "matched": 0,
-  "sum_error": 0,
-  "sum_absolute": 0,
-  "largest_revision": null
+  "matched": 1,
+  "sum_error": -1.11,
+  "sum_absolute": 1.11,
+  "largest_revision": {
+   "valid": "2026-12-13T00:00:00Z",
+   "change": 0.96,
+   "before": {
+    "capture": "2026-12-12T01:35:13Z",
+    "forecast": -26.76,
+    "path": "receipts/2026-12/20261212T00-yellowknife-metoffice-global-spot.json"
+   },
+   "after": {
+    "capture": "2026-12-12T08:23:15Z",
+    "forecast": -25.8,
+    "path": "receipts/2026-12/20261212T06-yellowknife-metoffice-global-spot.json"
+   }
+  }
  },
  {
   "month": "2026-12",
@@ -27,16 +53,42 @@
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-12T12:00:00Z",
+   "change": 1.11,
+   "before": {
+    "capture": "2026-12-12T01:35:13Z",
+    "forecast": -27.24,
+    "path": "receipts/2026-12/20261212T00-yellowknife-metoffice-global-spot.json"
+   },
+   "after": {
+    "capture": "2026-12-12T08:23:15Z",
+    "forecast": -26.13,
+    "path": "receipts/2026-12/20261212T06-yellowknife-metoffice-global-spot.json"
+   }
+  }
  },
  {
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 0,
+  "eligible": 1,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-12T09:00:00Z",
+   "change": 2.28,
+   "before": {
+    "capture": "2026-12-12T01:35:13Z",
+    "forecast": -26.71,
+    "path": "receipts/2026-12/20261212T00-yellowknife-metoffice-global-spot.json"
+   },
+   "after": {
+    "capture": "2026-12-12T08:23:15Z",
+    "forecast": -24.43,
+    "path": "receipts/2026-12/20261212T06-yellowknife-metoffice-global-spot.json"
+   }
+  }
  }
 ]

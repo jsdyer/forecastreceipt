@@ -31,8 +31,11 @@ STATIONS = {
 }
 GFS = "noaa-gfs"
 OWM = "openweather"
-LABELS = {GFS: "NOAA GFS via Open-Meteo", OWM: "OpenWeather"}
-LICENSES = {GFS: "https://creativecommons.org/licenses/by/4.0/", OWM: "https://opendatacommons.org/licenses/odbl/1-0/"}
+MET = "metoffice-global-spot"
+MET_ENDPOINT = "https://data.hub.api.metoffice.gov.uk/sitespecific/v0/point/hourly"
+LABELS = {GFS: "NOAA GFS via Open-Meteo", OWM: "OpenWeather", MET: "UK Met Office Global Spot"}
+LICENSES = {GFS: "https://creativecommons.org/licenses/by/4.0/", OWM: "https://opendatacommons.org/licenses/odbl/1-0/",
+            MET: "https://datahub.metoffice.gov.uk/support/faqs"}
 
 
 def stamp(value):
@@ -60,9 +63,11 @@ class SourceError(Exception):
     """Include only a public source name and status, never a credential-bearing URL."""
 
 
-def get(endpoint, parameters):
+def get(endpoint, parameters, headers=None):
     url = endpoint + "?" + urlencode(parameters)
     request = Request(url, headers={"User-Agent": "CoolCode-ForecastReceipt/1.0"})
+    for name, value in (headers or {}).items():
+        request.add_unredirected_header(name, value)
     for attempt in range(2):
         try:
             with urlopen(request, timeout=24) as response:
@@ -80,15 +85,18 @@ def temperature(value):
     return type(value) in (int, float) and math.isfinite(value) and -100 <= value <= 65
 
 
-def future_points(points, captured):
+def future_points(points, captured, provider=GFS):
+    horizon = timedelta(days=1 if provider == MET else 5)
     found = {}
     for valid, value in points:
-        if temperature(value) and captured < valid <= captured + timedelta(days=5) and valid.hour % 3 == 0 and valid.minute == valid.second == 0:
+        if temperature(value) and captured < valid <= captured + horizon and valid.hour % 3 == 0 and valid.minute == valid.second == 0:
             key = stamp(valid)
             if key in found:
                 raise SourceError("duplicate valid hour")
             found[key] = round(value, 2)
-    if len(found) < 38:
+    if provider == MET and len(found) != 8:
+        raise SourceError("incomplete first 24 hours")
+    if provider != MET and len(found) < 38:
         raise SourceError("incomplete five-day forecast")
     return sorted(found.items())
 
@@ -101,6 +109,16 @@ def forecast(provider, station, now, key):
             "lat": point["latitude"], "lon": point["longitude"], "units": "metric", "appid": key,
         })
         points = [(datetime.fromtimestamp(x["dt"], UTC), x["main"]["temp"]) for x in raw["list"]]
+    elif provider == MET:
+        raw = get(MET_ENDPOINT, {"latitude": point["latitude"], "longitude": point["longitude"],
+                                 "excludeParameterMetadata": "true"}, {"apikey": key})
+        if raw.get("type") != "FeatureCollection" or len(raw["features"]) != 1:
+            raise SourceError("unexpected Met Office point response")
+        props = raw["features"][0]["properties"]
+        points = [(parse(item["time"]), item.get("screenTemperature")) for item in props["timeSeries"]]
+        run = parse(props["modelRunDate"]) if props.get("modelRunDate") else None
+        if run and run > datetime.now(UTC):
+            raise SourceError("future model run")
     else:
         base = now.replace(hour=(now.hour // 6) * 6, minute=0, second=0, microsecond=0)
         # Request a fixed model initialisation. Current run can be absent or partially available.
@@ -123,9 +141,9 @@ def forecast(provider, station, now, key):
     captured = datetime.now(UTC)
     return {"provider": provider, "station_id": station["climate_id"], "coordinates": point,
             "capture_utc": stamp(captured), "model_initialization_utc": stamp(run) if run else None,
-            "provider_issue_utc": None, "units": "°C", "attribution": LABELS[provider], "data_license": LICENSES[provider],
-            "content_license": "https://creativecommons.org/licenses/by-sa/4.0/" if provider == OWM else LICENSES[GFS],
-            "columns": ["valid_utc", "forecast_c"], "points": future_points(points, captured)}
+            "provider_issue_utc": None, "units": "°C", "attribution": "Powered by Met Office data" if provider == MET else LABELS[provider], "data_license": LICENSES[provider],
+            "content_license": "https://creativecommons.org/licenses/by-sa/4.0/" if provider == OWM else LICENSES[provider],
+            "columns": ["valid_utc", "forecast_c"], "points": future_points(points, captured, provider)}
 
 
 def observation_range(station, start, end):
@@ -173,13 +191,14 @@ def manifest(data, statuses, checked):
         slug = next(s for s, st in STATIONS.items() if st["climate_id"] == doc["station_id"])
         receipts.append(dict(station=slug, provider=doc["provider"], capture=doc["capture_utc"],
                              count=len(doc["points"]), path=str(path.relative_to(data))))
-    catalog = dict(checked=stamp(checked), stations=STATIONS, providers=LABELS, status=statuses, receipts=receipts)
+    active = {key: label for key, label in LABELS.items() if key != MET or any(r["provider"] == key for r in receipts)}
+    catalog = dict(checked=stamp(checked), stations=STATIONS, providers=active, status=statuses, receipts=receipts)
     catalog["first_capture"] = min((r["capture"] for r in receipts), default=None)
     catalog["last_capture"] = max((r["capture"] for r in receipts), default=None)
     catalog["forecast_points"] = sum(r["count"] for r in receipts)
     for slug, station in STATIONS.items():
         obs = load(data / "observed" / (slug + ".json"), {})
-        for provider in LABELS:
+        for provider in active:
             selected = [(r, load(data / r["path"])) for r in receipts if r["station"] == slug and r["provider"] == provider]
             cells = scores(selected, obs, station["zone"], checked)
             save(data / "scores" / f"{slug}-{provider}.json", cells)
@@ -190,25 +209,29 @@ def manifest(data, statuses, checked):
 def main():
     now = datetime.now(UTC)
     slot = now.replace(hour=(now.hour // 6) * 6, minute=0, second=0, microsecond=0)
+    credentials = {GFS: None, OWM: os.environ.get("COOLCODE_OPENWEATHER_API_KEY"),
+                   MET: os.environ.get("METOFFICE_GLOBAL_SPOT_API_KEY")}
     if output_path := os.environ.get("GITHUB_OUTPUT"):
         with open(output_path, "a") as output:
             print(f"slot={stamp(slot)}", file=output)
-            print(f"openweather={str(bool(os.environ.get('COOLCODE_OPENWEATHER_API_KEY'))).lower()}", file=output)
+            print(f"openweather={str(bool(credentials[OWM])).lower()}", file=output)
+            print(f"metoffice={str(bool(credentials[MET])).lower()}", file=output)
     statuses, fresh = {}, 0
-    key = os.environ.get("COOLCODE_OPENWEATHER_API_KEY")
     for slug, station in STATIONS.items():
         statuses[slug] = {}
-        for provider in (GFS, OWM):
+        for provider, key in credentials.items():
             path = DATA / "receipts" / slot.strftime("%Y-%m") / f"{slot:%Y%m%dT%H}-{slug}-{provider}.json"
-            if provider == OWM and not key:
-                statuses[slug][provider] = "Awaiting a configured OpenWeather feed."
+            if provider != GFS and not key:
+                statuses[slug][provider] = f"Awaiting a configured {LABELS[provider]} feed."
                 continue
             try:
                 if not path.exists():
                     save(path, forecast(provider, station, now, key), exclusive=True)
                 statuses[slug][provider] = "Captured for this six-hour window."
                 fresh += 1
-            except (SourceError, KeyError, IndexError, TypeError, ValueError, OverflowError):
+            except SourceError as exc:
+                statuses[slug][provider] = f"Latest fetch unavailable ({exc}). Previous receipts are retained."
+            except (KeyError, IndexError, TypeError, ValueError, OverflowError):
                 statuses[slug][provider] = "Latest fetch unavailable. Previous receipts are retained."
         saved = sorted((DATA / "receipts").glob(f"*/*-{slug}-*.json"))
         first = parse(load(saved[0])["capture_utc"]) if saved else now

@@ -4,7 +4,7 @@ import json
 import subprocess
 from datetime import timedelta
 
-from collect import GFS, OWM, STATIONS, future_points, parse
+from collect import GFS, MET, OWM, STATIONS, future_points, parse
 
 
 def verify(slot, providers, read):
@@ -23,7 +23,7 @@ def verify(slot, providers, read):
             if (doc["station_id"] != station["climate_id"] or doc["provider"] != provider
                     or row["capture"] != doc["capture_utc"] or row["count"] != len(doc["points"])):
                 raise ValueError(f"Archive metadata mismatch for {path}")
-            valid = future_points([(parse(t), v) for t, v in doc["points"]], captured)
+            valid = future_points([(parse(t), v) for t, v in doc["points"]], captured, provider)
             if [list(point) for point in valid] != doc["points"]:
                 raise ValueError(f"Invalid forecast values in {path}")
             print(f"Verified {slug} / {provider}: {len(valid)} forecast points")
@@ -34,7 +34,13 @@ if __name__ == "__main__":
     parser.add_argument("slot")
     parser.add_argument("revision")
     parser.add_argument("--openweather", action="store_true")
+    parser.add_argument("--metoffice", action="store_true")
     args = parser.parse_args()
     def read_committed(path):
         return json.loads(subprocess.check_output(["git", "show", f"{args.revision}:web/data/{path}"]))
-    verify(parse(args.slot), [GFS, OWM] if args.openweather else [GFS], read_committed)
+    providers = [GFS]
+    if args.openweather:
+        providers.append(OWM)
+    if args.metoffice:
+        providers.append(MET)
+    verify(parse(args.slot), providers, read_committed)

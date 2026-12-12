@@ -22,6 +22,7 @@ jobs:
       revision: ${{ steps.preserve.outputs.revision }}
       slot: ${{ steps.capture.outputs.slot }}
       openweather: ${{ steps.capture.outputs.openweather }}
+      metoffice: ${{ steps.capture.outputs.metoffice }}
     steps:
       - uses: actions/checkout@v6
         with:
@@ -33,6 +34,7 @@ jobs:
         id: capture
         env:
           COOLCODE_OPENWEATHER_API_KEY: ${{ secrets.COOLCODE_OPENWEATHER_API_KEY }}
+          METOFFICE_GLOBAL_SPOT_API_KEY: ${{ secrets.METOFFICE_GLOBAL_SPOT_API_KEY }}
         run: python3 scripts/collect.py
       - name: Validate and preserve archive
         id: preserve
@@ -66,10 +68,12 @@ jobs:
           SLOT: ${{ needs.collect.outputs.slot }}
           REVISION: ${{ needs.collect.outputs.revision }}
           OPENWEATHER: ${{ needs.collect.outputs.openweather }}
+          METOFFICE: ${{ needs.collect.outputs.metoffice }}
         run: |
           git merge-base --is-ancestor "$REVISION" HEAD
           flags=()
           if [[ "$OPENWEATHER" == true ]]; then flags+=(--openweather); fi
+          if [[ "$METOFFICE" == true ]]; then flags+=(--metoffice); fi
           python3 scripts/verify_window.py "$SLOT" "$REVISION" "${flags[@]}"
       - name: Report collector result to Healthchecks.io
         if: always()

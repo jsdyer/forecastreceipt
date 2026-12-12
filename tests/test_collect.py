@@ -4,7 +4,7 @@ import unittest
 from datetime import datetime, timedelta, timezone
 from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from collect import DATA, STATIONS, LABELS, OWM, forecast, observation_range, parse, load, future_points, SourceError
+from collect import DATA, STATIONS, MET, OWM, forecast, observation_range, parse, load, future_points, SourceError
 from score import scores
 
 
@@ -15,14 +15,14 @@ class Archive(unittest.TestCase):
             obs = load(DATA / "observed" / (slug + ".json"))
             self.assertTrue(any(isinstance(x[0], (int,float)) and not x[1] for x in obs.values()))
             self.assertTrue(any(row["station"] == slug for row in idx["receipts"]))
-            for provider in LABELS:
+            for provider in idx["providers"]:
                 self.assertIsInstance(load(DATA / "scores" / f"{slug}-{provider}.json"), list)
             for row in [r for r in idx["receipts"] if r["station"] == slug]:
                 doc = load(DATA / row["path"])
                 self.assertEqual(doc["provider"], row["provider"])
                 self.assertEqual(doc["station_id"], station["climate_id"])
                 captured = parse(doc["capture_utc"])
-                self.assertEqual([list(p) for p in future_points([(parse(t),v) for t,v in doc["points"]],captured)],doc["points"])
+                self.assertEqual([list(p) for p in future_points([(parse(t),v) for t,v in doc["points"]],captured,doc["provider"])],doc["points"])
                 self.assertLessEqual(len(doc["points"]),40)
                 if doc["model_initialization_utc"]:
                     self.assertLessEqual(parse(doc["model_initialization_utc"]),captured)
@@ -51,6 +51,22 @@ class Archive(unittest.TestCase):
             received = observation_range(station, start, end)
         self.assertEqual(list(received), [times[1]+"Z", times[2]+"Z"])
         self.assertEqual(request.call_args.args[1]["datetime"], "2026-11-14T00:00:00Z/2026-11-16T01:00:00Z")
+
+    def test_met_office_samples_next_day_point_temperatures(self):
+        now = datetime.now(timezone.utc)
+        start = now.replace(minute=0, second=0, microsecond=0)
+        series = [{"time": (start + timedelta(hours=i)).isoformat(), "screenTemperature": 2,
+                   "maxScreenAirTemp": 10} for i in range(50)]
+        data = {"type": "FeatureCollection", "features": [{"properties": {
+            "modelRunDate": start.isoformat(), "timeSeries": series}}]}
+        with patch("collect.get", return_value=data) as request:
+            doc = forecast(MET, STATIONS["langley"], now, "test-only")
+        self.assertEqual(request.call_args.args[2], {"apikey": "test-only"})
+        self.assertEqual([value for _, value in doc["points"]], [2] * 8)
+        self.assertEqual(doc["attribution"], "Powered by Met Office data")
+        self.assertTrue(all(now < parse(t) <= now + timedelta(days=1) for t, _ in doc["points"]))
+        with self.assertRaises(SourceError):
+            future_points([(parse(t), v) for t, v in doc["points"][:-1]], now, MET)
 
     def test_incomplete_forecast_rejected(self):
         when = parse("2026-11-15T00:00:00Z")

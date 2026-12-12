@@ -169,6 +169,12 @@ async function changeSeries() {
     const receipts = catalog.receipts.filter(x => x.station === station && x.provider === provider).sort((a,b) => b.capture.localeCompare(a.capture));
     series = {station, provider, cells, observed, receipts, daily};
     el("accuracy").hidden=false;
+    const firstDayOnly = provider === 'metoffice-global-spot';
+    el('met-credit').hidden = !firstDayOnly;
+    for (const option of el('day').options) {
+      option.disabled = firstDayOnly && Number(option.value) > 1;
+    }
+    if (firstDayOnly && Number(el('day').value) > 1) el('day').value = '1';
     el('gfs-credit').hidden = provider !== 'noaa-gfs';
     el('ow-credit').hidden = provider !== 'openweather';
     const months = [...new Set(cells.map(c => c.month))].sort().reverse();

@@ -21,7 +21,7 @@
   "access": "browser",
   "data_info": {
     "mode": "snapshot",
-    "detail": "One airport per province and territory. Forecasts are saved every six hours and matched to hourly Environment and Climate Change Canada readings. Start dates vary by airport and source.",
+    "detail": "One airport per province and territory. Forecasts are saved every six hours and matched to hourly Environment and Climate Change Canada readings. Start dates vary by airport and source. UK Met Office Global Spot covers the first 24 hours.",
     "cadence": "Every 6 hours",
     "probes": [
       {

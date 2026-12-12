@@ -4,7 +4,14 @@
 
 <!-- coolcode:guide -->
 Try Halifax Stanfield and compare one to five days ahead. Switch from the average size of a miss to warm or cold bias. Compare two seven-day windows or look for a particular time of day. Follow the same airport into Flight Weather where available.
+Select UK Met Office Global Spot to see the next 24 hours at the same Canadian airports.
 <!-- /coolcode:guide -->
+
+## UK Met Office forecasts at Canadian airports
+
+Powered by Met Office data. The [Weather DataHub Global Spot API](https://datahub.metoffice.gov.uk/pricing/site-specific) supplies hourly site-specific temperatures. GitHub Actions reads `METOFFICE_GLOBAL_SPOT_API_KEY` for the `apikey` header. The collector calls `GET /sitespecific/v0/point/hourly` once per airport per six-hour window when a receipt is missing. Thirteen airports at four windows per day normally take 52 requests.
+
+The archive samples `screenTemperature` at UTC hours divisible by three over the next 24 hours. Each complete airport receipt has eight future values. The point temperature is compared with the same ECCC station, valid hour and unflagged observed temperature as the other providers. The checked-in receipt preserves its source, model run when supplied, capture time and attribution. Historical accuracy starts with the first live capture. The source-specific receipt format can be reused in other airport weather tools. [Met Office licensing and attribution](https://datahub.metoffice.gov.uk/support/faqs).
 
 ## Accuracy charts
 
@@ -58,7 +65,7 @@ The build and application tests also work offline with the committed archive. Fo
 
 Create a check at [Healthchecks.io](https://healthchecks.io/), select **Cron**, set the expression to `17 */6 * * *` in **UTC**, and allow 90 minutes of grace for GitHub scheduling delays. Enable your preferred notification channel. Copy the check’s complete ping URL into this repository under **Settings → Secrets and variables → Actions → New repository secret**, named `HEALTHCHECKS_PING_URL`. Keep the URL private. Run **Browser tool · Check and publish → Run workflow** on `main` once to test it.
 
-A successful check means the saved Git revision on main contains a complete, indexed forecast for each configured airport in the collector’s six-hour UTC slot. It checks NOAA GFS and, when configured, OpenWeather. Reruns verify the existing receipts for that slot. A failed collection, push or verification sends a failure signal. A run that never starts produces a missed-run alert after grace. This check measures forecast capture. ECCC observation availability is reported separately in the tool. Without a ping URL, archive verification and publication still run.
+A successful check means the saved Git revision on main contains a complete, indexed forecast for each configured airport in the collector’s six-hour UTC slot. It checks NOAA GFS and, when configured, OpenWeather and Met Office Global Spot. Reruns verify the existing receipts for that slot. A failed collection, push or verification sends a failure signal. A run that never starts produces a missed-run alert after grace. This check measures forecast capture. ECCC observation availability is reported separately in the tool. Without a ping URL, archive verification and publication still run.
 
 <!-- schedule-reliability -->
 ## Schedule reliability

@@ -34,7 +34,7 @@
    "climate_id": "5023227",
    "lat": 49.91,
    "lon": -97.24,
-   "zone": "America/Winnipeg"
+   "zone": "Etc/GMT+5"
   },
   "toronto": {
    "name": "Toronto Pearson, ON",

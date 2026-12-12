@@ -19,7 +19,9 @@ STATIONS = {
     "halifax": dict(name="Halifax Stanfield, NS", climate_id="8202251", lat=44.881111, lon=-63.508611, zone="America/Halifax"),
     "calgary": dict(name="Calgary International, AB", climate_id="3031092", lat=51.122500, lon=-114.013333, zone="Etc/GMT+6"),
     "regina": dict(name="Regina International, SK", climate_id="4016566", lat=50.432222, lon=-104.666111, zone="America/Regina"),
-    "winnipeg": dict(name="Winnipeg International, MB", climate_id="5023227", lat=49.910000, lon=-97.240000, zone="America/Winnipeg"),
+    # All Winnipeg receipts postdate Manitoba’s permanent UTC-5 transition.
+    # Use a fixed offset so a stale tzdb cannot shift winter hours.
+    "winnipeg": dict(name="Winnipeg International, MB", climate_id="5023227", lat=49.910000, lon=-97.240000, zone="Etc/GMT+5"),
     "toronto": dict(name="Toronto Pearson, ON", climate_id="6158731", lat=43.676667, lon=-79.630556, zone="America/Toronto"),
     "montreal": dict(name="Montréal–Trudeau, QC", climate_id="7025251", lat=45.470556, lon=-73.740833, zone="America/Toronto"),
     "moncton": dict(name="Greater Moncton, NB", climate_id="8103201", lat=46.112222, lon=-64.678611, zone="America/Moncton"),

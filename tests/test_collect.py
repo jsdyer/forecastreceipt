@@ -9,6 +9,13 @@ from score import scores
 
 
 class Archive(unittest.TestCase):
+    def test_winnipeg_uses_manitoba_standard_time_for_the_archive(self):
+        from zoneinfo import ZoneInfo
+        zone = ZoneInfo(STATIONS["winnipeg"]["zone"])
+        for when in ("2026-12-12T06:00:00Z", "2027-07-01T06:00:00Z"):
+            self.assertEqual(parse(when).astimezone(zone).hour, 1)
+        self.assertEqual(load(DATA/"index.json")["stations"]["winnipeg"]["zone"], zone.key)
+
     def test_key_whitespace(self):
         import os
         from collect import openweather_key

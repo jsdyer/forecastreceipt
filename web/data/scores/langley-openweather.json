@@ -9,16 +9,16 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2026-12-12T21:00:00Z",
-   "change": -0.22,
+   "change": -1.62,
    "before": {
-    "capture": "2026-12-12T04:31:04Z",
-    "forecast": 6.64,
-    "path": "receipts/2026-12/20261212T00-langley-openweather.json"
-   },
-   "after": {
     "capture": "2026-12-12T08:21:02Z",
     "forecast": 6.42,
     "path": "receipts/2026-12/20261212T06-langley-openweather.json"
+   },
+   "after": {
+    "capture": "2026-12-12T14:22:34Z",
+    "forecast": 4.8,
+    "path": "receipts/2026-12/20261212T12-langley-openweather.json"
    }
   }
  },
@@ -55,16 +55,16 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2026-12-12T18:00:00Z",
-   "change": -0.92,
+   "change": -1.92,
    "before": {
-    "capture": "2026-12-12T04:31:04Z",
-    "forecast": 5.61,
-    "path": "receipts/2026-12/20261212T00-langley-openweather.json"
-   },
-   "after": {
     "capture": "2026-12-12T08:21:02Z",
     "forecast": 4.69,
     "path": "receipts/2026-12/20261212T06-langley-openweather.json"
+   },
+   "after": {
+    "capture": "2026-12-12T14:22:34Z",
+    "forecast": 2.77,
+    "path": "receipts/2026-12/20261212T12-langley-openweather.json"
    }
   }
  },
@@ -72,7 +72,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 0,
+  "eligible": 4,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -123,17 +123,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-14T03:00:00Z",
-   "change": 0.0,
+   "valid": "2026-12-14T06:00:00Z",
+   "change": 2.27,
    "before": {
-    "capture": "2026-12-12T04:31:04Z",
-    "forecast": 5.59,
-    "path": "receipts/2026-12/20261212T00-langley-openweather.json"
+    "capture": "2026-12-12T08:21:02Z",
+    "forecast": 5.52,
+    "path": "receipts/2026-12/20261212T06-langley-openweather.json"
    },
    "after": {
-    "capture": "2026-12-12T08:21:02Z",
-    "forecast": 5.59,
-    "path": "receipts/2026-12/20261212T06-langley-openweather.json"
+    "capture": "2026-12-12T14:22:34Z",
+    "forecast": 7.79,
+    "path": "receipts/2026-12/20261212T12-langley-openweather.json"
    }
   }
  },
@@ -192,17 +192,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-14T21:00:00Z",
-   "change": 0.0,
+   "valid": "2026-12-15T00:00:00Z",
+   "change": -0.35,
    "before": {
-    "capture": "2026-12-12T04:31:04Z",
-    "forecast": 10.06,
-    "path": "receipts/2026-12/20261212T00-langley-openweather.json"
+    "capture": "2026-12-12T08:21:02Z",
+    "forecast": 10.26,
+    "path": "receipts/2026-12/20261212T06-langley-openweather.json"
    },
    "after": {
-    "capture": "2026-12-12T08:21:02Z",
-    "forecast": 10.06,
-    "path": "receipts/2026-12/20261212T06-langley-openweather.json"
+    "capture": "2026-12-12T14:22:34Z",
+    "forecast": 9.91,
+    "path": "receipts/2026-12/20261212T12-langley-openweather.json"
    }
   }
  },
@@ -215,17 +215,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-15T03:00:00Z",
-   "change": 0.0,
+   "valid": "2026-12-15T06:00:00Z",
+   "change": -2.21,
    "before": {
-    "capture": "2026-12-12T04:31:04Z",
-    "forecast": 9.97,
-    "path": "receipts/2026-12/20261212T00-langley-openweather.json"
+    "capture": "2026-12-12T08:21:02Z",
+    "forecast": 8.17,
+    "path": "receipts/2026-12/20261212T06-langley-openweather.json"
    },
    "after": {
-    "capture": "2026-12-12T08:21:02Z",
-    "forecast": 9.97,
-    "path": "receipts/2026-12/20261212T06-langley-openweather.json"
+    "capture": "2026-12-12T14:22:34Z",
+    "forecast": 5.96,
+    "path": "receipts/2026-12/20261212T12-langley-openweather.json"
    }
   }
  },
@@ -238,17 +238,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-14T15:00:00Z",
-   "change": 0.0,
+   "valid": "2026-12-14T18:00:00Z",
+   "change": 0.53,
    "before": {
-    "capture": "2026-12-12T04:31:04Z",
-    "forecast": 6.36,
-    "path": "receipts/2026-12/20261212T00-langley-openweather.json"
+    "capture": "2026-12-12T08:21:02Z",
+    "forecast": 8.64,
+    "path": "receipts/2026-12/20261212T06-langley-openweather.json"
    },
    "after": {
-    "capture": "2026-12-12T08:21:02Z",
-    "forecast": 6.36,
-    "path": "receipts/2026-12/20261212T06-langley-openweather.json"
+    "capture": "2026-12-12T14:22:34Z",
+    "forecast": 9.17,
+    "path": "receipts/2026-12/20261212T12-langley-openweather.json"
    }
   }
  },
@@ -261,17 +261,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-14T09:00:00Z",
-   "change": 0.0,
+   "valid": "2026-12-15T09:00:00Z",
+   "change": -1.57,
    "before": {
-    "capture": "2026-12-12T04:31:04Z",
-    "forecast": 6.07,
-    "path": "receipts/2026-12/20261212T00-langley-openweather.json"
+    "capture": "2026-12-12T08:21:02Z",
+    "forecast": 6.3,
+    "path": "receipts/2026-12/20261212T06-langley-openweather.json"
    },
    "after": {
-    "capture": "2026-12-12T08:21:02Z",
-    "forecast": 6.07,
-    "path": "receipts/2026-12/20261212T06-langley-openweather.json"
+    "capture": "2026-12-12T14:22:34Z",
+    "forecast": 4.73,
+    "path": "receipts/2026-12/20261212T12-langley-openweather.json"
    }
   }
  },
@@ -285,16 +285,16 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2026-12-15T21:00:00Z",
-   "change": 0.0,
+   "change": 0.52,
    "before": {
-    "capture": "2026-12-12T04:31:04Z",
-    "forecast": 6.95,
-    "path": "receipts/2026-12/20261212T00-langley-openweather.json"
-   },
-   "after": {
     "capture": "2026-12-12T08:21:02Z",
     "forecast": 6.95,
     "path": "receipts/2026-12/20261212T06-langley-openweather.json"
+   },
+   "after": {
+    "capture": "2026-12-12T14:22:34Z",
+    "forecast": 7.47,
+    "path": "receipts/2026-12/20261212T12-langley-openweather.json"
    }
   }
  },
@@ -307,17 +307,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-16T03:00:00Z",
-   "change": 0.0,
+   "valid": "2026-12-16T06:00:00Z",
+   "change": 1.54,
    "before": {
-    "capture": "2026-12-12T04:31:04Z",
-    "forecast": 1.77,
-    "path": "receipts/2026-12/20261212T00-langley-openweather.json"
+    "capture": "2026-12-12T08:21:02Z",
+    "forecast": 2.02,
+    "path": "receipts/2026-12/20261212T06-langley-openweather.json"
    },
    "after": {
-    "capture": "2026-12-12T08:21:02Z",
-    "forecast": 1.77,
-    "path": "receipts/2026-12/20261212T06-langley-openweather.json"
+    "capture": "2026-12-12T14:22:34Z",
+    "forecast": 3.56,
+    "path": "receipts/2026-12/20261212T12-langley-openweather.json"
    }
   }
  },
@@ -331,16 +331,16 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2026-12-15T15:00:00Z",
-   "change": 0.0,
+   "change": -1.74,
    "before": {
-    "capture": "2026-12-12T04:31:04Z",
-    "forecast": 5.21,
-    "path": "receipts/2026-12/20261212T00-langley-openweather.json"
-   },
-   "after": {
     "capture": "2026-12-12T08:21:02Z",
     "forecast": 5.21,
     "path": "receipts/2026-12/20261212T06-langley-openweather.json"
+   },
+   "after": {
+    "capture": "2026-12-12T14:22:34Z",
+    "forecast": 3.47,
+    "path": "receipts/2026-12/20261212T12-langley-openweather.json"
    }
   }
  },
@@ -353,17 +353,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-15T09:00:00Z",
-   "change": 0.0,
+   "valid": "2026-12-16T09:00:00Z",
+   "change": 3.86,
    "before": {
-    "capture": "2026-12-12T04:31:04Z",
-    "forecast": 6.3,
-    "path": "receipts/2026-12/20261212T00-langley-openweather.json"
+    "capture": "2026-12-12T08:21:02Z",
+    "forecast": 0.31,
+    "path": "receipts/2026-12/20261212T06-langley-openweather.json"
    },
    "after": {
-    "capture": "2026-12-12T08:21:02Z",
-    "forecast": 6.3,
-    "path": "receipts/2026-12/20261212T06-langley-openweather.json"
+    "capture": "2026-12-12T14:22:34Z",
+    "forecast": 4.17,
+    "path": "receipts/2026-12/20261212T12-langley-openweather.json"
    }
   }
  },
@@ -376,17 +376,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-16T21:00:00Z",
-   "change": 0.0,
+   "valid": "2026-12-17T00:00:00Z",
+   "change": 1.21,
    "before": {
-    "capture": "2026-12-12T04:31:04Z",
-    "forecast": 6.31,
-    "path": "receipts/2026-12/20261212T00-langley-openweather.json"
+    "capture": "2026-12-12T08:21:02Z",
+    "forecast": 4.99,
+    "path": "receipts/2026-12/20261212T06-langley-openweather.json"
    },
    "after": {
-    "capture": "2026-12-12T08:21:02Z",
-    "forecast": 6.31,
-    "path": "receipts/2026-12/20261212T06-langley-openweather.json"
+    "capture": "2026-12-12T14:22:34Z",
+    "forecast": 6.2,
+    "path": "receipts/2026-12/20261212T12-langley-openweather.json"
    }
   }
  },
@@ -399,17 +399,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-17T03:00:00Z",
-   "change": 0.0,
+   "valid": "2026-12-17T06:00:00Z",
+   "change": 2.42,
    "before": {
-    "capture": "2026-12-12T04:31:04Z",
-    "forecast": 3.88,
-    "path": "receipts/2026-12/20261212T00-langley-openweather.json"
+    "capture": "2026-12-12T08:21:02Z",
+    "forecast": 3.59,
+    "path": "receipts/2026-12/20261212T06-langley-openweather.json"
    },
    "after": {
-    "capture": "2026-12-12T08:21:02Z",
-    "forecast": 3.88,
-    "path": "receipts/2026-12/20261212T06-langley-openweather.json"
+    "capture": "2026-12-12T14:22:34Z",
+    "forecast": 6.01,
+    "path": "receipts/2026-12/20261212T12-langley-openweather.json"
    }
   }
  },
@@ -423,16 +423,16 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2026-12-16T15:00:00Z",
-   "change": 0.0,
+   "change": 1.84,
    "before": {
-    "capture": "2026-12-12T04:31:04Z",
-    "forecast": 0.91,
-    "path": "receipts/2026-12/20261212T00-langley-openweather.json"
-   },
-   "after": {
     "capture": "2026-12-12T08:21:02Z",
     "forecast": 0.91,
     "path": "receipts/2026-12/20261212T06-langley-openweather.json"
+   },
+   "after": {
+    "capture": "2026-12-12T14:22:34Z",
+    "forecast": 2.75,
+    "path": "receipts/2026-12/20261212T12-langley-openweather.json"
    }
   }
  },

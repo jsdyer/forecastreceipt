@@ -30,7 +30,20 @@
   "matched": 2,
   "sum_error": 5.42,
   "sum_absolute": 5.42,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2026-12-13T06:00:00Z",
+   "change": -0.16,
+   "before": {
+    "capture": "2026-12-12T08:23:12Z",
+    "forecast": -3.61,
+    "path": "receipts/2026-12/20261212T06-whitehorse-metoffice-global-spot.json"
+   },
+   "after": {
+    "capture": "2026-12-12T14:24:15Z",
+    "forecast": -3.77,
+    "path": "receipts/2026-12/20261212T12-whitehorse-metoffice-global-spot.json"
+   }
+  }
  },
  {
   "month": "2026-12",
@@ -59,7 +72,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 0,
+  "eligible": 4,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,

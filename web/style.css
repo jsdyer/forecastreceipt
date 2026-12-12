@@ -16,3 +16,5 @@
 .tool-views a { display:inline-block; color:inherit; background:transparent; font:inherit; font-weight:600; text-decoration:none; padding:.5rem .1rem; border-bottom:2px solid transparent; }
 .tool-views a[aria-current="page"], .tool-views a:hover { border-bottom-color:currentColor; }
 .tool-views a:focus-visible { outline:2px solid currentColor; outline-offset:2px; }
+
+#score-values[hidden],#score-revisions[hidden]{display:none}

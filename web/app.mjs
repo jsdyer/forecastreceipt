@@ -109,6 +109,9 @@ function metrics() {
   const {matched, eligible, mae, bias, revision} = summarize(rows);
   text('matched', String(matched));
   text('mae', mae == null ? '—' : mae.toFixed(2)+' °C');
+  el('score-values').hidden = !matched;
+  el('score-note').hidden = !matched;
+  el('score-revisions').hidden = !revision;
   const rounded = Number(bias?.toFixed(2));
   text('bias', bias == null ? '—' : (rounded>0?'+':'')+rounded.toFixed(2)+' °C');
   text('score-note', matched ? `${matched} of ${eligible} past forecast points have an unflagged ECCC reading. Each saved prediction counts, including repeat estimates for the same hour. Positive bias means forecasts ran warm.` :
@@ -258,15 +261,15 @@ async function changeSeries() {
         const local=new Intl.DateTimeFormat('en-CA',{timeZone:st.zone,month:'short',day:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'});
         const points=receipts.reduce((n,r)=>n+r.count,0);
         const source=catalog.providers[provider];
-        series.pending=source+' has '+points+' saved forecast points at '+st.name+'. '+
-          (when?'The first is for '+local.format(new Date(when))+'. ':'')+
-          (last?'The latest saved ECCC temperature is for '+local.format(new Date(last[0]))+'. ':'')+
-          'An accuracy score appears when a forecast hour and an unflagged station reading match.';
+        series.firstForecast=source+' has '+points+' saved forecast points at '+st.name+'. '+
+          (when?'The first is for '+local.format(new Date(when))+' ('+utc(when)+').':'');
+        series.pending=(last?'Latest saved ECCC temperature: '+local.format(new Date(last[0]))+' ('+utc(last[0])+'). ':'')+
+          'The first score appears when ECCC publishes an unflagged temperature for a saved forecast hour.';
         el('example-link').href='#saved-receipts';el('example-link').textContent='See the saved forecast hours ↓';el('example-link').hidden=false;
       }
       text('example', score.matched
         ? `At ${st.name}, ${catalog.providers[provider]} forecasts differed from the thermometer by ${temp(score.mae)} on average across ${score.matched} matched forecast points.`
-        : receipts.length ? series.pending
+        : receipts.length ? series.firstForecast
         : `There are no saved forecasts from ${catalog.providers[provider]} at ${st.name}. Choose one of the saved sources above.`);
     }
     metrics(); await receipt(example?.valid);

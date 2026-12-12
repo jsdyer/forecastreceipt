@@ -9,6 +9,12 @@ from score import scores
 
 
 class Archive(unittest.TestCase):
+    def test_key_whitespace(self):
+        import os
+        from collect import openweather_key
+        with patch.dict(os.environ, {"COOLCODE_OPENWEATHER_API_KEY":"  fixture\r\n"}):
+            self.assertEqual(openweather_key(), "fixture")
+
     def test_archive_identity_future_only_and_exact_forecast_sampling(self):
         idx = load(DATA / "index.json")
         for slug, station in STATIONS.items():

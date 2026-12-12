@@ -206,10 +206,15 @@ def manifest(data, statuses, checked):
     return catalog
 
 
+def openweather_key():
+    # Copying from a password manager can include a trailing line break.
+    return os.environ.get("COOLCODE_OPENWEATHER_API_KEY", "").strip()
+
+
 def main():
     now = datetime.now(UTC)
     slot = now.replace(hour=(now.hour // 6) * 6, minute=0, second=0, microsecond=0)
-    credentials = {GFS: None, OWM: os.environ.get("COOLCODE_OPENWEATHER_API_KEY"),
+    credentials = {GFS: None, OWM: openweather_key(),
                    MET: os.environ.get("METOFFICE_GLOBAL_SPOT_API_KEY")}
     if output_path := os.environ.get("GITHUB_OUTPUT"):
         with open(output_path, "a") as output:
@@ -217,6 +222,7 @@ def main():
             print(f"openweather={str(bool(credentials[OWM])).lower()}", file=output)
             print(f"metoffice={str(bool(credentials[MET])).lower()}", file=output)
     statuses, fresh = {}, 0
+    rejected = set()
     for slug, station in STATIONS.items():
         statuses[slug] = {}
         for provider, key in credentials.items():
@@ -226,11 +232,19 @@ def main():
                 continue
             try:
                 if not path.exists():
+                    if provider in rejected:
+                        statuses[slug][provider] = "The provider rejected access for this collection. No forecast was added."
+                        continue
                     save(path, forecast(provider, station, now, key), exclusive=True)
                 statuses[slug][provider] = "Captured for this six-hour window."
                 fresh += 1
             except SourceError as exc:
-                statuses[slug][provider] = f"Latest fetch unavailable ({exc}). Previous receipts are retained."
+                if key and str(exc) == "HTTP 401":
+                    rejected.add(provider)
+                    statuses[slug][provider] = "The provider rejected access for this collection. No forecast was added."
+                    print(f"::warning::{LABELS[provider]} returned HTTP 401. Check key activation and forecast access.")
+                else:
+                    statuses[slug][provider] = f"Latest fetch unavailable ({exc}). Previous receipts are retained."
             except (KeyError, IndexError, TypeError, ValueError, OverflowError):
                 statuses[slug][provider] = "Latest fetch unavailable. Previous receipts are retained."
         saved = sorted((DATA / "receipts").glob(f"*/*-{slug}-*.json"))

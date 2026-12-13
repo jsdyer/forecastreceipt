@@ -3,7 +3,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Afternoon",
-  "eligible": 62,
+  "eligible": 66,
   "matched": 58,
   "sum_error": -149.7,
   "sum_absolute": 153.1,
@@ -95,7 +95,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Afternoon",
-  "eligible": 54,
+  "eligible": 58,
   "matched": 50,
   "sum_error": -173.0,
   "sum_absolute": 173.0,
@@ -187,7 +187,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Afternoon",
-  "eligible": 46,
+  "eligible": 50,
   "matched": 42,
   "sum_error": -160.3,
   "sum_absolute": 160.5,
@@ -238,17 +238,17 @@
   "sum_error": -189.3,
   "sum_absolute": 189.3,
   "largest_revision": {
-   "valid": "2026-12-08T18:00:00Z",
-   "change": 3.7,
+   "valid": "2026-12-15T15:00:00Z",
+   "change": -4.3,
    "before": {
-    "capture": "2026-12-06T02:21:52Z",
-    "forecast": -12.9,
-    "path": "receipts/2026-12/20261206T00-whitehorse-noaa-gfs.json"
+    "capture": "2026-12-12T20:23:14Z",
+    "forecast": -5.8,
+    "path": "receipts/2026-12/20261212T18-whitehorse-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-06T07:27:57Z",
-    "forecast": -9.2,
-    "path": "receipts/2026-12/20261206T06-whitehorse-noaa-gfs.json"
+    "capture": "2026-12-13T02:22:15Z",
+    "forecast": -10.1,
+    "path": "receipts/2026-12/20261213T00-whitehorse-noaa-gfs.json"
    }
   }
  },
@@ -279,7 +279,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Afternoon",
-  "eligible": 39,
+  "eligible": 42,
   "matched": 36,
   "sum_error": -143.2,
   "sum_absolute": 143.6,
@@ -371,7 +371,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Afternoon",
-  "eligible": 32,
+  "eligible": 36,
   "matched": 28,
   "sum_error": -96.0,
   "sum_absolute": 101.6,

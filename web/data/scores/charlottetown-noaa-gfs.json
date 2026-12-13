@@ -49,7 +49,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Morning",
-  "eligible": 63,
+  "eligible": 67,
   "matched": 63,
   "sum_error": 18.8,
   "sum_absolute": 54.6,
@@ -72,7 +72,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 65,
+  "eligible": 69,
   "matched": 61,
   "sum_error": 59.4,
   "sum_absolute": 85.4,
@@ -141,7 +141,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Morning",
-  "eligible": 55,
+  "eligible": 59,
   "matched": 55,
   "sum_error": 23.8,
   "sum_absolute": 57.0,
@@ -164,7 +164,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Overnight",
-  "eligible": 57,
+  "eligible": 61,
   "matched": 53,
   "sum_error": 66.9,
   "sum_absolute": 83.7,
@@ -233,22 +233,22 @@
   "month": "2026-12",
   "day": 3,
   "period": "Morning",
-  "eligible": 47,
+  "eligible": 51,
   "matched": 47,
   "sum_error": 14.8,
   "sum_absolute": 59.4,
   "largest_revision": {
-   "valid": "2026-12-12T12:00:00Z",
-   "change": 1.4,
+   "valid": "2026-12-16T12:00:00Z",
+   "change": 1.9,
    "before": {
-    "capture": "2026-12-09T02:22:47Z",
-    "forecast": -1.6,
-    "path": "receipts/2026-12/20261209T00-charlottetown-noaa-gfs.json"
+    "capture": "2026-12-13T08:24:15Z",
+    "forecast": 10.6,
+    "path": "receipts/2026-12/20261213T06-charlottetown-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-09T14:30:33Z",
-    "forecast": -0.2,
-    "path": "receipts/2026-12/20261209T12-charlottetown-noaa-gfs.json"
+    "capture": "2026-12-13T13:23:15Z",
+    "forecast": 12.5,
+    "path": "receipts/2026-12/20261213T12-charlottetown-noaa-gfs.json"
    }
   }
  },
@@ -256,7 +256,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Overnight",
-  "eligible": 49,
+  "eligible": 53,
   "matched": 45,
   "sum_error": 50.3,
   "sum_absolute": 93.5,
@@ -284,17 +284,17 @@
   "sum_error": 14.4,
   "sum_absolute": 54.0,
   "largest_revision": {
-   "valid": "2026-12-16T18:00:00Z",
-   "change": 4.0,
+   "valid": "2026-12-16T21:00:00Z",
+   "change": 8.3,
    "before": {
-    "capture": "2026-12-12T20:22:45Z",
-    "forecast": 2.4,
-    "path": "receipts/2026-12/20261212T18-charlottetown-noaa-gfs.json"
+    "capture": "2026-12-13T08:24:15Z",
+    "forecast": 3.2,
+    "path": "receipts/2026-12/20261213T06-charlottetown-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-13T02:22:11Z",
-    "forecast": 6.4,
-    "path": "receipts/2026-12/20261213T00-charlottetown-noaa-gfs.json"
+    "capture": "2026-12-13T13:23:15Z",
+    "forecast": 11.5,
+    "path": "receipts/2026-12/20261213T12-charlottetown-noaa-gfs.json"
    }
   }
  },
@@ -307,17 +307,17 @@
   "sum_error": 32.3,
   "sum_absolute": 73.5,
   "largest_revision": {
-   "valid": "2026-12-14T00:00:00Z",
-   "change": 3.1,
+   "valid": "2026-12-17T00:00:00Z",
+   "change": 8.1,
    "before": {
-    "capture": "2026-12-10T02:24:43Z",
-    "forecast": -3.9,
-    "path": "receipts/2026-12/20261210T00-charlottetown-noaa-gfs.json"
+    "capture": "2026-12-13T08:24:15Z",
+    "forecast": 2.4,
+    "path": "receipts/2026-12/20261213T06-charlottetown-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-10T08:23:04Z",
-    "forecast": -0.8,
-    "path": "receipts/2026-12/20261210T06-charlottetown-noaa-gfs.json"
+    "capture": "2026-12-13T13:23:15Z",
+    "forecast": 10.5,
+    "path": "receipts/2026-12/20261213T12-charlottetown-noaa-gfs.json"
    }
   }
  },
@@ -325,22 +325,22 @@
   "month": "2026-12",
   "day": 4,
   "period": "Morning",
-  "eligible": 39,
+  "eligible": 43,
   "matched": 39,
   "sum_error": -6.1,
   "sum_absolute": 51.7,
   "largest_revision": {
-   "valid": "2026-12-16T12:00:00Z",
-   "change": -7.1,
+   "valid": "2026-12-16T15:00:00Z",
+   "change": 7.3,
    "before": {
-    "capture": "2026-12-12T08:22:40Z",
-    "forecast": 10.9,
-    "path": "receipts/2026-12/20261212T06-charlottetown-noaa-gfs.json"
+    "capture": "2026-12-13T08:24:15Z",
+    "forecast": 5.5,
+    "path": "receipts/2026-12/20261213T06-charlottetown-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-12T14:24:09Z",
-    "forecast": 3.8,
-    "path": "receipts/2026-12/20261212T12-charlottetown-noaa-gfs.json"
+    "capture": "2026-12-13T13:23:15Z",
+    "forecast": 12.8,
+    "path": "receipts/2026-12/20261213T12-charlottetown-noaa-gfs.json"
    }
   }
  },
@@ -348,7 +348,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Overnight",
-  "eligible": 41,
+  "eligible": 45,
   "matched": 38,
   "sum_error": 35.3,
   "sum_absolute": 79.3,
@@ -399,17 +399,17 @@
   "sum_error": 73.2,
   "sum_absolute": 74.6,
   "largest_revision": {
-   "valid": "2026-12-14T00:00:00Z",
-   "change": 3.9,
+   "valid": "2026-12-18T03:00:00Z",
+   "change": 4.9,
    "before": {
-    "capture": "2026-12-09T02:22:47Z",
-    "forecast": -7.2,
-    "path": "receipts/2026-12/20261209T00-charlottetown-noaa-gfs.json"
+    "capture": "2026-12-13T08:24:15Z",
+    "forecast": -8.8,
+    "path": "receipts/2026-12/20261213T06-charlottetown-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-09T14:30:33Z",
-    "forecast": -3.3,
-    "path": "receipts/2026-12/20261209T12-charlottetown-noaa-gfs.json"
+    "capture": "2026-12-13T13:23:15Z",
+    "forecast": -3.9,
+    "path": "receipts/2026-12/20261213T12-charlottetown-noaa-gfs.json"
    }
   }
  },
@@ -417,7 +417,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Morning",
-  "eligible": 33,
+  "eligible": 36,
   "matched": 33,
   "sum_error": 17.9,
   "sum_absolute": 41.5,
@@ -440,22 +440,22 @@
   "month": "2026-12",
   "day": 5,
   "period": "Overnight",
-  "eligible": 35,
+  "eligible": 38,
   "matched": 31,
   "sum_error": 81.2,
   "sum_absolute": 82.6,
   "largest_revision": {
-   "valid": "2026-12-16T06:00:00Z",
-   "change": 2.5,
+   "valid": "2026-12-18T06:00:00Z",
+   "change": 4.9,
    "before": {
-    "capture": "2026-12-11T08:19:58Z",
-    "forecast": 9.7,
-    "path": "receipts/2026-12/20261211T06-charlottetown-noaa-gfs.json"
+    "capture": "2026-12-13T08:24:15Z",
+    "forecast": -8.5,
+    "path": "receipts/2026-12/20261213T06-charlottetown-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-11T14:23:39Z",
-    "forecast": 12.2,
-    "path": "receipts/2026-12/20261211T12-charlottetown-noaa-gfs.json"
+    "capture": "2026-12-13T13:23:15Z",
+    "forecast": -3.6,
+    "path": "receipts/2026-12/20261213T12-charlottetown-noaa-gfs.json"
    }
   }
  }

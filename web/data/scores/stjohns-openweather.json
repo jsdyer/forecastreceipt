@@ -3,22 +3,22 @@
   "month": "2026-12",
   "day": 1,
   "period": "Afternoon",
-  "eligible": 7,
+  "eligible": 11,
   "matched": 7,
   "sum_error": 2.53,
   "sum_absolute": 2.61,
   "largest_revision": {
-   "valid": "2026-12-12T21:00:00Z",
-   "change": 0.65,
+   "valid": "2026-12-13T21:00:00Z",
+   "change": -0.8,
    "before": {
-    "capture": "2026-12-12T08:22:43Z",
-    "forecast": -0.14,
-    "path": "receipts/2026-12/20261212T06-stjohns-openweather.json"
+    "capture": "2026-12-13T13:23:17Z",
+    "forecast": -1.25,
+    "path": "receipts/2026-12/20261213T12-stjohns-openweather.json"
    },
    "after": {
-    "capture": "2026-12-12T14:24:12Z",
-    "forecast": 0.51,
-    "path": "receipts/2026-12/20261212T12-stjohns-openweather.json"
+    "capture": "2026-12-13T20:24:33Z",
+    "forecast": -2.05,
+    "path": "receipts/2026-12/20261213T18-stjohns-openweather.json"
    }
   }
  },
@@ -49,7 +49,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Morning",
-  "eligible": 9,
+  "eligible": 13,
   "matched": 5,
   "sum_error": 10.11,
   "sum_absolute": 10.11,
@@ -95,7 +95,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Afternoon",
-  "eligible": 0,
+  "eligible": 3,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -141,7 +141,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Morning",
-  "eligible": 2,
+  "eligible": 5,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -262,16 +262,16 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2026-12-16T09:00:00Z",
-   "change": 0.54,
+   "change": 0.9,
    "before": {
-    "capture": "2026-12-13T08:24:17Z",
-    "forecast": 6.38,
-    "path": "receipts/2026-12/20261213T06-stjohns-openweather.json"
-   },
-   "after": {
     "capture": "2026-12-13T13:23:17Z",
     "forecast": 6.92,
     "path": "receipts/2026-12/20261213T12-stjohns-openweather.json"
+   },
+   "after": {
+    "capture": "2026-12-13T20:24:33Z",
+    "forecast": 7.82,
+    "path": "receipts/2026-12/20261213T18-stjohns-openweather.json"
    }
   }
  },

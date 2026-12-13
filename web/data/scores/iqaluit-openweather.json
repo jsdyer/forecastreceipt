@@ -3,7 +3,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Afternoon",
-  "eligible": 7,
+  "eligible": 11,
   "matched": 7,
   "sum_error": -32.62,
   "sum_absolute": 32.62,
@@ -49,7 +49,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Morning",
-  "eligible": 9,
+  "eligible": 13,
   "matched": 5,
   "sum_error": -14.05,
   "sum_absolute": 14.85,
@@ -95,22 +95,22 @@
   "month": "2026-12",
   "day": 2,
   "period": "Afternoon",
-  "eligible": 0,
+  "eligible": 3,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2026-12-14T21:00:00Z",
-   "change": -1.87,
+   "change": -2.27,
    "before": {
-    "capture": "2026-12-13T08:24:49Z",
-    "forecast": -5.77,
-    "path": "receipts/2026-12/20261213T06-iqaluit-openweather.json"
-   },
-   "after": {
     "capture": "2026-12-13T13:23:50Z",
     "forecast": -7.64,
     "path": "receipts/2026-12/20261213T12-iqaluit-openweather.json"
+   },
+   "after": {
+    "capture": "2026-12-13T20:24:38Z",
+    "forecast": -9.91,
+    "path": "receipts/2026-12/20261213T18-iqaluit-openweather.json"
    }
   }
  },
@@ -141,22 +141,22 @@
   "month": "2026-12",
   "day": 2,
   "period": "Morning",
-  "eligible": 2,
+  "eligible": 5,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-14T12:00:00Z",
-   "change": -2.94,
+   "valid": "2026-12-15T12:00:00Z",
+   "change": -2.98,
    "before": {
-    "capture": "2026-12-12T20:23:18Z",
-    "forecast": -8.06,
-    "path": "receipts/2026-12/20261212T18-iqaluit-openweather.json"
+    "capture": "2026-12-13T13:23:50Z",
+    "forecast": -14.34,
+    "path": "receipts/2026-12/20261213T12-iqaluit-openweather.json"
    },
    "after": {
-    "capture": "2026-12-13T02:22:39Z",
-    "forecast": -11,
-    "path": "receipts/2026-12/20261213T00-iqaluit-openweather.json"
+    "capture": "2026-12-13T20:24:38Z",
+    "forecast": -17.32,
+    "path": "receipts/2026-12/20261213T18-iqaluit-openweather.json"
    }
   }
  },
@@ -169,17 +169,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-14T09:00:00Z",
-   "change": -2.86,
+   "valid": "2026-12-15T09:00:00Z",
+   "change": 3.76,
    "before": {
-    "capture": "2026-12-12T20:23:18Z",
-    "forecast": -11.33,
-    "path": "receipts/2026-12/20261212T18-iqaluit-openweather.json"
+    "capture": "2026-12-13T13:23:50Z",
+    "forecast": -18.26,
+    "path": "receipts/2026-12/20261213T12-iqaluit-openweather.json"
    },
    "after": {
-    "capture": "2026-12-13T02:22:39Z",
-    "forecast": -14.19,
-    "path": "receipts/2026-12/20261213T00-iqaluit-openweather.json"
+    "capture": "2026-12-13T20:24:38Z",
+    "forecast": -14.5,
+    "path": "receipts/2026-12/20261213T18-iqaluit-openweather.json"
    }
   }
  },
@@ -422,17 +422,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-17T15:00:00Z",
-   "change": -5.01,
+   "valid": "2026-12-18T12:00:00Z",
+   "change": 5.04,
    "before": {
-    "capture": "2026-12-13T02:22:39Z",
-    "forecast": -12.89,
-    "path": "receipts/2026-12/20261213T00-iqaluit-openweather.json"
+    "capture": "2026-12-13T13:23:50Z",
+    "forecast": -22.26,
+    "path": "receipts/2026-12/20261213T12-iqaluit-openweather.json"
    },
    "after": {
-    "capture": "2026-12-13T08:24:49Z",
-    "forecast": -17.9,
-    "path": "receipts/2026-12/20261213T06-iqaluit-openweather.json"
+    "capture": "2026-12-13T20:24:38Z",
+    "forecast": -17.22,
+    "path": "receipts/2026-12/20261213T18-iqaluit-openweather.json"
    }
   }
  },
@@ -445,17 +445,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-17T09:00:00Z",
-   "change": -4.43,
+   "valid": "2026-12-18T09:00:00Z",
+   "change": 4.99,
    "before": {
-    "capture": "2026-12-13T02:22:39Z",
-    "forecast": -12.45,
-    "path": "receipts/2026-12/20261213T00-iqaluit-openweather.json"
+    "capture": "2026-12-13T13:23:50Z",
+    "forecast": -21.43,
+    "path": "receipts/2026-12/20261213T12-iqaluit-openweather.json"
    },
    "after": {
-    "capture": "2026-12-13T08:24:49Z",
-    "forecast": -16.88,
-    "path": "receipts/2026-12/20261213T06-iqaluit-openweather.json"
+    "capture": "2026-12-13T20:24:38Z",
+    "forecast": -16.44,
+    "path": "receipts/2026-12/20261213T18-iqaluit-openweather.json"
    }
   }
  }

@@ -3,7 +3,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Afternoon",
-  "eligible": 7,
+  "eligible": 11,
   "matched": 7,
   "sum_error": -6.57,
   "sum_absolute": 12.61,
@@ -31,17 +31,17 @@
   "sum_error": -13.44,
   "sum_absolute": 14.82,
   "largest_revision": {
-   "valid": "2026-12-13T00:00:00Z",
-   "change": 2.71,
+   "valid": "2026-12-14T00:00:00Z",
+   "change": 2.86,
    "before": {
-    "capture": "2026-12-12T14:23:42Z",
-    "forecast": -0.71,
-    "path": "receipts/2026-12/20261212T12-moncton-openweather.json"
+    "capture": "2026-12-13T13:23:12Z",
+    "forecast": -1.92,
+    "path": "receipts/2026-12/20261213T12-moncton-openweather.json"
    },
    "after": {
-    "capture": "2026-12-12T20:22:43Z",
-    "forecast": 2,
-    "path": "receipts/2026-12/20261212T18-moncton-openweather.json"
+    "capture": "2026-12-13T20:24:05Z",
+    "forecast": 0.94,
+    "path": "receipts/2026-12/20261213T18-moncton-openweather.json"
    }
   }
  },
@@ -49,7 +49,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Morning",
-  "eligible": 9,
+  "eligible": 13,
   "matched": 5,
   "sum_error": 2.11,
   "sum_absolute": 4.91,
@@ -95,7 +95,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Afternoon",
-  "eligible": 0,
+  "eligible": 3,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -141,7 +141,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Morning",
-  "eligible": 2,
+  "eligible": 5,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -192,17 +192,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-14T21:00:00Z",
-   "change": 1.84,
+   "valid": "2026-12-16T18:00:00Z",
+   "change": 3.84,
    "before": {
-    "capture": "2026-12-12T08:22:37Z",
-    "forecast": 5.06,
-    "path": "receipts/2026-12/20261212T06-moncton-openweather.json"
+    "capture": "2026-12-13T13:23:12Z",
+    "forecast": 6.76,
+    "path": "receipts/2026-12/20261213T12-moncton-openweather.json"
    },
    "after": {
-    "capture": "2026-12-12T14:23:42Z",
-    "forecast": 6.9,
-    "path": "receipts/2026-12/20261212T12-moncton-openweather.json"
+    "capture": "2026-12-13T20:24:05Z",
+    "forecast": 10.6,
+    "path": "receipts/2026-12/20261213T18-moncton-openweather.json"
    }
   }
  },
@@ -238,17 +238,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-15T12:00:00Z",
-   "change": 0.98,
+   "valid": "2026-12-16T15:00:00Z",
+   "change": 3.26,
    "before": {
-    "capture": "2026-12-12T20:22:43Z",
-    "forecast": 10.56,
-    "path": "receipts/2026-12/20261212T18-moncton-openweather.json"
+    "capture": "2026-12-13T13:23:12Z",
+    "forecast": 8.5,
+    "path": "receipts/2026-12/20261213T12-moncton-openweather.json"
    },
    "after": {
-    "capture": "2026-12-13T02:21:44Z",
-    "forecast": 11.54,
-    "path": "receipts/2026-12/20261213T00-moncton-openweather.json"
+    "capture": "2026-12-13T20:24:05Z",
+    "forecast": 11.76,
+    "path": "receipts/2026-12/20261213T18-moncton-openweather.json"
    }
   }
  },
@@ -308,16 +308,16 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2026-12-17T00:00:00Z",
-   "change": -1.99,
+   "change": 2.59,
    "before": {
-    "capture": "2026-12-12T20:22:43Z",
-    "forecast": 6.71,
-    "path": "receipts/2026-12/20261212T18-moncton-openweather.json"
+    "capture": "2026-12-13T13:23:12Z",
+    "forecast": 2.9,
+    "path": "receipts/2026-12/20261213T12-moncton-openweather.json"
    },
    "after": {
-    "capture": "2026-12-13T02:21:44Z",
-    "forecast": 4.72,
-    "path": "receipts/2026-12/20261213T00-moncton-openweather.json"
+    "capture": "2026-12-13T20:24:05Z",
+    "forecast": 5.49,
+    "path": "receipts/2026-12/20261213T18-moncton-openweather.json"
    }
   }
  },
@@ -354,16 +354,16 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2026-12-17T09:00:00Z",
-   "change": 1.42,
+   "change": 2.59,
    "before": {
-    "capture": "2026-12-13T08:24:13Z",
-    "forecast": -0.41,
-    "path": "receipts/2026-12/20261213T06-moncton-openweather.json"
-   },
-   "after": {
     "capture": "2026-12-13T13:23:12Z",
     "forecast": 1.01,
     "path": "receipts/2026-12/20261213T12-moncton-openweather.json"
+   },
+   "after": {
+    "capture": "2026-12-13T20:24:05Z",
+    "forecast": 3.6,
+    "path": "receipts/2026-12/20261213T18-moncton-openweather.json"
    }
   }
  },
@@ -422,17 +422,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-16T15:00:00Z",
-   "change": 4.74,
+   "valid": "2026-12-18T12:00:00Z",
+   "change": 5.38,
    "before": {
-    "capture": "2026-12-12T08:22:37Z",
-    "forecast": 9.66,
-    "path": "receipts/2026-12/20261212T06-moncton-openweather.json"
+    "capture": "2026-12-13T13:23:12Z",
+    "forecast": -10.15,
+    "path": "receipts/2026-12/20261213T12-moncton-openweather.json"
    },
    "after": {
-    "capture": "2026-12-12T14:23:42Z",
-    "forecast": 14.4,
-    "path": "receipts/2026-12/20261212T12-moncton-openweather.json"
+    "capture": "2026-12-13T20:24:05Z",
+    "forecast": -4.77,
+    "path": "receipts/2026-12/20261213T18-moncton-openweather.json"
    }
   }
  },
@@ -445,17 +445,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-18T06:00:00Z",
-   "change": -3.49,
+   "valid": "2026-12-18T09:00:00Z",
+   "change": 3.56,
    "before": {
-    "capture": "2026-12-13T08:24:13Z",
-    "forecast": -4.93,
-    "path": "receipts/2026-12/20261213T06-moncton-openweather.json"
+    "capture": "2026-12-13T13:23:12Z",
+    "forecast": -8.81,
+    "path": "receipts/2026-12/20261213T12-moncton-openweather.json"
    },
    "after": {
-    "capture": "2026-12-13T13:23:12Z",
-    "forecast": -8.42,
-    "path": "receipts/2026-12/20261213T12-moncton-openweather.json"
+    "capture": "2026-12-13T20:24:05Z",
+    "forecast": -5.25,
+    "path": "receipts/2026-12/20261213T18-moncton-openweather.json"
    }
   }
  }

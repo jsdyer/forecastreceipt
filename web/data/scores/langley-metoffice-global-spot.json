@@ -8,17 +8,17 @@
   "sum_error": 3.17,
   "sum_absolute": 3.17,
   "largest_revision": {
-   "valid": "2026-12-12T21:00:00Z",
-   "change": -0.17,
+   "valid": "2026-12-13T21:00:00Z",
+   "change": -0.56,
    "before": {
-    "capture": "2026-12-12T14:22:35Z",
-    "forecast": 5.19,
-    "path": "receipts/2026-12/20261212T12-langley-metoffice-global-spot.json"
+    "capture": "2026-12-13T13:22:04Z",
+    "forecast": 6.42,
+    "path": "receipts/2026-12/20261213T12-langley-metoffice-global-spot.json"
    },
    "after": {
-    "capture": "2026-12-12T20:21:39Z",
-    "forecast": 5.02,
-    "path": "receipts/2026-12/20261212T18-langley-metoffice-global-spot.json"
+    "capture": "2026-12-13T20:23:29Z",
+    "forecast": 5.86,
+    "path": "receipts/2026-12/20261213T18-langley-metoffice-global-spot.json"
    }
   }
  },
@@ -31,17 +31,17 @@
   "sum_error": 11.36,
   "sum_absolute": 11.36,
   "largest_revision": {
-   "valid": "2026-12-13T06:00:00Z",
-   "change": 0.11,
+   "valid": "2026-12-14T06:00:00Z",
+   "change": -0.48,
    "before": {
-    "capture": "2026-12-12T08:21:03Z",
-    "forecast": 3.94,
-    "path": "receipts/2026-12/20261212T06-langley-metoffice-global-spot.json"
+    "capture": "2026-12-13T13:22:04Z",
+    "forecast": 5.52,
+    "path": "receipts/2026-12/20261213T12-langley-metoffice-global-spot.json"
    },
    "after": {
-    "capture": "2026-12-12T14:22:35Z",
-    "forecast": 4.05,
-    "path": "receipts/2026-12/20261212T12-langley-metoffice-global-spot.json"
+    "capture": "2026-12-13T20:23:29Z",
+    "forecast": 5.04,
+    "path": "receipts/2026-12/20261213T18-langley-metoffice-global-spot.json"
    }
   }
  },
@@ -49,7 +49,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Morning",
-  "eligible": 6,
+  "eligible": 14,
   "matched": 6,
   "sum_error": 3.93,
   "sum_absolute": 3.93,

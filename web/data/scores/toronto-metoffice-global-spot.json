@@ -4,21 +4,21 @@
   "day": 1,
   "period": "Afternoon",
   "eligible": 7,
-  "matched": 0,
-  "sum_error": 0,
-  "sum_absolute": 0,
+  "matched": 7,
+  "sum_error": -0.53,
+  "sum_absolute": 1.91,
   "largest_revision": {
-   "valid": "2026-12-12T18:00:00Z",
-   "change": -0.33,
+   "valid": "2026-12-13T18:00:00Z",
+   "change": 0.59,
    "before": {
-    "capture": "2026-12-12T01:34:53Z",
-    "forecast": 5.81,
-    "path": "receipts/2026-12/20261212T00-toronto-metoffice-global-spot.json"
+    "capture": "2026-12-13T02:21:42Z",
+    "forecast": 9.45,
+    "path": "receipts/2026-12/20261213T00-toronto-metoffice-global-spot.json"
    },
    "after": {
-    "capture": "2026-12-12T08:22:07Z",
-    "forecast": 5.48,
-    "path": "receipts/2026-12/20261212T06-toronto-metoffice-global-spot.json"
+    "capture": "2026-12-13T08:23:44Z",
+    "forecast": 10.04,
+    "path": "receipts/2026-12/20261213T06-toronto-metoffice-global-spot.json"
    }
   }
  },
@@ -26,10 +26,10 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 5,
-  "matched": 1,
-  "sum_error": -1.32,
-  "sum_absolute": 1.32,
+  "eligible": 9,
+  "matched": 9,
+  "sum_error": -7.54,
+  "sum_absolute": 7.54,
   "largest_revision": {
    "valid": "2026-12-13T00:00:00Z",
    "change": 0.21,
@@ -50,21 +50,21 @@
   "day": 1,
   "period": "Morning",
   "eligible": 5,
-  "matched": 0,
-  "sum_error": 0,
-  "sum_absolute": 0,
+  "matched": 5,
+  "sum_error": -0.81,
+  "sum_absolute": 3.25,
   "largest_revision": {
-   "valid": "2026-12-12T12:00:00Z",
-   "change": -0.38,
+   "valid": "2026-12-13T12:00:00Z",
+   "change": 0.39,
    "before": {
-    "capture": "2026-12-12T01:34:53Z",
-    "forecast": 0.1,
-    "path": "receipts/2026-12/20261212T00-toronto-metoffice-global-spot.json"
+    "capture": "2026-12-13T02:21:42Z",
+    "forecast": 7.06,
+    "path": "receipts/2026-12/20261213T00-toronto-metoffice-global-spot.json"
    },
    "after": {
-    "capture": "2026-12-12T08:22:07Z",
-    "forecast": -0.28,
-    "path": "receipts/2026-12/20261212T06-toronto-metoffice-global-spot.json"
+    "capture": "2026-12-13T08:23:44Z",
+    "forecast": 7.45,
+    "path": "receipts/2026-12/20261213T06-toronto-metoffice-global-spot.json"
    }
   }
  },
@@ -72,10 +72,10 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 3,
-  "matched": 0,
-  "sum_error": 0,
-  "sum_absolute": 0,
+  "eligible": 7,
+  "matched": 3,
+  "sum_error": -1.94,
+  "sum_absolute": 3.62,
   "largest_revision": {
    "valid": "2026-12-12T09:00:00Z",
    "change": -0.36,

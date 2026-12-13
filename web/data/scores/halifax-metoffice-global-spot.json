@@ -4,9 +4,9 @@
   "day": 1,
   "period": "Afternoon",
   "eligible": 7,
-  "matched": 0,
-  "sum_error": 0,
-  "sum_absolute": 0,
+  "matched": 7,
+  "sum_error": -2.76,
+  "sum_absolute": 2.76,
   "largest_revision": {
    "valid": "2026-12-12T21:00:00Z",
    "change": 0.64,
@@ -26,10 +26,10 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 5,
-  "matched": 1,
-  "sum_error": 0.0,
-  "sum_absolute": 0.0,
+  "eligible": 9,
+  "matched": 9,
+  "sum_error": -10.32,
+  "sum_absolute": 10.32,
   "largest_revision": {
    "valid": "2026-12-13T00:00:00Z",
    "change": 0.75,
@@ -50,21 +50,21 @@
   "day": 1,
   "period": "Morning",
   "eligible": 5,
-  "matched": 0,
-  "sum_error": 0,
-  "sum_absolute": 0,
+  "matched": 5,
+  "sum_error": 0.14,
+  "sum_absolute": 0.92,
   "largest_revision": {
-   "valid": "2026-12-12T15:00:00Z",
-   "change": 0.39,
+   "valid": "2026-12-13T12:00:00Z",
+   "change": 0.55,
    "before": {
-    "capture": "2026-12-12T01:34:20Z",
-    "forecast": 0.18,
-    "path": "receipts/2026-12/20261212T00-halifax-metoffice-global-spot.json"
+    "capture": "2026-12-13T02:21:10Z",
+    "forecast": -2.69,
+    "path": "receipts/2026-12/20261213T00-halifax-metoffice-global-spot.json"
    },
    "after": {
-    "capture": "2026-12-12T08:21:06Z",
-    "forecast": 0.57,
-    "path": "receipts/2026-12/20261212T06-halifax-metoffice-global-spot.json"
+    "capture": "2026-12-13T08:23:10Z",
+    "forecast": -2.14,
+    "path": "receipts/2026-12/20261213T06-halifax-metoffice-global-spot.json"
    }
   }
  },
@@ -72,10 +72,10 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 3,
-  "matched": 0,
-  "sum_error": 0,
-  "sum_absolute": 0,
+  "eligible": 7,
+  "matched": 3,
+  "sum_error": -0.32,
+  "sum_absolute": 0.34,
   "largest_revision": {
    "valid": "2026-12-13T06:00:00Z",
    "change": 1.05,

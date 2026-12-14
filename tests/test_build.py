@@ -47,6 +47,9 @@ class BuildTests(unittest.TestCase):
             self.assertIn(f"/airports/{station}/", sitemap)
             page = (site / f"airports/{station}/index.html").read_text()
             self.assertIn('rel="canonical"', page)
+            self.assertIn("0–24 h", page)
+            self.assertIn("96–120 h", page)
+            self.assertIn("#threshold", page)
             has_ow = any(r["station"] == station and r["provider"] == "openweather" for r in catalog["receipts"])
             self.assertEqual(page.count(credit), int(has_ow))
             for provider in catalog["providers"]:

@@ -84,6 +84,26 @@ def main():
                 assert page.locator('#month').input_value() == '2026-11'
                 assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
                 page.locator('#accuracy').screenshot(path=str(screenshots/'errors.png'))
+                page.goto(f"http://127.0.0.1:{server.server_port}/example-tool/?station=halifax&provider=noaa-gfs&capture=2026-12-06T07%3A26%3A49Z&lead=1&limit=0&rule=below&cell=miss#threshold")
+                page.wait_for_selector('#paired-hours button')
+                assert page.locator('#outcomes b').all_text_contents() == ['5','1','0','2']
+                for fragment in ['0.6 °C','-0.4 °C','2026-12-06 12:00 UTC']:
+                    assert fragment in page.locator('#paired-hours').inner_text()
+                assert 'CYHZ' in page.locator('#threshold-flight').get_attribute('href')
+                assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
+                page.locator('#threshold').screenshot(path=str(screenshots/'threshold.png'))
+                page.locator('#paired-hours button').click()
+                assert page.locator('#valid-hour').input_value() == '2026-12-06T12:00:00Z'
+                page.click('[data-result=hit]')
+                assert page.locator('#paired-hours button').count() == 5
+                page.select_option('#threshold-rule','above')
+                page.fill('#limit','2.5')
+                page.select_option('#threshold-day','2')
+                page.goto(page.locator('#share-threshold').get_attribute('href'))
+                page.wait_for_selector('#outcomes b')
+                assert page.locator('#threshold-day').input_value() == '2'
+                assert page.locator('#threshold-rule').input_value() == 'above'
+                assert page.locator('#limit').input_value() == '2.5'
                 assert not errors, errors
                 browser.close()
             print("Browser checks passed: project subpath, source, station, filters, receipts and mobile layout")

@@ -5,6 +5,7 @@
 <!-- coolcode:guide -->
 Try Halifax Stanfield and compare one to five days ahead. Switch from the average size of a miss to warm or cold bias. Compare two seven-day windows or look for a particular time of day. Follow the same airport into Flight Weather where available.
 Use the Met Office tab for the first 24 hours at a Canadian airport. The source picker gives each archive’s receipt count. Before the first score, the chart explains which forecast hour and airport observation are needed.
+Choose a saved forecast and check how often it correctly predicted temperatures below freezing or another limit. Select Misses to see the forecast and thermometer reading for each hour.
 <!-- /coolcode:guide -->
 
 ## UK Met Office forecasts at Canadian airports
@@ -20,6 +21,12 @@ The opening chart limits lead to 24 hours. Compare local dates, months, lead day
 The week comparison ends on the latest matched local date in the selection. It pools individual errors in two adjacent seven-calendar-day windows and shows how many dates contributed. A missing day has no score. Coverage, repeated predictions, weather and incomplete days affect both windows. Two windows alone cannot establish an improvement in the model.
 
 The offline build recomputes daily sums from saved receipts with the same eligibility rules as the monthly archive. It emits `data/daily/`, a summary page per airport and `sitemap.xml`. To add an airport, configure the collector and add its verified ICAO match to `CODES` in `scripts/airport_pages.py` if Flight Weather carries it. The link opens the public aviation archive at that airport. The temperature scores still use ECCC observations.
+
+## Checking a temperature threshold
+
+[See the Halifax miss at noon UTC](https://coolcode.ca/forecastreceipt/?station=halifax&provider=noaa-gfs&capture=2026-12-06T07%3A26%3A49Z&lead=1&limit=0&rule=below&cell=miss#threshold). In the first 24 hours of that GFS forecast, five of six sub-zero samples were predicted. Select an outcome, then a local time to see the saved forecasts for that hour. The summary counts paired samples every three hours, so it cannot detect changes between them or determine flight delays.
+
+The browser groups exact unflagged readings and their forecasts by one elapsed day after capture, excluding the start and including the end. The Met Office covers only the first day. Below is strict and at or above includes the limit. The check runs locally. A shared URL identifies the airport, provider, capture time, day, limit, rule and selected result. Later updates to station readings may affect counts. Maintain the groups in `web/threshold.mjs` and the controls in `web/threshold-panel.mjs`.
 
 ## Reading a receipt
 

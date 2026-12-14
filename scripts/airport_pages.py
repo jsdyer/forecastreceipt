@@ -49,7 +49,7 @@ def build_airports(stage):
                 continue
             first = min(r["capture"] for r in entries)[:10]
             days = (1,) if provider == "metoffice-global-spot" else range(1, 6)
-            rows = "".join(f'<tr><td>{(d-1)*24}–{d} h</td>{summary([r for r in cells if r["day"] == d])}</tr>' for d in days)
+            rows = "".join(f'<tr><td>{(d-1)*24}–{d*24} h</td>{summary([r for r in cells if r["day"] == d])}</tr>' for d in days)
             dates = sorted(r["date"] for r in cells if r["matched"])
             coverage = f"Matched local dates run from {dates[0]} to {dates[-1]}, with possible gaps." if dates else "Waiting for the first matching station reading."
             credit = '<p><a href="https://datahub.metoffice.gov.uk/">Powered by Met Office data</a>. First 24 hours.</p>' if provider == "metoffice-global-spot" else ""
@@ -57,7 +57,7 @@ def build_airports(stage):
                 credit = f"<p>{OPENWEATHER_CREDIT}</p>"
             parts.append(f'''<section class="card"><h2>{escape(label)}</h2>
 {credit}<p>{len(entries)} saved forecasts since {first} UTC. {coverage}</p>
-<p><a href="../../?station={key}&amp;provider={provider}&amp;day=1#accuracy">Graph daily errors at {name} →</a></p>
+<p><a href="../../?station={key}&amp;provider={provider}&amp;day=1#accuracy">Graph daily errors at {name} →</a> · <a href="../../?station={key}&amp;provider={provider}#threshold">Check a temperature threshold →</a></p>
 <div class="scroll" tabindex="0" role="region" aria-label="Errors by lead time"><table>
 <thead><tr><th>Hours ahead</th><th>Matches</th><th>Mean size</th><th>Bias</th></tr></thead><tbody>{rows}</tbody></table></div></section>''')
         flight = (f'<a href="https://coolcode.ca/flightweather/?airport={CODES[key]}#workspace">Flight Weather at {CODES[key]}</a> · '

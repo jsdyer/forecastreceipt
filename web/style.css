@@ -18,3 +18,20 @@
 .tool-views a:focus-visible { outline:2px solid currentColor; outline-offset:2px; }
 
 #score-values[hidden],#score-revisions[hidden]{display:none}
+
+#threshold{scroll-margin-top:1rem}
+#threshold-card{background:#f2f6ed;padding:clamp(.85rem,2vw,1.5rem);border:1px solid var(--line);margin:1.4rem 0 1.7rem}
+#threshold-card h3{margin:0;font-size:1.25rem}
+#threshold-card input{font:inherit;padding:.5rem;border:1px solid #85998b;min-height:44px;width:8rem;color:var(--ink)}
+#outcomes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.5rem}
+#outcomes button{display:grid;gap:.3rem;text-align:left;font:inherit;font-weight:650;padding:.8rem;border:1px solid var(--line);border-radius:6px;cursor:pointer;color:var(--ink);background:#fff}
+#outcomes small{font-weight:450}
+#outcomes b{font-size:1.75rem}
+#outcomes [aria-pressed=true]{background:#19523f;color:white}
+#outcomes button:hover{border-color:#19523f}
+#threshold-card :focus-visible{outline:3px solid #93630d;outline-offset:2px}
+#paired-hours>div{display:grid;grid-template-columns:1.2fr 1fr 1fr;align-items:center;gap:.4rem;border-top:1px solid var(--line);padding:.65rem 0}
+#paired-hours small{display:block;color:var(--muted)}
+#paired-hours button{font:inherit;font-weight:660;cursor:pointer;background:none;border:none;color:#175641;padding:0;text-align:left;text-decoration:underline;text-underline-offset:.18em}
+#paired-hours h4{margin:1rem 0 .4rem}
+@media(max-width:740px){#outcomes{grid-template-columns:repeat(2,minmax(0,1fr))}#outcomes button{padding:.55rem;font-size:.92rem;overflow-wrap:anywhere}#paired-hours>div{grid-template-columns:1fr}#threshold-card .controls label{min-width:0;flex:1 1 9rem}#threshold-card input{width:100%}}

@@ -1,4 +1,5 @@
 import {selectCells, summarize, utc, temp, signed, statusFor} from './model.mjs';
+import {setupThreshold} from './threshold-panel.mjs';
 import {plot} from './chart.mjs';
 const params = new URLSearchParams(location.search);
 let codes = {};
@@ -135,12 +136,12 @@ function metrics() {
   }
 }
 
-async function receipt(exampleHour = '') {
+async function receipt(exampleHour = '', unavailable = false) {
   const mine = ++version;
   const chosen = el('receipt').value, info = el('receipt-info'), link = el('download'), body = el('rows');
   ++hourRequest;
   el('hour-panel').hidden = true;
-  body.replaceChildren(); link.hidden = true;
+  body.replaceChildren(); link.hidden = true; el('threshold-card').hidden = true;
   if (!chosen) { info.textContent = 'This provider has no saved receipt at this station.'; return; }
   info.textContent = 'Loading receipt…';
   try {
@@ -169,6 +170,13 @@ async function receipt(exampleHour = '') {
     showHour();
     info.textContent = `${doc.points.length} forecast hours sampled at three-hour intervals. Captured ${utc(doc.capture_utc)}. ` +
       (doc.model_initialization_utc ? `Model initialized ${utc(doc.model_initialization_utc)}.` : 'OpenWeather does not publish an issue timestamp in this response.');
+    el('threshold-card').hidden = false;
+    setupThreshold({doc,series,catalog,code:codes[series.station],unavailable,inspect(valid){
+      el('valid-hour').value=valid;
+      showHour();
+      el('valid-hour').focus();
+      el('hour-panel').scrollIntoView({block:'start'});
+    }});
     link.href = './data/' + chosen; link.download = chosen.split('/').at(-1); link.hidden = false;
   } catch { if (mine === version) info.textContent = 'The receipt file could not be loaded. Reload to retry.'; }
 }
@@ -181,6 +189,8 @@ async function changeSeries() {
   el('jump-scores').hidden=false;
   text('other-sources','');
   el('accuracy').hidden=true;
+  el('threshold-card').hidden=true;
+  el('jump-threshold').hidden=true;
   el('receipt').disabled=true;
   el('rows').replaceChildren();
   el('download').hidden=true;
@@ -204,9 +214,11 @@ async function changeSeries() {
     series = {station, provider, cells, observed, receipts, daily};
     coverageLinks(station,provider);
     const url=new URL(location.href);
+    if (mine > 1) for (const key of ['capture','lead','limit','rule','cell']) url.searchParams.delete(key);
     url.searchParams.set('station',station);url.searchParams.set('provider',provider);history.replaceState(null,'',url);
     el('accuracy').hidden=!receipts.length;
     el('jump-scores').hidden=!receipts.length;
+    el('jump-threshold').hidden=!receipts.length;
     el('saved-receipts').hidden=!receipts.length;
     const firstDayOnly = provider === 'metoffice-global-spot';
     el('met-view').href = '?station=' + encodeURIComponent(station) + '&provider=metoffice-global-spot';
@@ -272,7 +284,10 @@ async function changeSeries() {
         : receipts.length ? series.firstForecast
         : `There are no saved forecasts from ${catalog.providers[provider]} at ${st.name}. Choose one of the saved sources above.`);
     }
-    metrics(); await receipt(example?.valid);
+    const pinned=mine===1 && params.get('capture');
+    const target=pinned && receipts.find(r=>r.capture===pinned);
+    if (target) el('receipt').value=target.path;
+    metrics(); await receipt(target?'':example?.valid, Boolean(pinned&&!target));
   } catch {
     if (mine === selection) {
       text('example', 'The selected airport’s data could not be loaded.');
@@ -318,7 +333,7 @@ async function start() {
     el('receipt').addEventListener('change', () => receipt());
     el('valid-hour').addEventListener('change', showHour);
     await changeSeries();
-    if(location.hash==="#accuracy")el("accuracy").scrollIntoView();
+    if(['#accuracy','#threshold'].includes(location.hash))el(location.hash.slice(1)).scrollIntoView();
   } catch { text('status','The archive could not be loaded. Reload to retry.'); }
 }
 start();

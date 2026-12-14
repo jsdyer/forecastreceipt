@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 13,
+  "eligible": 17,
   "matched": 9,
   "sum_error": 11.6,
   "sum_absolute": 11.72,
@@ -54,17 +54,17 @@
   "sum_error": -2.04,
   "sum_absolute": 2.04,
   "largest_revision": {
-   "valid": "2026-12-13T15:00:00Z",
-   "change": -2.63,
+   "valid": "2026-12-14T12:00:00Z",
+   "change": -3.45,
    "before": {
-    "capture": "2026-12-13T08:24:15Z",
-    "forecast": 2.88,
-    "path": "receipts/2026-12/20261213T06-charlottetown-openweather.json"
+    "capture": "2026-12-14T02:24:37Z",
+    "forecast": 5.79,
+    "path": "receipts/2026-12/20261214T00-charlottetown-openweather.json"
    },
    "after": {
-    "capture": "2026-12-13T13:23:15Z",
-    "forecast": 0.25,
-    "path": "receipts/2026-12/20261213T12-charlottetown-openweather.json"
+    "capture": "2026-12-14T07:49:45Z",
+    "forecast": 2.34,
+    "path": "receipts/2026-12/20261214T06-charlottetown-openweather.json"
    }
   }
  },
@@ -72,7 +72,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 11,
+  "eligible": 15,
   "matched": 3,
   "sum_error": -0.55,
   "sum_absolute": 0.93,
@@ -118,7 +118,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 4,
+  "eligible": 9,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -164,7 +164,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Overnight",
-  "eligible": 3,
+  "eligible": 7,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -256,22 +256,22 @@
   "month": "2026-12",
   "day": 3,
   "period": "Overnight",
-  "eligible": 0,
+  "eligible": 1,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-15T06:00:00Z",
-   "change": 1.35,
+   "valid": "2026-12-17T06:00:00Z",
+   "change": -1.71,
    "before": {
-    "capture": "2026-12-12T20:22:45Z",
-    "forecast": 6.59,
-    "path": "receipts/2026-12/20261212T18-charlottetown-openweather.json"
+    "capture": "2026-12-14T02:24:37Z",
+    "forecast": 2.78,
+    "path": "receipts/2026-12/20261214T00-charlottetown-openweather.json"
    },
    "after": {
-    "capture": "2026-12-13T02:22:11Z",
-    "forecast": 7.94,
-    "path": "receipts/2026-12/20261213T00-charlottetown-openweather.json"
+    "capture": "2026-12-14T07:49:45Z",
+    "forecast": 1.07,
+    "path": "receipts/2026-12/20261214T06-charlottetown-openweather.json"
    }
   }
  },
@@ -376,17 +376,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-17T18:00:00Z",
-   "change": -2.14,
+   "valid": "2026-12-18T21:00:00Z",
+   "change": -4.03,
    "before": {
-    "capture": "2026-12-12T20:22:45Z",
-    "forecast": 1.94,
-    "path": "receipts/2026-12/20261212T18-charlottetown-openweather.json"
+    "capture": "2026-12-14T02:24:37Z",
+    "forecast": 1.36,
+    "path": "receipts/2026-12/20261214T00-charlottetown-openweather.json"
    },
    "after": {
-    "capture": "2026-12-13T02:22:11Z",
-    "forecast": -0.2,
-    "path": "receipts/2026-12/20261213T00-charlottetown-openweather.json"
+    "capture": "2026-12-14T07:49:45Z",
+    "forecast": -2.67,
+    "path": "receipts/2026-12/20261214T06-charlottetown-openweather.json"
    }
   }
  },

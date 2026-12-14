@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 10,
+  "eligible": 18,
   "matched": 10,
   "sum_error": 21.24,
   "sum_absolute": 21.24,
@@ -77,17 +77,17 @@
   "sum_error": 12.08,
   "sum_absolute": 12.08,
   "largest_revision": {
-   "valid": "2026-12-13T09:00:00Z",
-   "change": -2.32,
+   "valid": "2026-12-14T12:00:00Z",
+   "change": -2.55,
    "before": {
-    "capture": "2026-12-12T20:21:38Z",
-    "forecast": 6.54,
-    "path": "receipts/2026-12/20261212T18-langley-openweather.json"
+    "capture": "2026-12-14T02:23:28Z",
+    "forecast": 8.11,
+    "path": "receipts/2026-12/20261214T00-langley-openweather.json"
    },
    "after": {
-    "capture": "2026-12-13T02:21:08Z",
-    "forecast": 4.22,
-    "path": "receipts/2026-12/20261213T00-langley-openweather.json"
+    "capture": "2026-12-14T07:49:23Z",
+    "forecast": 5.56,
+    "path": "receipts/2026-12/20261214T06-langley-openweather.json"
    }
   }
  },
@@ -118,7 +118,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 1,
+  "eligible": 10,
   "matched": 1,
   "sum_error": 2.25,
   "sum_absolute": 2.25,
@@ -192,17 +192,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-15T21:00:00Z",
-   "change": 0.97,
+   "valid": "2026-12-17T00:00:00Z",
+   "change": 2.8,
    "before": {
-    "capture": "2026-12-12T20:21:38Z",
-    "forecast": 7.47,
-    "path": "receipts/2026-12/20261212T18-langley-openweather.json"
+    "capture": "2026-12-14T02:23:28Z",
+    "forecast": 4.21,
+    "path": "receipts/2026-12/20261214T00-langley-openweather.json"
    },
    "after": {
-    "capture": "2026-12-13T02:21:08Z",
-    "forecast": 8.44,
-    "path": "receipts/2026-12/20261213T00-langley-openweather.json"
+    "capture": "2026-12-14T07:49:23Z",
+    "forecast": 7.01,
+    "path": "receipts/2026-12/20261214T06-langley-openweather.json"
    }
   }
  },
@@ -210,7 +210,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 0,
+  "eligible": 1,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -446,16 +446,16 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2026-12-18T12:00:00Z",
-   "change": -1.39,
+   "change": -1.87,
    "before": {
-    "capture": "2026-12-13T20:23:28Z",
-    "forecast": 9.04,
-    "path": "receipts/2026-12/20261213T18-langley-openweather.json"
-   },
-   "after": {
     "capture": "2026-12-14T02:23:28Z",
     "forecast": 7.65,
     "path": "receipts/2026-12/20261214T00-langley-openweather.json"
+   },
+   "after": {
+    "capture": "2026-12-14T07:49:23Z",
+    "forecast": 5.78,
+    "path": "receipts/2026-12/20261214T06-langley-openweather.json"
    }
   }
  }

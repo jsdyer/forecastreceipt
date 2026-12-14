@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 13,
+  "eligible": 17,
   "matched": 9,
   "sum_error": 13.55,
   "sum_absolute": 16.13,
@@ -72,22 +72,22 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 11,
+  "eligible": 15,
   "matched": 3,
   "sum_error": -1.1,
   "sum_absolute": 2.8,
   "largest_revision": {
-   "valid": "2026-12-13T06:00:00Z",
-   "change": 0.92,
+   "valid": "2026-12-14T09:00:00Z",
+   "change": 1.16,
    "before": {
-    "capture": "2026-12-12T14:23:10Z",
-    "forecast": -8.18,
-    "path": "receipts/2026-12/20261212T12-winnipeg-metoffice-global-spot.json"
+    "capture": "2026-12-14T02:24:04Z",
+    "forecast": -10.56,
+    "path": "receipts/2026-12/20261214T00-winnipeg-metoffice-global-spot.json"
    },
    "after": {
-    "capture": "2026-12-12T20:22:12Z",
-    "forecast": -7.26,
-    "path": "receipts/2026-12/20261212T18-winnipeg-metoffice-global-spot.json"
+    "capture": "2026-12-14T07:49:35Z",
+    "forecast": -9.4,
+    "path": "receipts/2026-12/20261214T06-winnipeg-metoffice-global-spot.json"
    }
   }
  }

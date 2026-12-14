@@ -3,7 +3,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Afternoon",
-  "eligible": 15,
+  "eligible": 19,
   "matched": 15,
   "sum_error": -25.42,
   "sum_absolute": 26.44,
@@ -49,7 +49,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Morning",
-  "eligible": 17,
+  "eligible": 21,
   "matched": 13,
   "sum_error": -32.94,
   "sum_absolute": 39.38,
@@ -95,7 +95,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Afternoon",
-  "eligible": 7,
+  "eligible": 11,
   "matched": 7,
   "sum_error": -22.5,
   "sum_absolute": 22.5,
@@ -124,16 +124,16 @@
   "sum_absolute": 29.72,
   "largest_revision": {
    "valid": "2026-12-16T03:00:00Z",
-   "change": 1.88,
+   "change": -2.24,
    "before": {
-    "capture": "2026-12-14T07:49:28Z",
-    "forecast": -1.97,
-    "path": "receipts/2026-12/20261214T06-calgary-openweather.json"
-   },
-   "after": {
     "capture": "2026-12-14T14:22:23Z",
     "forecast": -0.09,
     "path": "receipts/2026-12/20261214T12-calgary-openweather.json"
+   },
+   "after": {
+    "capture": "2026-12-14T20:24:04Z",
+    "forecast": -2.33,
+    "path": "receipts/2026-12/20261214T18-calgary-openweather.json"
    }
   }
  },
@@ -141,22 +141,22 @@
   "month": "2026-12",
   "day": 2,
   "period": "Morning",
-  "eligible": 9,
+  "eligible": 13,
   "matched": 5,
   "sum_error": -24.52,
   "sum_absolute": 24.52,
   "largest_revision": {
-   "valid": "2026-12-14T15:00:00Z",
-   "change": 2.16,
+   "valid": "2026-12-16T12:00:00Z",
+   "change": 2.79,
    "before": {
-    "capture": "2026-12-12T20:21:43Z",
-    "forecast": -5.09,
-    "path": "receipts/2026-12/20261212T18-calgary-openweather.json"
+    "capture": "2026-12-14T14:22:23Z",
+    "forecast": -5.97,
+    "path": "receipts/2026-12/20261214T12-calgary-openweather.json"
    },
    "after": {
-    "capture": "2026-12-13T02:21:11Z",
-    "forecast": -2.93,
-    "path": "receipts/2026-12/20261213T00-calgary-openweather.json"
+    "capture": "2026-12-14T20:24:04Z",
+    "forecast": -3.18,
+    "path": "receipts/2026-12/20261214T18-calgary-openweather.json"
    }
   }
  },
@@ -187,7 +187,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Afternoon",
-  "eligible": 0,
+  "eligible": 3,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -233,7 +233,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Morning",
-  "eligible": 2,
+  "eligible": 5,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,

@@ -3,22 +3,22 @@
   "month": "2026-12",
   "day": 1,
   "period": "Afternoon",
-  "eligible": 15,
+  "eligible": 19,
   "matched": 15,
   "sum_error": 1.74,
   "sum_absolute": 7.1,
   "largest_revision": {
-   "valid": "2026-12-12T18:00:00Z",
-   "change": -1.69,
+   "valid": "2026-12-14T21:00:00Z",
+   "change": 2.12,
    "before": {
-    "capture": "2026-12-12T08:22:04Z",
-    "forecast": -3.96,
-    "path": "receipts/2026-12/20261212T06-winnipeg-openweather.json"
+    "capture": "2026-12-14T14:22:53Z",
+    "forecast": -10.16,
+    "path": "receipts/2026-12/20261214T12-winnipeg-openweather.json"
    },
    "after": {
-    "capture": "2026-12-12T14:23:09Z",
-    "forecast": -5.65,
-    "path": "receipts/2026-12/20261212T12-winnipeg-openweather.json"
+    "capture": "2026-12-14T20:25:46Z",
+    "forecast": -8.04,
+    "path": "receipts/2026-12/20261214T18-winnipeg-openweather.json"
    }
   }
  },
@@ -31,17 +31,17 @@
   "sum_error": 2.82,
   "sum_absolute": 13.72,
   "largest_revision": {
-   "valid": "2026-12-13T03:00:00Z",
-   "change": -1.2,
+   "valid": "2026-12-15T00:00:00Z",
+   "change": 2.46,
    "before": {
-    "capture": "2026-12-12T20:22:12Z",
-    "forecast": -5.89,
-    "path": "receipts/2026-12/20261212T18-winnipeg-openweather.json"
+    "capture": "2026-12-14T14:22:53Z",
+    "forecast": -11.38,
+    "path": "receipts/2026-12/20261214T12-winnipeg-openweather.json"
    },
    "after": {
-    "capture": "2026-12-13T02:21:40Z",
-    "forecast": -7.09,
-    "path": "receipts/2026-12/20261213T00-winnipeg-openweather.json"
+    "capture": "2026-12-14T20:25:46Z",
+    "forecast": -8.92,
+    "path": "receipts/2026-12/20261214T18-winnipeg-openweather.json"
    }
   }
  },
@@ -49,7 +49,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Morning",
-  "eligible": 17,
+  "eligible": 21,
   "matched": 13,
   "sum_error": 6.39,
   "sum_absolute": 26.05,
@@ -95,7 +95,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Afternoon",
-  "eligible": 7,
+  "eligible": 11,
   "matched": 7,
   "sum_error": -1.77,
   "sum_absolute": 3.51,
@@ -141,7 +141,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Morning",
-  "eligible": 9,
+  "eligible": 13,
   "matched": 5,
   "sum_error": -9.2,
   "sum_absolute": 9.2,
@@ -187,7 +187,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Afternoon",
-  "eligible": 0,
+  "eligible": 3,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -233,7 +233,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Morning",
-  "eligible": 2,
+  "eligible": 5,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,

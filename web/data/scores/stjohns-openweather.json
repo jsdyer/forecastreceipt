@@ -3,7 +3,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Afternoon",
-  "eligible": 15,
+  "eligible": 19,
   "matched": 15,
   "sum_error": 8.55,
   "sum_absolute": 9.13,
@@ -49,7 +49,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Morning",
-  "eligible": 17,
+  "eligible": 21,
   "matched": 13,
   "sum_error": 16.09,
   "sum_absolute": 16.09,
@@ -95,7 +95,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Afternoon",
-  "eligible": 7,
+  "eligible": 11,
   "matched": 7,
   "sum_error": 6.35,
   "sum_absolute": 6.35,
@@ -141,7 +141,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Morning",
-  "eligible": 9,
+  "eligible": 13,
   "matched": 5,
   "sum_error": 2.22,
   "sum_absolute": 2.22,
@@ -169,17 +169,17 @@
   "sum_error": 1.03,
   "sum_absolute": 1.17,
   "largest_revision": {
-   "valid": "2026-12-13T09:00:00Z",
-   "change": 0.91,
+   "valid": "2026-12-16T06:00:00Z",
+   "change": 1.26,
    "before": {
-    "capture": "2026-12-12T04:31:09Z",
-    "forecast": -0.67,
-    "path": "receipts/2026-12/20261212T00-stjohns-openweather.json"
+    "capture": "2026-12-14T14:23:57Z",
+    "forecast": 7.08,
+    "path": "receipts/2026-12/20261214T12-stjohns-openweather.json"
    },
    "after": {
-    "capture": "2026-12-12T08:22:43Z",
-    "forecast": 0.24,
-    "path": "receipts/2026-12/20261212T06-stjohns-openweather.json"
+    "capture": "2026-12-14T20:30:02Z",
+    "forecast": 8.34,
+    "path": "receipts/2026-12/20261214T18-stjohns-openweather.json"
    }
   }
  },
@@ -187,7 +187,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Afternoon",
-  "eligible": 0,
+  "eligible": 3,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -233,22 +233,22 @@
   "month": "2026-12",
   "day": 3,
   "period": "Morning",
-  "eligible": 2,
+  "eligible": 5,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-16T12:00:00Z",
-   "change": -0.93,
+   "valid": "2026-12-17T12:00:00Z",
+   "change": -1.86,
    "before": {
-    "capture": "2026-12-13T20:24:33Z",
-    "forecast": 6.77,
-    "path": "receipts/2026-12/20261213T18-stjohns-openweather.json"
+    "capture": "2026-12-14T14:23:57Z",
+    "forecast": 9.62,
+    "path": "receipts/2026-12/20261214T12-stjohns-openweather.json"
    },
    "after": {
-    "capture": "2026-12-14T02:25:05Z",
-    "forecast": 5.84,
-    "path": "receipts/2026-12/20261214T00-stjohns-openweather.json"
+    "capture": "2026-12-14T20:30:02Z",
+    "forecast": 7.76,
+    "path": "receipts/2026-12/20261214T18-stjohns-openweather.json"
    }
   }
  },

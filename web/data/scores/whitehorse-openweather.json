@@ -3,7 +3,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Afternoon",
-  "eligible": 8,
+  "eligible": 16,
   "matched": 8,
   "sum_error": -33.18,
   "sum_absolute": 33.18,
@@ -95,7 +95,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Afternoon",
-  "eligible": 0,
+  "eligible": 8,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -124,16 +124,16 @@
   "sum_absolute": 7.06,
   "largest_revision": {
    "valid": "2026-12-15T06:00:00Z",
-   "change": 5.23,
+   "change": -5.3,
    "before": {
-    "capture": "2026-12-13T13:23:45Z",
-    "forecast": -8.27,
-    "path": "receipts/2026-12/20261213T12-whitehorse-openweather.json"
-   },
-   "after": {
     "capture": "2026-12-13T20:24:35Z",
     "forecast": -3.04,
     "path": "receipts/2026-12/20261213T18-whitehorse-openweather.json"
+   },
+   "after": {
+    "capture": "2026-12-14T02:25:07Z",
+    "forecast": -8.34,
+    "path": "receipts/2026-12/20261214T00-whitehorse-openweather.json"
    }
   }
  },

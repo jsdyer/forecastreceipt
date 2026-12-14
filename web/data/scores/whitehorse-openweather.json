@@ -4,9 +4,9 @@
   "day": 1,
   "period": "Afternoon",
   "eligible": 16,
-  "matched": 8,
-  "sum_error": -33.18,
-  "sum_absolute": 33.18,
+  "matched": 16,
+  "sum_error": -46.94,
+  "sum_absolute": 46.94,
   "largest_revision": {
    "valid": "2026-12-13T00:00:00Z",
    "change": 3.79,
@@ -27,9 +27,9 @@
   "day": 1,
   "period": "Evening",
   "eligible": 18,
-  "matched": 10,
-  "sum_error": -41.42,
-  "sum_absolute": 42.48,
+  "matched": 18,
+  "sum_error": -64.75,
+  "sum_absolute": 66.61,
   "largest_revision": {
    "valid": "2026-12-13T03:00:00Z",
    "change": 4.05,
@@ -50,21 +50,21 @@
   "day": 1,
   "period": "Morning",
   "eligible": 14,
-  "matched": 6,
-  "sum_error": -14.34,
-  "sum_absolute": 14.34,
+  "matched": 14,
+  "sum_error": -33.73,
+  "sum_absolute": 33.73,
   "largest_revision": {
-   "valid": "2026-12-12T15:00:00Z",
-   "change": 2.61,
+   "valid": "2026-12-14T18:00:00Z",
+   "change": 4.32,
    "before": {
-    "capture": "2026-12-12T08:23:11Z",
-    "forecast": -9.83,
-    "path": "receipts/2026-12/20261212T06-whitehorse-openweather.json"
+    "capture": "2026-12-14T07:49:51Z",
+    "forecast": -9.18,
+    "path": "receipts/2026-12/20261214T06-whitehorse-openweather.json"
    },
    "after": {
-    "capture": "2026-12-12T14:24:14Z",
-    "forecast": -7.22,
-    "path": "receipts/2026-12/20261212T12-whitehorse-openweather.json"
+    "capture": "2026-12-14T14:24:00Z",
+    "forecast": -4.86,
+    "path": "receipts/2026-12/20261214T12-whitehorse-openweather.json"
    }
   }
  },
@@ -72,10 +72,10 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 12,
-  "matched": 4,
-  "sum_error": -0.53,
-  "sum_absolute": 1.55,
+  "eligible": 20,
+  "matched": 12,
+  "sum_error": -24.67,
+  "sum_absolute": 26.89,
   "largest_revision": {
    "valid": "2026-12-13T12:00:00Z",
    "change": 3.81,
@@ -96,21 +96,21 @@
   "day": 2,
   "period": "Afternoon",
   "eligible": 8,
-  "matched": 0,
-  "sum_error": 0,
-  "sum_absolute": 0,
+  "matched": 8,
+  "sum_error": -15.04,
+  "sum_absolute": 15.04,
   "largest_revision": {
-   "valid": "2026-12-15T00:00:00Z",
-   "change": -0.79,
+   "valid": "2026-12-16T00:00:00Z",
+   "change": 0.9,
    "before": {
-    "capture": "2026-12-13T13:23:45Z",
-    "forecast": -9.22,
-    "path": "receipts/2026-12/20261213T12-whitehorse-openweather.json"
+    "capture": "2026-12-14T07:49:51Z",
+    "forecast": -14.06,
+    "path": "receipts/2026-12/20261214T06-whitehorse-openweather.json"
    },
    "after": {
-    "capture": "2026-12-13T20:24:35Z",
-    "forecast": -10.01,
-    "path": "receipts/2026-12/20261213T18-whitehorse-openweather.json"
+    "capture": "2026-12-14T14:24:00Z",
+    "forecast": -13.16,
+    "path": "receipts/2026-12/20261214T12-whitehorse-openweather.json"
    }
   }
  },
@@ -119,9 +119,9 @@
   "day": 2,
   "period": "Evening",
   "eligible": 10,
-  "matched": 1,
-  "sum_error": -7.06,
-  "sum_absolute": 7.06,
+  "matched": 10,
+  "sum_error": -43.79,
+  "sum_absolute": 43.79,
   "largest_revision": {
    "valid": "2026-12-15T06:00:00Z",
    "change": -5.3,
@@ -142,9 +142,9 @@
   "day": 2,
   "period": "Morning",
   "eligible": 6,
-  "matched": 0,
-  "sum_error": 0,
-  "sum_absolute": 0,
+  "matched": 6,
+  "sum_error": -18.43,
+  "sum_absolute": 18.43,
   "largest_revision": {
    "valid": "2026-12-14T15:00:00Z",
    "change": -1.67,
@@ -164,10 +164,10 @@
   "month": "2026-12",
   "day": 2,
   "period": "Overnight",
-  "eligible": 4,
-  "matched": 0,
-  "sum_error": 0,
-  "sum_absolute": 0,
+  "eligible": 12,
+  "matched": 4,
+  "sum_error": -19.87,
+  "sum_absolute": 19.87,
   "largest_revision": {
    "valid": "2026-12-13T09:00:00Z",
    "change": -1.57,
@@ -211,9 +211,9 @@
   "day": 3,
   "period": "Evening",
   "eligible": 1,
-  "matched": 0,
-  "sum_error": 0,
-  "sum_absolute": 0,
+  "matched": 1,
+  "sum_error": -6.24,
+  "sum_absolute": 6.24,
   "largest_revision": {
    "valid": "2026-12-17T06:00:00Z",
    "change": -2.14,
@@ -256,7 +256,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Overnight",
-  "eligible": 0,
+  "eligible": 4,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,

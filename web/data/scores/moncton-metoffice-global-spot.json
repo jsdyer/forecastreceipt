@@ -4,21 +4,21 @@
   "day": 1,
   "period": "Afternoon",
   "eligible": 23,
-  "matched": 15,
-  "sum_error": -21.39,
-  "sum_absolute": 21.39,
+  "matched": 23,
+  "sum_error": -44.68,
+  "sum_absolute": 44.68,
   "largest_revision": {
-   "valid": "2026-12-14T18:00:00Z",
-   "change": -0.44,
+   "valid": "2026-12-15T21:00:00Z",
+   "change": -1.42,
    "before": {
-    "capture": "2026-12-14T02:24:36Z",
-    "forecast": 6.24,
-    "path": "receipts/2026-12/20261214T00-moncton-metoffice-global-spot.json"
+    "capture": "2026-12-15T02:24:03Z",
+    "forecast": 12.14,
+    "path": "receipts/2026-12/20261215T00-moncton-metoffice-global-spot.json"
    },
    "after": {
-    "capture": "2026-12-14T07:49:43Z",
-    "forecast": 5.8,
-    "path": "receipts/2026-12/20261214T06-moncton-metoffice-global-spot.json"
+    "capture": "2026-12-15T08:20:03Z",
+    "forecast": 10.72,
+    "path": "receipts/2026-12/20261215T06-moncton-metoffice-global-spot.json"
    }
   }
  },
@@ -26,10 +26,10 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 21,
-  "matched": 17,
-  "sum_error": 11.8,
-  "sum_absolute": 21.4,
+  "eligible": 25,
+  "matched": 25,
+  "sum_error": -6.93,
+  "sum_absolute": 40.13,
   "largest_revision": {
    "valid": "2026-12-13T00:00:00Z",
    "change": 1.23,
@@ -50,21 +50,21 @@
   "day": 1,
   "period": "Morning",
   "eligible": 21,
-  "matched": 13,
-  "sum_error": 31.86,
-  "sum_absolute": 31.86,
+  "matched": 21,
+  "sum_error": 11.86,
+  "sum_absolute": 51.86,
   "largest_revision": {
-   "valid": "2026-12-15T12:00:00Z",
-   "change": -0.69,
+   "valid": "2026-12-15T15:00:00Z",
+   "change": -1.02,
    "before": {
-    "capture": "2026-12-14T14:23:28Z",
-    "forecast": 10.53,
-    "path": "receipts/2026-12/20261214T12-moncton-metoffice-global-spot.json"
+    "capture": "2026-12-15T02:24:03Z",
+    "forecast": 11.63,
+    "path": "receipts/2026-12/20261215T00-moncton-metoffice-global-spot.json"
    },
    "after": {
-    "capture": "2026-12-14T20:28:21Z",
-    "forecast": 9.84,
-    "path": "receipts/2026-12/20261214T18-moncton-metoffice-global-spot.json"
+    "capture": "2026-12-15T08:20:03Z",
+    "forecast": 10.61,
+    "path": "receipts/2026-12/20261215T06-moncton-metoffice-global-spot.json"
    }
   }
  },
@@ -72,22 +72,22 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 19,
-  "matched": 11,
-  "sum_error": 19.13,
-  "sum_absolute": 19.13,
+  "eligible": 23,
+  "matched": 19,
+  "sum_error": 12.8,
+  "sum_absolute": 25.46,
   "largest_revision": {
    "valid": "2026-12-15T09:00:00Z",
-   "change": -0.58,
+   "change": -0.73,
    "before": {
-    "capture": "2026-12-14T14:23:28Z",
-    "forecast": 9.54,
-    "path": "receipts/2026-12/20261214T12-moncton-metoffice-global-spot.json"
+    "capture": "2026-12-15T02:24:03Z",
+    "forecast": 9.06,
+    "path": "receipts/2026-12/20261215T00-moncton-metoffice-global-spot.json"
    },
    "after": {
-    "capture": "2026-12-14T20:28:21Z",
-    "forecast": 8.96,
-    "path": "receipts/2026-12/20261214T18-moncton-metoffice-global-spot.json"
+    "capture": "2026-12-15T08:20:03Z",
+    "forecast": 8.33,
+    "path": "receipts/2026-12/20261215T06-moncton-metoffice-global-spot.json"
    }
   }
  }

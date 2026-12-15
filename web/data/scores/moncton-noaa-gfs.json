@@ -49,7 +49,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Morning",
-  "eligible": 79,
+  "eligible": 83,
   "matched": 79,
   "sum_error": 107.1,
   "sum_absolute": 141.1,
@@ -123,17 +123,17 @@
   "sum_error": 71.9,
   "sum_absolute": 106.5,
   "largest_revision": {
-   "valid": "2026-12-08T00:00:00Z",
-   "change": 4.7,
+   "valid": "2026-12-17T00:00:00Z",
+   "change": 6.1,
    "before": {
-    "capture": "2026-12-05T20:21:40Z",
-    "forecast": 6.9,
-    "path": "receipts/2026-12/20261205T18-moncton-noaa-gfs.json"
+    "capture": "2026-12-15T08:20:02Z",
+    "forecast": 4.7,
+    "path": "receipts/2026-12/20261215T06-moncton-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-06T02:21:23Z",
-    "forecast": 11.6,
-    "path": "receipts/2026-12/20261206T00-moncton-noaa-gfs.json"
+    "capture": "2026-12-15T14:23:27Z",
+    "forecast": 10.8,
+    "path": "receipts/2026-12/20261215T12-moncton-noaa-gfs.json"
    }
   }
  },
@@ -141,7 +141,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Morning",
-  "eligible": 71,
+  "eligible": 75,
   "matched": 71,
   "sum_error": 116.8,
   "sum_absolute": 135.0,
@@ -170,16 +170,16 @@
   "sum_absolute": 144.5,
   "largest_revision": {
    "valid": "2026-12-17T06:00:00Z",
-   "change": -1.8,
+   "change": 4.7,
    "before": {
-    "capture": "2026-12-15T02:24:02Z",
-    "forecast": 3.6,
-    "path": "receipts/2026-12/20261215T00-moncton-noaa-gfs.json"
-   },
-   "after": {
     "capture": "2026-12-15T08:20:02Z",
     "forecast": 1.8,
     "path": "receipts/2026-12/20261215T06-moncton-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-15T14:23:27Z",
+    "forecast": 6.5,
+    "path": "receipts/2026-12/20261215T12-moncton-noaa-gfs.json"
    }
   }
  },
@@ -233,7 +233,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Morning",
-  "eligible": 63,
+  "eligible": 67,
   "matched": 63,
   "sum_error": 116.4,
   "sum_absolute": 133.6,
@@ -325,7 +325,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Morning",
-  "eligible": 55,
+  "eligible": 59,
   "matched": 55,
   "sum_error": 75.2,
   "sum_absolute": 98.4,
@@ -417,7 +417,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Morning",
-  "eligible": 47,
+  "eligible": 51,
   "matched": 47,
   "sum_error": 33.7,
   "sum_absolute": 110.9,

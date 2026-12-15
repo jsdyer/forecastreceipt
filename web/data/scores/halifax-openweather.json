@@ -49,7 +49,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Morning",
-  "eligible": 21,
+  "eligible": 25,
   "matched": 21,
   "sum_error": 2.65,
   "sum_absolute": 21.17,
@@ -101,16 +101,16 @@
   "sum_absolute": 37.05,
   "largest_revision": {
    "valid": "2026-12-16T18:00:00Z",
-   "change": 2.79,
+   "change": -3.21,
    "before": {
-    "capture": "2026-12-14T20:23:12Z",
-    "forecast": 12.55,
-    "path": "receipts/2026-12/20261214T18-halifax-openweather.json"
+    "capture": "2026-12-15T08:19:24Z",
+    "forecast": 15.34,
+    "path": "receipts/2026-12/20261215T06-halifax-openweather.json"
    },
    "after": {
-    "capture": "2026-12-15T02:22:58Z",
-    "forecast": 15.34,
-    "path": "receipts/2026-12/20261215T00-halifax-openweather.json"
+    "capture": "2026-12-15T14:22:29Z",
+    "forecast": 12.13,
+    "path": "receipts/2026-12/20261215T12-halifax-openweather.json"
    }
   }
  },
@@ -141,7 +141,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Morning",
-  "eligible": 13,
+  "eligible": 17,
   "matched": 13,
   "sum_error": -7.74,
   "sum_absolute": 10.66,
@@ -233,7 +233,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Morning",
-  "eligible": 5,
+  "eligible": 9,
   "matched": 5,
   "sum_error": -7.27,
   "sum_absolute": 7.41,
@@ -325,7 +325,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Morning",
-  "eligible": 0,
+  "eligible": 2,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,

@@ -8,17 +8,17 @@
   "sum_error": -30.68,
   "sum_absolute": 37.44,
   "largest_revision": {
-   "valid": "2026-12-14T21:00:00Z",
-   "change": 3.24,
+   "valid": "2026-12-15T18:00:00Z",
+   "change": 3.31,
    "before": {
-    "capture": "2026-12-14T07:49:39Z",
-    "forecast": 5.27,
-    "path": "receipts/2026-12/20261214T06-montreal-openweather.json"
+    "capture": "2026-12-15T08:20:00Z",
+    "forecast": 8.94,
+    "path": "receipts/2026-12/20261215T06-montreal-openweather.json"
    },
    "after": {
-    "capture": "2026-12-14T14:23:24Z",
-    "forecast": 8.51,
-    "path": "receipts/2026-12/20261214T12-montreal-openweather.json"
+    "capture": "2026-12-15T14:23:05Z",
+    "forecast": 12.25,
+    "path": "receipts/2026-12/20261215T12-montreal-openweather.json"
    }
   }
  },
@@ -49,7 +49,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Morning",
-  "eligible": 21,
+  "eligible": 25,
   "matched": 21,
   "sum_error": -12.56,
   "sum_absolute": 31.02,
@@ -141,7 +141,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Morning",
-  "eligible": 13,
+  "eligible": 17,
   "matched": 13,
   "sum_error": -20.09,
   "sum_absolute": 20.85,
@@ -169,17 +169,17 @@
   "sum_error": -21.49,
   "sum_absolute": 21.49,
   "largest_revision": {
-   "valid": "2026-12-16T09:00:00Z",
-   "change": 3.0,
+   "valid": "2026-12-17T06:00:00Z",
+   "change": 3.01,
    "before": {
-    "capture": "2026-12-14T07:49:39Z",
-    "forecast": -0.36,
-    "path": "receipts/2026-12/20261214T06-montreal-openweather.json"
+    "capture": "2026-12-15T08:20:00Z",
+    "forecast": -4.97,
+    "path": "receipts/2026-12/20261215T06-montreal-openweather.json"
    },
    "after": {
-    "capture": "2026-12-14T14:23:24Z",
-    "forecast": 2.64,
-    "path": "receipts/2026-12/20261214T12-montreal-openweather.json"
+    "capture": "2026-12-15T14:23:05Z",
+    "forecast": -1.96,
+    "path": "receipts/2026-12/20261215T12-montreal-openweather.json"
    }
   }
  },
@@ -233,22 +233,22 @@
   "month": "2026-12",
   "day": 3,
   "period": "Morning",
-  "eligible": 5,
+  "eligible": 9,
   "matched": 5,
   "sum_error": -13.05,
   "sum_absolute": 13.05,
   "largest_revision": {
-   "valid": "2026-12-15T15:00:00Z",
-   "change": -2.35,
+   "valid": "2026-12-18T12:00:00Z",
+   "change": 3.27,
    "before": {
-    "capture": "2026-12-13T08:24:11Z",
-    "forecast": 13.54,
-    "path": "receipts/2026-12/20261213T06-montreal-openweather.json"
+    "capture": "2026-12-15T08:20:00Z",
+    "forecast": -6.42,
+    "path": "receipts/2026-12/20261215T06-montreal-openweather.json"
    },
    "after": {
-    "capture": "2026-12-13T13:22:44Z",
-    "forecast": 11.19,
-    "path": "receipts/2026-12/20261213T12-montreal-openweather.json"
+    "capture": "2026-12-15T14:23:05Z",
+    "forecast": -3.15,
+    "path": "receipts/2026-12/20261215T12-montreal-openweather.json"
    }
   }
  },
@@ -261,17 +261,17 @@
   "sum_error": -7.33,
   "sum_absolute": 7.33,
   "largest_revision": {
-   "valid": "2026-12-16T06:00:00Z",
-   "change": -1.45,
+   "valid": "2026-12-18T09:00:00Z",
+   "change": 3.23,
    "before": {
-    "capture": "2026-12-13T20:24:03Z",
-    "forecast": 2.98,
-    "path": "receipts/2026-12/20261213T18-montreal-openweather.json"
+    "capture": "2026-12-15T08:20:00Z",
+    "forecast": -5.24,
+    "path": "receipts/2026-12/20261215T06-montreal-openweather.json"
    },
    "after": {
-    "capture": "2026-12-14T02:24:33Z",
-    "forecast": 1.53,
-    "path": "receipts/2026-12/20261214T00-montreal-openweather.json"
+    "capture": "2026-12-15T14:23:05Z",
+    "forecast": -2.01,
+    "path": "receipts/2026-12/20261215T12-montreal-openweather.json"
    }
   }
  },
@@ -284,17 +284,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-16T18:00:00Z",
-   "change": 3.66,
+   "valid": "2026-12-18T21:00:00Z",
+   "change": 4.59,
    "before": {
-    "capture": "2026-12-12T20:22:41Z",
-    "forecast": -2.37,
-    "path": "receipts/2026-12/20261212T18-montreal-openweather.json"
+    "capture": "2026-12-15T08:20:00Z",
+    "forecast": -4.76,
+    "path": "receipts/2026-12/20261215T06-montreal-openweather.json"
    },
    "after": {
-    "capture": "2026-12-13T02:21:43Z",
-    "forecast": 1.29,
-    "path": "receipts/2026-12/20261213T00-montreal-openweather.json"
+    "capture": "2026-12-15T14:23:05Z",
+    "forecast": -0.17,
+    "path": "receipts/2026-12/20261215T12-montreal-openweather.json"
    }
   }
  },
@@ -325,22 +325,22 @@
   "month": "2026-12",
   "day": 4,
   "period": "Morning",
-  "eligible": 0,
+  "eligible": 2,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-18T12:00:00Z",
-   "change": -4.18,
+   "valid": "2026-12-18T15:00:00Z",
+   "change": 4.41,
    "before": {
-    "capture": "2026-12-14T07:49:39Z",
-    "forecast": -1.59,
-    "path": "receipts/2026-12/20261214T06-montreal-openweather.json"
+    "capture": "2026-12-15T08:20:00Z",
+    "forecast": -5.85,
+    "path": "receipts/2026-12/20261215T06-montreal-openweather.json"
    },
    "after": {
-    "capture": "2026-12-14T14:23:24Z",
-    "forecast": -5.77,
-    "path": "receipts/2026-12/20261214T12-montreal-openweather.json"
+    "capture": "2026-12-15T14:23:05Z",
+    "forecast": -1.44,
+    "path": "receipts/2026-12/20261215T12-montreal-openweather.json"
    }
   }
  },
@@ -399,17 +399,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-18T03:00:00Z",
-   "change": 3.1,
+   "valid": "2026-12-20T03:00:00Z",
+   "change": 3.83,
    "before": {
-    "capture": "2026-12-13T08:24:11Z",
-    "forecast": -3.52,
-    "path": "receipts/2026-12/20261213T06-montreal-openweather.json"
+    "capture": "2026-12-15T08:20:00Z",
+    "forecast": -6.05,
+    "path": "receipts/2026-12/20261215T06-montreal-openweather.json"
    },
    "after": {
-    "capture": "2026-12-13T13:22:44Z",
-    "forecast": -0.42,
-    "path": "receipts/2026-12/20261213T12-montreal-openweather.json"
+    "capture": "2026-12-15T14:23:05Z",
+    "forecast": -2.22,
+    "path": "receipts/2026-12/20261215T12-montreal-openweather.json"
    }
   }
  },

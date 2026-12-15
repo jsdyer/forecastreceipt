@@ -49,7 +49,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Morning",
-  "eligible": 22,
+  "eligible": 30,
   "matched": 22,
   "sum_error": 33.23,
   "sum_absolute": 33.23,

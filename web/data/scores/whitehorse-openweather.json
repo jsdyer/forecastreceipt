@@ -8,17 +8,17 @@
   "sum_error": -90.33,
   "sum_absolute": 90.33,
   "largest_revision": {
-   "valid": "2026-12-15T00:00:00Z",
-   "change": 3.96,
+   "valid": "2026-12-16T00:00:00Z",
+   "change": 4.1,
    "before": {
-    "capture": "2026-12-14T14:24:00Z",
-    "forecast": -7.96,
-    "path": "receipts/2026-12/20261214T12-whitehorse-openweather.json"
+    "capture": "2026-12-15T14:23:33Z",
+    "forecast": -15.06,
+    "path": "receipts/2026-12/20261215T12-whitehorse-openweather.json"
    },
    "after": {
-    "capture": "2026-12-14T20:30:54Z",
-    "forecast": -4,
-    "path": "receipts/2026-12/20261214T18-whitehorse-openweather.json"
+    "capture": "2026-12-15T20:28:07Z",
+    "forecast": -10.96,
+    "path": "receipts/2026-12/20261215T18-whitehorse-openweather.json"
    }
   }
  },
@@ -49,7 +49,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Morning",
-  "eligible": 22,
+  "eligible": 30,
   "matched": 22,
   "sum_error": -69.99,
   "sum_absolute": 71.39,
@@ -141,7 +141,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Morning",
-  "eligible": 14,
+  "eligible": 22,
   "matched": 14,
   "sum_error": -67.79,
   "sum_absolute": 67.79,
@@ -215,17 +215,17 @@
   "sum_error": -90.88,
   "sum_absolute": 90.88,
   "largest_revision": {
-   "valid": "2026-12-17T06:00:00Z",
-   "change": -2.14,
+   "valid": "2026-12-18T06:00:00Z",
+   "change": -2.38,
    "before": {
-    "capture": "2026-12-14T02:25:07Z",
-    "forecast": -11.76,
-    "path": "receipts/2026-12/20261214T00-whitehorse-openweather.json"
+    "capture": "2026-12-15T14:23:33Z",
+    "forecast": -9.62,
+    "path": "receipts/2026-12/20261215T12-whitehorse-openweather.json"
    },
    "after": {
-    "capture": "2026-12-14T07:49:51Z",
-    "forecast": -13.9,
-    "path": "receipts/2026-12/20261214T06-whitehorse-openweather.json"
+    "capture": "2026-12-15T20:28:07Z",
+    "forecast": -12,
+    "path": "receipts/2026-12/20261215T18-whitehorse-openweather.json"
    }
   }
  },
@@ -233,7 +233,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Morning",
-  "eligible": 6,
+  "eligible": 14,
   "matched": 6,
   "sum_error": -32.65,
   "sum_absolute": 32.65,
@@ -325,7 +325,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Morning",
-  "eligible": 0,
+  "eligible": 6,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,

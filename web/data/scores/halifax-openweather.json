@@ -3,7 +3,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Afternoon",
-  "eligible": 19,
+  "eligible": 23,
   "matched": 15,
   "sum_error": -6.52,
   "sum_absolute": 14.5,
@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 17,
+  "eligible": 21,
   "matched": 17,
   "sum_error": -1.8,
   "sum_absolute": 30.7,
@@ -95,22 +95,22 @@
   "month": "2026-12",
   "day": 2,
   "period": "Afternoon",
-  "eligible": 11,
+  "eligible": 15,
   "matched": 7,
   "sum_error": -18.5,
   "sum_absolute": 18.5,
   "largest_revision": {
-   "valid": "2026-12-14T21:00:00Z",
-   "change": 2.11,
+   "valid": "2026-12-16T18:00:00Z",
+   "change": 2.79,
    "before": {
-    "capture": "2026-12-13T13:22:06Z",
-    "forecast": 4.25,
-    "path": "receipts/2026-12/20261213T12-halifax-openweather.json"
+    "capture": "2026-12-14T20:23:12Z",
+    "forecast": 12.55,
+    "path": "receipts/2026-12/20261214T18-halifax-openweather.json"
    },
    "after": {
-    "capture": "2026-12-13T20:23:30Z",
-    "forecast": 6.36,
-    "path": "receipts/2026-12/20261213T18-halifax-openweather.json"
+    "capture": "2026-12-15T02:22:58Z",
+    "forecast": 15.34,
+    "path": "receipts/2026-12/20261215T00-halifax-openweather.json"
    }
   }
  },
@@ -118,7 +118,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 9,
+  "eligible": 13,
   "matched": 9,
   "sum_error": -19.89,
   "sum_absolute": 19.89,
@@ -187,22 +187,22 @@
   "month": "2026-12",
   "day": 3,
   "period": "Afternoon",
-  "eligible": 3,
+  "eligible": 7,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-16T21:00:00Z",
-   "change": 1.2,
+   "valid": "2026-12-17T21:00:00Z",
+   "change": -1.37,
    "before": {
-    "capture": "2026-12-14T07:49:26Z",
-    "forecast": 10.69,
-    "path": "receipts/2026-12/20261214T06-halifax-openweather.json"
+    "capture": "2026-12-14T20:23:12Z",
+    "forecast": 1.57,
+    "path": "receipts/2026-12/20261214T18-halifax-openweather.json"
    },
    "after": {
-    "capture": "2026-12-14T14:22:20Z",
-    "forecast": 11.89,
-    "path": "receipts/2026-12/20261214T12-halifax-openweather.json"
+    "capture": "2026-12-15T02:22:58Z",
+    "forecast": 0.2,
+    "path": "receipts/2026-12/20261215T00-halifax-openweather.json"
    }
   }
  },
@@ -210,7 +210,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 0,
+  "eligible": 4,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,

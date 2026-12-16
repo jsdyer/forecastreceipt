@@ -3,22 +3,22 @@
   "month": "2026-12",
   "day": 1,
   "period": "Afternoon",
-  "eligible": 31,
+  "eligible": 35,
   "matched": 31,
   "sum_error": -24.63,
   "sum_absolute": 43.79,
   "largest_revision": {
-   "valid": "2026-12-16T18:00:00Z",
-   "change": 3.56,
+   "valid": "2026-12-16T21:00:00Z",
+   "change": 3.74,
    "before": {
-    "capture": "2026-12-16T08:22:42Z",
-    "forecast": 5.37,
-    "path": "receipts/2026-12/20261216T06-stjohns-openweather.json"
+    "capture": "2026-12-16T14:25:48Z",
+    "forecast": 7.8,
+    "path": "receipts/2026-12/20261216T12-stjohns-openweather.json"
    },
    "after": {
-    "capture": "2026-12-16T14:25:48Z",
-    "forecast": 8.93,
-    "path": "receipts/2026-12/20261216T12-stjohns-openweather.json"
+    "capture": "2026-12-16T20:21:51Z",
+    "forecast": 11.54,
+    "path": "receipts/2026-12/20261216T18-stjohns-openweather.json"
    }
   }
  },
@@ -95,7 +95,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Afternoon",
-  "eligible": 23,
+  "eligible": 27,
   "matched": 23,
   "sum_error": -27.61,
   "sum_absolute": 42.83,
@@ -187,7 +187,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Afternoon",
-  "eligible": 15,
+  "eligible": 19,
   "matched": 15,
   "sum_error": -30.54,
   "sum_absolute": 34.5,
@@ -279,7 +279,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Afternoon",
-  "eligible": 7,
+  "eligible": 11,
   "matched": 7,
   "sum_error": -28.19,
   "sum_absolute": 28.19,
@@ -371,7 +371,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Afternoon",
-  "eligible": 0,
+  "eligible": 3,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,

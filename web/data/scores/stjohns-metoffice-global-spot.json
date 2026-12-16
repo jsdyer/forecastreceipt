@@ -4,21 +4,21 @@
   "day": 1,
   "period": "Afternoon",
   "eligible": 31,
-  "matched": 23,
-  "sum_error": -7.27,
-  "sum_absolute": 15.39,
+  "matched": 31,
+  "sum_error": -17.91,
+  "sum_absolute": 26.03,
   "largest_revision": {
-   "valid": "2026-12-15T21:00:00Z",
-   "change": 0.6,
+   "valid": "2026-12-16T21:00:00Z",
+   "change": 0.71,
    "before": {
-    "capture": "2026-12-15T14:23:32Z",
-    "forecast": 9.99,
-    "path": "receipts/2026-12/20261215T12-stjohns-metoffice-global-spot.json"
+    "capture": "2026-12-16T02:21:16Z",
+    "forecast": 10.69,
+    "path": "receipts/2026-12/20261216T00-stjohns-metoffice-global-spot.json"
    },
    "after": {
-    "capture": "2026-12-15T20:27:41Z",
-    "forecast": 10.59,
-    "path": "receipts/2026-12/20261215T18-stjohns-metoffice-global-spot.json"
+    "capture": "2026-12-16T08:22:42Z",
+    "forecast": 11.4,
+    "path": "receipts/2026-12/20261216T06-stjohns-metoffice-global-spot.json"
    }
   }
  },
@@ -27,21 +27,21 @@
   "day": 1,
   "period": "Evening",
   "eligible": 33,
-  "matched": 25,
-  "sum_error": -13.87,
-  "sum_absolute": 16.71,
+  "matched": 33,
+  "sum_error": -25.3,
+  "sum_absolute": 28.14,
   "largest_revision": {
-   "valid": "2026-12-16T03:00:00Z",
-   "change": 0.75,
+   "valid": "2026-12-17T00:00:00Z",
+   "change": 1.07,
    "before": {
-    "capture": "2026-12-15T14:23:32Z",
-    "forecast": 11.77,
-    "path": "receipts/2026-12/20261215T12-stjohns-metoffice-global-spot.json"
+    "capture": "2026-12-16T02:21:16Z",
+    "forecast": 12.17,
+    "path": "receipts/2026-12/20261216T00-stjohns-metoffice-global-spot.json"
    },
    "after": {
-    "capture": "2026-12-15T20:27:41Z",
-    "forecast": 12.52,
-    "path": "receipts/2026-12/20261215T18-stjohns-metoffice-global-spot.json"
+    "capture": "2026-12-16T08:22:42Z",
+    "forecast": 13.24,
+    "path": "receipts/2026-12/20261216T06-stjohns-metoffice-global-spot.json"
    }
   }
  },
@@ -50,9 +50,9 @@
   "day": 1,
   "period": "Morning",
   "eligible": 29,
-  "matched": 21,
-  "sum_error": 6.07,
-  "sum_absolute": 12.35,
+  "matched": 29,
+  "sum_error": -4.56,
+  "sum_absolute": 22.98,
   "largest_revision": {
    "valid": "2026-12-12T15:00:00Z",
    "change": -0.52,
@@ -72,10 +72,10 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 27,
-  "matched": 19,
-  "sum_error": -4.95,
-  "sum_absolute": 17.07,
+  "eligible": 31,
+  "matched": 27,
+  "sum_error": -10.05,
+  "sum_absolute": 22.17,
   "largest_revision": {
    "valid": "2026-12-12T09:00:00Z",
    "change": 2.13,

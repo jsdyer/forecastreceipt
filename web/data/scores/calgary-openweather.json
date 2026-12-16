@@ -49,7 +49,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Morning",
-  "eligible": 29,
+  "eligible": 33,
   "matched": 29,
   "sum_error": -55.17,
   "sum_absolute": 68.41,
@@ -72,7 +72,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 31,
+  "eligible": 35,
   "matched": 27,
   "sum_error": -8.07,
   "sum_absolute": 39.63,
@@ -141,7 +141,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Morning",
-  "eligible": 21,
+  "eligible": 25,
   "matched": 21,
   "sum_error": -47.03,
   "sum_absolute": 52.79,
@@ -164,7 +164,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Overnight",
-  "eligible": 23,
+  "eligible": 27,
   "matched": 19,
   "sum_error": -25.26,
   "sum_absolute": 37.74,
@@ -233,7 +233,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Morning",
-  "eligible": 13,
+  "eligible": 17,
   "matched": 13,
   "sum_error": -37.77,
   "sum_absolute": 37.77,
@@ -256,7 +256,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Overnight",
-  "eligible": 15,
+  "eligible": 19,
   "matched": 11,
   "sum_error": -38.76,
   "sum_absolute": 38.76,
@@ -307,17 +307,17 @@
   "sum_error": -13.92,
   "sum_absolute": 17.72,
   "largest_revision": {
-   "valid": "2026-12-20T00:00:00Z",
-   "change": -2.91,
+   "valid": "2026-12-20T03:00:00Z",
+   "change": 4.01,
    "before": {
-    "capture": "2026-12-15T20:26:37Z",
-    "forecast": -3,
-    "path": "receipts/2026-12/20261215T18-calgary-openweather.json"
+    "capture": "2026-12-16T08:21:38Z",
+    "forecast": -8.69,
+    "path": "receipts/2026-12/20261216T06-calgary-openweather.json"
    },
    "after": {
-    "capture": "2026-12-16T02:20:11Z",
-    "forecast": -5.91,
-    "path": "receipts/2026-12/20261216T00-calgary-openweather.json"
+    "capture": "2026-12-16T14:24:41Z",
+    "forecast": -4.68,
+    "path": "receipts/2026-12/20261216T12-calgary-openweather.json"
    }
   }
  },
@@ -325,7 +325,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Morning",
-  "eligible": 5,
+  "eligible": 9,
   "matched": 5,
   "sum_error": -18.52,
   "sum_absolute": 18.52,
@@ -348,22 +348,22 @@
   "month": "2026-12",
   "day": 4,
   "period": "Overnight",
-  "eligible": 7,
+  "eligible": 11,
   "matched": 3,
   "sum_error": -11.88,
   "sum_absolute": 11.88,
   "largest_revision": {
-   "valid": "2026-12-17T06:00:00Z",
-   "change": 2.34,
+   "valid": "2026-12-20T09:00:00Z",
+   "change": 4.9,
    "before": {
-    "capture": "2026-12-13T08:23:12Z",
-    "forecast": -3.99,
-    "path": "receipts/2026-12/20261213T06-calgary-openweather.json"
+    "capture": "2026-12-16T08:21:38Z",
+    "forecast": -11.1,
+    "path": "receipts/2026-12/20261216T06-calgary-openweather.json"
    },
    "after": {
-    "capture": "2026-12-13T13:22:08Z",
-    "forecast": -1.65,
-    "path": "receipts/2026-12/20261213T12-calgary-openweather.json"
+    "capture": "2026-12-16T14:24:41Z",
+    "forecast": -6.2,
+    "path": "receipts/2026-12/20261216T12-calgary-openweather.json"
    }
   }
  },
@@ -417,22 +417,22 @@
   "month": "2026-12",
   "day": 5,
   "period": "Morning",
-  "eligible": 0,
+  "eligible": 2,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-18T12:00:00Z",
-   "change": 2.79,
+   "valid": "2026-12-20T15:00:00Z",
+   "change": 3.48,
    "before": {
-    "capture": "2026-12-13T20:23:32Z",
-    "forecast": -2.2,
-    "path": "receipts/2026-12/20261213T18-calgary-openweather.json"
+    "capture": "2026-12-16T08:21:38Z",
+    "forecast": -10.13,
+    "path": "receipts/2026-12/20261216T06-calgary-openweather.json"
    },
    "after": {
-    "capture": "2026-12-14T02:23:33Z",
-    "forecast": 0.59,
-    "path": "receipts/2026-12/20261214T00-calgary-openweather.json"
+    "capture": "2026-12-16T14:24:41Z",
+    "forecast": -6.65,
+    "path": "receipts/2026-12/20261216T12-calgary-openweather.json"
    }
   }
  },
@@ -440,7 +440,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Overnight",
-  "eligible": 1,
+  "eligible": 3,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,

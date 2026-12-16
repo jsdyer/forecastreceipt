@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T14:26:26Z",
+ "checked": "2026-12-16T17:20:03Z",
  "stations": {
   "langley": {
    "name": "Langley Regional, BC",
@@ -103,79 +103,79 @@
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "Retrieved"
+   "observed": "ECCC refresh unavailable. Showing the last saved readings."
   },
   "halifax": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "Retrieved"
+   "observed": "ECCC refresh unavailable. Showing the last saved readings."
   },
   "calgary": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "Retrieved"
+   "observed": "ECCC refresh unavailable. Showing the last saved readings."
   },
   "regina": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "Retrieved"
+   "observed": "ECCC refresh unavailable. Showing the last saved readings."
   },
   "winnipeg": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "Retrieved"
+   "observed": "ECCC refresh unavailable. Showing the last saved readings."
   },
   "toronto": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "Retrieved"
+   "observed": "ECCC refresh unavailable. Showing the last saved readings."
   },
   "montreal": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "Retrieved"
+   "observed": "ECCC refresh unavailable. Showing the last saved readings."
   },
   "moncton": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "Retrieved"
+   "observed": "ECCC refresh unavailable. Showing the last saved readings."
   },
   "charlottetown": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "Retrieved"
+   "observed": "ECCC refresh unavailable. Showing the last saved readings."
   },
   "stjohns": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "Retrieved"
+   "observed": "ECCC refresh unavailable. Showing the last saved readings."
   },
   "whitehorse": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "Retrieved"
+   "observed": "ECCC refresh unavailable. Showing the last saved readings."
   },
   "yellowknife": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "Retrieved"
+   "observed": "ECCC refresh unavailable. Showing the last saved readings."
   },
   "iqaluit": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "Retrieved"
+   "observed": "ECCC refresh unavailable. Showing the last saved readings."
   }
  },
  "receipts": [

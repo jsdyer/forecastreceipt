@@ -3,7 +3,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Afternoon",
-  "eligible": 27,
+  "eligible": 31,
   "matched": 23,
   "sum_error": -30.68,
   "sum_absolute": 37.44,
@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 25,
+  "eligible": 29,
   "matched": 25,
   "sum_error": -4.0,
   "sum_absolute": 48.8,
@@ -95,7 +95,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Afternoon",
-  "eligible": 19,
+  "eligible": 23,
   "matched": 15,
   "sum_error": -36.01,
   "sum_absolute": 36.01,
@@ -118,7 +118,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 17,
+  "eligible": 21,
   "matched": 17,
   "sum_error": -68.59,
   "sum_absolute": 68.59,
@@ -187,7 +187,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Afternoon",
-  "eligible": 11,
+  "eligible": 15,
   "matched": 7,
   "sum_error": -31.29,
   "sum_absolute": 31.29,
@@ -210,7 +210,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 9,
+  "eligible": 13,
   "matched": 9,
   "sum_error": -47.12,
   "sum_absolute": 47.12,
@@ -279,7 +279,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Afternoon",
-  "eligible": 3,
+  "eligible": 7,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -302,7 +302,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 0,
+  "eligible": 4,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -445,17 +445,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2026-12-19T09:00:00Z",
-   "change": 3.73,
+   "valid": "2026-12-20T09:00:00Z",
+   "change": -4.71,
    "before": {
-    "capture": "2026-12-14T20:27:29Z",
-    "forecast": -4.89,
-    "path": "receipts/2026-12/20261214T18-montreal-openweather.json"
+    "capture": "2026-12-15T20:27:35Z",
+    "forecast": -2.42,
+    "path": "receipts/2026-12/20261215T18-montreal-openweather.json"
    },
    "after": {
-    "capture": "2026-12-15T02:24:00Z",
-    "forecast": -1.16,
-    "path": "receipts/2026-12/20261215T00-montreal-openweather.json"
+    "capture": "2026-12-16T02:20:46Z",
+    "forecast": -7.13,
+    "path": "receipts/2026-12/20261216T00-montreal-openweather.json"
    }
   }
  }

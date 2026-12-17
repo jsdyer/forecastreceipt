@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T20:22:23Z",
+ "checked": "2026-12-17T00:02:55Z",
  "stations": {
   "langley": {
    "name": "Langley Regional, BC",
@@ -9005,9 +9005,282 @@
    "capture": "2026-12-16T20:21:55Z",
    "count": 40,
    "path": "receipts/2026-12/20261216T18-yellowknife-openweather.json"
+  },
+  {
+   "station": "calgary",
+   "provider": "metoffice-global-spot",
+   "capture": "2026-12-17T00:00:52Z",
+   "count": 8,
+   "path": "receipts/2026-12/20261217T00-calgary-metoffice-global-spot.json"
+  },
+  {
+   "station": "calgary",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-17T00:00:51Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261217T00-calgary-noaa-gfs.json"
+  },
+  {
+   "station": "calgary",
+   "provider": "openweather",
+   "capture": "2026-12-17T00:00:51Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261217T00-calgary-openweather.json"
+  },
+  {
+   "station": "charlottetown",
+   "provider": "metoffice-global-spot",
+   "capture": "2026-12-17T00:02:07Z",
+   "count": 8,
+   "path": "receipts/2026-12/20261217T00-charlottetown-metoffice-global-spot.json"
+  },
+  {
+   "station": "charlottetown",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-17T00:02:06Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261217T00-charlottetown-noaa-gfs.json"
+  },
+  {
+   "station": "charlottetown",
+   "provider": "openweather",
+   "capture": "2026-12-17T00:02:06Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261217T00-charlottetown-openweather.json"
+  },
+  {
+   "station": "halifax",
+   "provider": "metoffice-global-spot",
+   "capture": "2026-12-17T00:00:49Z",
+   "count": 8,
+   "path": "receipts/2026-12/20261217T00-halifax-metoffice-global-spot.json"
+  },
+  {
+   "station": "halifax",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-17T00:00:49Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261217T00-halifax-noaa-gfs.json"
+  },
+  {
+   "station": "halifax",
+   "provider": "openweather",
+   "capture": "2026-12-17T00:00:49Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261217T00-halifax-openweather.json"
+  },
+  {
+   "station": "iqaluit",
+   "provider": "metoffice-global-spot",
+   "capture": "2026-12-17T00:02:54Z",
+   "count": 8,
+   "path": "receipts/2026-12/20261217T00-iqaluit-metoffice-global-spot.json"
+  },
+  {
+   "station": "iqaluit",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-17T00:02:53Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261217T00-iqaluit-noaa-gfs.json"
+  },
+  {
+   "station": "iqaluit",
+   "provider": "openweather",
+   "capture": "2026-12-17T00:02:53Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261217T00-iqaluit-openweather.json"
+  },
+  {
+   "station": "langley",
+   "provider": "metoffice-global-spot",
+   "capture": "2026-12-17T00:00:16Z",
+   "count": 8,
+   "path": "receipts/2026-12/20261217T00-langley-metoffice-global-spot.json"
+  },
+  {
+   "station": "langley",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-17T00:00:15Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261217T00-langley-noaa-gfs.json"
+  },
+  {
+   "station": "langley",
+   "provider": "openweather",
+   "capture": "2026-12-17T00:00:16Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261217T00-langley-openweather.json"
+  },
+  {
+   "station": "moncton",
+   "provider": "metoffice-global-spot",
+   "capture": "2026-12-17T00:01:59Z",
+   "count": 8,
+   "path": "receipts/2026-12/20261217T00-moncton-metoffice-global-spot.json"
+  },
+  {
+   "station": "moncton",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-17T00:01:58Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261217T00-moncton-noaa-gfs.json"
+  },
+  {
+   "station": "moncton",
+   "provider": "openweather",
+   "capture": "2026-12-17T00:01:58Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261217T00-moncton-openweather.json"
+  },
+  {
+   "station": "montreal",
+   "provider": "metoffice-global-spot",
+   "capture": "2026-12-17T00:01:31Z",
+   "count": 8,
+   "path": "receipts/2026-12/20261217T00-montreal-metoffice-global-spot.json"
+  },
+  {
+   "station": "montreal",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-17T00:01:31Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261217T00-montreal-noaa-gfs.json"
+  },
+  {
+   "station": "montreal",
+   "provider": "openweather",
+   "capture": "2026-12-17T00:01:31Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261217T00-montreal-openweather.json"
+  },
+  {
+   "station": "regina",
+   "provider": "metoffice-global-spot",
+   "capture": "2026-12-17T00:00:55Z",
+   "count": 8,
+   "path": "receipts/2026-12/20261217T00-regina-metoffice-global-spot.json"
+  },
+  {
+   "station": "regina",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-17T00:00:54Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261217T00-regina-noaa-gfs.json"
+  },
+  {
+   "station": "regina",
+   "provider": "openweather",
+   "capture": "2026-12-17T00:00:54Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261217T00-regina-openweather.json"
+  },
+  {
+   "station": "stjohns",
+   "provider": "metoffice-global-spot",
+   "capture": "2026-12-17T00:02:35Z",
+   "count": 8,
+   "path": "receipts/2026-12/20261217T00-stjohns-metoffice-global-spot.json"
+  },
+  {
+   "station": "stjohns",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-17T00:02:34Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261217T00-stjohns-noaa-gfs.json"
+  },
+  {
+   "station": "stjohns",
+   "provider": "openweather",
+   "capture": "2026-12-17T00:02:34Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261217T00-stjohns-openweather.json"
+  },
+  {
+   "station": "toronto",
+   "provider": "metoffice-global-spot",
+   "capture": "2026-12-17T00:01:29Z",
+   "count": 8,
+   "path": "receipts/2026-12/20261217T00-toronto-metoffice-global-spot.json"
+  },
+  {
+   "station": "toronto",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-17T00:01:28Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261217T00-toronto-noaa-gfs.json"
+  },
+  {
+   "station": "toronto",
+   "provider": "openweather",
+   "capture": "2026-12-17T00:01:28Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261217T00-toronto-openweather.json"
+  },
+  {
+   "station": "whitehorse",
+   "provider": "metoffice-global-spot",
+   "capture": "2026-12-17T00:02:37Z",
+   "count": 8,
+   "path": "receipts/2026-12/20261217T00-whitehorse-metoffice-global-spot.json"
+  },
+  {
+   "station": "whitehorse",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-17T00:02:36Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261217T00-whitehorse-noaa-gfs.json"
+  },
+  {
+   "station": "whitehorse",
+   "provider": "openweather",
+   "capture": "2026-12-17T00:02:36Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261217T00-whitehorse-openweather.json"
+  },
+  {
+   "station": "winnipeg",
+   "provider": "metoffice-global-spot",
+   "capture": "2026-12-17T00:01:26Z",
+   "count": 8,
+   "path": "receipts/2026-12/20261217T00-winnipeg-metoffice-global-spot.json"
+  },
+  {
+   "station": "winnipeg",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-17T00:01:25Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261217T00-winnipeg-noaa-gfs.json"
+  },
+  {
+   "station": "winnipeg",
+   "provider": "openweather",
+   "capture": "2026-12-17T00:01:25Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261217T00-winnipeg-openweather.json"
+  },
+  {
+   "station": "yellowknife",
+   "provider": "metoffice-global-spot",
+   "capture": "2026-12-17T00:02:46Z",
+   "count": 8,
+   "path": "receipts/2026-12/20261217T00-yellowknife-metoffice-global-spot.json"
+  },
+  {
+   "station": "yellowknife",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-17T00:02:45Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261217T00-yellowknife-noaa-gfs.json"
+  },
+  {
+   "station": "yellowknife",
+   "provider": "openweather",
+   "capture": "2026-12-17T00:02:45Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261217T00-yellowknife-openweather.json"
   }
  ],
  "first_capture": "2026-11-19T04:43:08Z",
- "last_capture": "2026-12-16T20:22:22Z",
- "forecast_points": 42120
+ "last_capture": "2026-12-17T00:02:54Z",
+ "forecast_points": 43264
 }

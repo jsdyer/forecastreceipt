@@ -104,6 +104,15 @@ def main():
                 assert page.locator('#threshold-day').input_value() == '2'
                 assert page.locator('#threshold-rule').input_value() == 'above'
                 assert page.locator('#limit').input_value() == '2.5'
+                day_url = (f"http://127.0.0.1:{server.server_port}/example-tool/"
+                           "?station=halifax&climate=8202251&provider=noaa-gfs&on=2026-12-06#hour-panel")
+                page.goto(day_url)
+                page.wait_for_selector("#day-explanation",timeout=4000)
+                assert page.locator('#valid-hour').input_value() == '2026-12-06T15:00:00Z'
+                assert "a=8202251&from=2026-12-06&through=2026-12-06" in page.locator("#archive-day").get_attribute("href")
+                page.goto(day_url.replace("8202251", "8202252"))
+                page.wait_for_selector("#day-missing",timeout=4000)
+                assert page.locator("#day-explanation").is_hidden()
                 assert not errors, errors
                 browser.close()
             print("Browser checks passed: project subpath, source, station, filters, receipts and mobile layout")

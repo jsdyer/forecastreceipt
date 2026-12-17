@@ -1,3 +1,4 @@
+import {archiveLink,localDay,requestedDay,verifyHour} from './day.mjs';
 import {selectCells, summarize, utc, temp, signed, statusFor} from './model.mjs';
 import {setupThreshold} from './threshold-panel.mjs';
 import {plot} from './chart.mjs';
@@ -23,11 +24,30 @@ function savedReceipt(path) {
   return receiptCache.get(path);
 }
 
+function clearDay() {
+  el('day-explanation').hidden = el('day-missing').hidden = true;
+  const url=new URL(location.href);
+  if (!url.searchParams.has('on') && !url.searchParams.has('climate')) return;
+  for (const k of ['on','climate']) url.searchParams.delete(k);
+  history.replaceState(null,'',url);
+}
+
 async function showHour() {
   const request = ++hourRequest;
   const valid = el('valid-hour').value, rows = el('hour-rows');
   rows.replaceChildren();
+  el('archive-context').hidden = true;
+  el('archive-day').removeAttribute('href');
   if (!valid) return;
+  const station = catalog.stations[series.station];
+  if (statusFor(valid,series.observed[valid],catalog.checked)==='Matched') {
+    const href=archiveLink(station,valid);
+    if (href) {
+      el('archive-day').href=href;
+      text('archive-day','Open Weather Archive for '+station.name+' · '+localDay(valid,station.zone)+' →');
+      el('archive-context').hidden=false;
+    }
+  }
   text('history-result', 'Reading the saved forecasts for this hour…');
   const at = Date.parse(valid);
   const candidates = series.receipts.filter(r => {
@@ -172,6 +192,7 @@ async function receipt(exampleHour = '', unavailable = false) {
       (doc.model_initialization_utc ? `Model initialized ${utc(doc.model_initialization_utc)}.` : 'OpenWeather does not publish an issue timestamp in this response.');
     el('threshold-card').hidden = false;
     setupThreshold({doc,series,catalog,code:codes[series.station],unavailable,inspect(valid){
+      clearDay();
       el('valid-hour').value=valid;
       showHour();
       el('valid-hour').focus();
@@ -182,7 +203,9 @@ async function receipt(exampleHour = '', unavailable = false) {
 }
 
 async function changeSeries() {
-  const mine = ++selection; ++version; ++hourRequest;
+  const mine = ++selection;
+  if (mine > 1) clearDay();
+  ++version; ++hourRequest;
   el('hour-panel').hidden = true;
   series=null;
   el('saved-receipts').hidden=false;
@@ -261,6 +284,7 @@ async function changeSeries() {
       el('example-link').onclick = async event => {
         event.preventDefault();
         el('receipt').value = example.after.path;
+        clearDay();
         await receipt(example.valid);
         if (mine === selection && !el('hour-panel').hidden) el('valid-hour').focus();
       };
@@ -283,6 +307,40 @@ async function changeSeries() {
         ? `At ${st.name}, ${catalog.providers[provider]} forecasts differed from the thermometer by ${temp(score.mae)} on average across ${score.matched} matched forecast points.`
         : receipts.length ? series.firstForecast
         : `There are no saved forecasts from ${catalog.providers[provider]} at ${st.name}. Choose one of the saved sources above.`);
+    }
+    if (mine===1 && (params.has('on') || params.has('climate'))) {
+      let selectionDay;
+      try {
+        selectionDay=requestedDay(params,await json('station-days.json'),catalog,series);
+        if (selectionDay && !verifyHour(await savedReceipt(selectionDay.path),selectionDay)) selectionDay=null;
+      } catch { selectionDay=null; }
+      if (mine!==selection || !(new URL(location.href).searchParams.has('on') ||
+          new URL(location.href).searchParams.has('climate'))) return;
+      if (selectionDay) {
+        el('receipt').value=selectionDay.path;
+        metrics();
+        await receipt(selectionDay.valid);
+        if (mine!==selection) return;
+        if (!el('hour-panel').hidden && el('valid-hour').value===selectionDay.valid) {
+          text('example',st.name+' · '+selectionDay.date+' · The saved NOAA forecast check below uses one hourly airport reading.');
+          const go=el('example-link');
+          go.textContent='View the temperature check ↓';
+          go.href='#hour-panel';go.hidden=false;
+          go.onclick=async event=>{
+            event.preventDefault();
+            el('receipt').value=selectionDay.path;
+            await receipt(selectionDay.valid);
+            if(mine===selection) el('hour-panel').scrollIntoView({block:'start'});
+          };
+          text('day-explanation',st.name+' · '+selectionDay.date+' · ECCC '+st.climate_id+
+            '. This is the matched NOAA temperature sample nearest local noon. Choose another hour to explore the same forecast.');
+          el('day-explanation').hidden=false;
+          el('hour-panel').scrollIntoView({block:'start'});
+          return;
+        }
+      }
+      el('day-missing').hidden=false;
+      el('day-missing').scrollIntoView({block:'center'});
     }
     const pinned=mine===1 && params.get('capture');
     const target=pinned && receipts.find(r=>r.capture===pinned);
@@ -330,8 +388,8 @@ async function start() {
     });
     el('provider').addEventListener('change', changeSeries);
     for (const id of ['month','day','period']) el(id).addEventListener('change', () => { if (series) metrics(); });
-    el('receipt').addEventListener('change', () => receipt());
-    el('valid-hour').addEventListener('change', showHour);
+    el('receipt').addEventListener('change', () => {clearDay();receipt();});
+    el('valid-hour').addEventListener('change', () => {clearDay();showHour();});
     await changeSeries();
     if(['#accuracy','#threshold'].includes(location.hash))el(location.hash.slice(1)).scrollIntoView();
   } catch { text('status','The archive could not be loaded. Reload to retry.'); }

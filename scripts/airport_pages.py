@@ -3,6 +3,7 @@ from datetime import datetime
 from html import escape
 import json
 from score import scores
+from station_days import add_matches
 
 BASE = "https://coolcode.ca/forecastreceipt/"
 OPENWEATHER_CREDIT = '<a class="ow" href="https://openweathermap.org/">Weather data provided by OpenWeather</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 content</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0 database</a>.'
@@ -33,6 +34,7 @@ def build_airports(stage):
     daily.mkdir()
     checked = datetime.fromisoformat(catalog["checked"].replace("Z", "+00:00"))
     urls, links = [BASE], []
+    station_days = {}
     for key, station in catalog["stations"].items():
         name = escape(station["name"])
         path = f"airports/{key}/"
@@ -43,7 +45,13 @@ def build_airports(stage):
         parts = []
         for provider, label in catalog["providers"].items():
             entries = [r for r in catalog["receipts"] if r["station"] == key and r["provider"] == provider]
-            cells = scores([(r, read(data / r["path"])) for r in entries], observed, station["zone"], checked, daily=True)
+            receipts = [(r, read(data / r["path"])) for r in entries]
+            cells = scores(receipts, observed, station["zone"], checked, daily=True)
+            if provider == 'noaa-gfs':
+                add_matches(station_days, key, station, CODES.get(key), observed, receipts, checked)
+                scored_days = {cell["date"] for cell in cells if cell["matched"]}
+                if scored_days != station_days[station["climate_id"]]["days"].keys():
+                    raise ValueError('Station day coverage differs from the published daily scores')
             (daily / f"{key}-{provider}.json").write_text(json.dumps(cells, separators=(",", ":")))
             if not entries:
                 continue
@@ -76,6 +84,10 @@ def build_airports(stage):
 <p>Mean size is the average distance from the thermometer. Smaller is closer. Bias keeps the sign, so positive means too warm and negative means too cold. Each saved estimate with an unflagged reading counts, including repeated predictions for one hour. Lead starts at capture and includes the upper hour in each row. A dash means no matches. Dates and weather can differ across rows.</p>
 {''.join(parts)}<p>{flight}<a href="/weatherarchive/">Weather Archive</a> · <a href="../../#airports">Other airports</a></p>
 <p>By Jeffrey Dyer · Calculated from <a href="https://open-meteo.com/en/docs/single-runs-api">NOAA GFS via Open-Meteo</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>) and <a href="https://api.weather.gc.ca/collections/climate-hourly">Environment and Climate Change Canada hourly observations</a> under the <a href="https://eccc-msc.github.io/open-data/licence/readme_en/">ECCC licence</a>.</p></main></body></html>''')
+    count = sum(len(s['days']) for s in station_days.values())
+    (data / 'station-days.json').write_text(json.dumps(
+        dict(schema=1, checked=catalog['checked'], count=count, stations=station_days),
+        ensure_ascii=False, separators=(',', ':'))+'\n')
     (data / "flight-codes.json").write_text(json.dumps(CODES))
     (stage / "sitemap.xml").write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
         "".join(f"<url><loc>{url}</loc></url>" for url in urls) + "</urlset>\n")

@@ -6,7 +6,14 @@
 Try Halifax Stanfield and compare one to five days ahead. Switch from the average size of a miss to warm or cold bias. Compare two seven-day windows or look for a particular time of day. Follow the same airport into Flight Weather where available.
 Use the Met Office tab for the first 24 hours at a Canadian airport. The source picker gives each archive’s receipt count. Before the first score, the chart explains which forecast hour and airport observation are needed.
 Choose a saved forecast and check how often it correctly predicted temperatures below freezing or another limit. Select Misses to see the forecast and thermometer reading for each hour.
+Open an hour with a thermometer reading and choose Weather Archive to see that station’s daily high and low. When you arrive from a calendar date, the closest available reading to local noon is selected. Try Halifax Stanfield on December 6, 2026 at 11 a.m.
 <!-- /coolcode:guide -->
+
+## Station and local date links
+
+[Try Halifax Stanfield on December 6, 2026](https://coolcode.ca/forecastreceipt/?station=halifax&climate=8202251&provider=noaa-gfs&on=2026-12-06#hour-panel). The link selects a single temperature forecast and the matching ECCC thermometer reading. Choose another hour to see its local calendar date in Weather Archive. Daily extremes and the hourly sample measure different things.
+
+The build publishes `data/station-days.json` from the same scored archive. Schema 1 maps each ECCC climate ID to its station slug, time zone, name, optional verified ICAO code and local dates with [capture UTC, valid UTC] pairs. NOAA GFS samples need a prior capture within five days and a finite, unflagged ECCC reading by the check time. Rank by distance from local noon, then by earlier sample, then by latest eligible capture. Counts reconcile with the scored data during the build. The page validates the station, day, edition and underlying receipt before presenting a match. An old or incomplete link displays an explanation and leaves the archive browsable.
 
 ## UK Met Office forecasts at Canadian airports
 

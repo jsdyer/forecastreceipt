@@ -4,9 +4,9 @@
   "day": 1,
   "period": "Afternoon",
   "eligible": 39,
-  "matched": 31,
-  "sum_error": 1.99,
-  "sum_absolute": 41.31,
+  "matched": 39,
+  "sum_error": 3.88,
+  "sum_absolute": 45.38,
   "largest_revision": {
    "valid": "2026-12-16T21:00:00Z",
    "change": 1.46,
@@ -27,9 +27,9 @@
   "day": 1,
   "period": "Evening",
   "eligible": 41,
-  "matched": 33,
-  "sum_error": -22.88,
-  "sum_absolute": 66.66,
+  "matched": 41,
+  "sum_error": -29.95,
+  "sum_absolute": 73.73,
   "largest_revision": {
    "valid": "2026-12-17T00:00:00Z",
    "change": 0.96,
@@ -50,21 +50,21 @@
   "day": 1,
   "period": "Morning",
   "eligible": 37,
-  "matched": 29,
-  "sum_error": -40.8,
-  "sum_absolute": 42.96,
+  "matched": 37,
+  "sum_error": -42.74,
+  "sum_absolute": 45.24,
   "largest_revision": {
-   "valid": "2026-12-13T15:00:00Z",
-   "change": 0.41,
+   "valid": "2026-12-17T15:00:00Z",
+   "change": -0.44,
    "before": {
-    "capture": "2026-12-13T02:21:43Z",
-    "forecast": 2.82,
-    "path": "receipts/2026-12/20261213T00-montreal-metoffice-global-spot.json"
+    "capture": "2026-12-17T00:01:31Z",
+    "forecast": -1.63,
+    "path": "receipts/2026-12/20261217T00-montreal-metoffice-global-spot.json"
    },
    "after": {
-    "capture": "2026-12-13T08:24:11Z",
-    "forecast": 3.23,
-    "path": "receipts/2026-12/20261213T06-montreal-metoffice-global-spot.json"
+    "capture": "2026-12-17T08:25:52Z",
+    "forecast": -2.07,
+    "path": "receipts/2026-12/20261217T06-montreal-metoffice-global-spot.json"
    }
   }
  },
@@ -72,10 +72,10 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 35,
-  "matched": 27,
-  "sum_error": -50.31,
-  "sum_absolute": 50.31,
+  "eligible": 39,
+  "matched": 35,
+  "sum_error": -52.49,
+  "sum_absolute": 52.49,
   "largest_revision": {
    "valid": "2026-12-13T06:00:00Z",
    "change": 0.35,

@@ -72,7 +72,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 102,
+  "eligible": 110,
   "matched": 102,
   "sum_error": -377.5,
   "sum_absolute": 437.9,
@@ -146,17 +146,17 @@
   "sum_error": -535.0,
   "sum_absolute": 535.0,
   "largest_revision": {
-   "valid": "2026-12-19T15:00:00Z",
-   "change": 2.7,
+   "valid": "2026-12-19T18:00:00Z",
+   "change": -3.4,
    "before": {
-    "capture": "2026-12-18T02:33:38Z",
-    "forecast": -18.3,
-    "path": "receipts/2026-12/20261218T00-whitehorse-noaa-gfs.json"
+    "capture": "2026-12-18T08:21:54Z",
+    "forecast": -15.8,
+    "path": "receipts/2026-12/20261218T06-whitehorse-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-18T08:21:54Z",
-    "forecast": -15.6,
-    "path": "receipts/2026-12/20261218T06-whitehorse-noaa-gfs.json"
+    "capture": "2026-12-18T12:40:14Z",
+    "forecast": -19.2,
+    "path": "receipts/2026-12/20261218T12-whitehorse-noaa-gfs.json"
    }
   }
  },
@@ -164,7 +164,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Overnight",
-  "eligible": 94,
+  "eligible": 102,
   "matched": 94,
   "sum_error": -437.4,
   "sum_absolute": 471.2,
@@ -256,7 +256,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Overnight",
-  "eligible": 86,
+  "eligible": 94,
   "matched": 86,
   "sum_error": -444.7,
   "sum_absolute": 483.5,
@@ -348,7 +348,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Overnight",
-  "eligible": 78,
+  "eligible": 86,
   "matched": 78,
   "sum_error": -388.9,
   "sum_absolute": 455.7,
@@ -440,7 +440,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Overnight",
-  "eligible": 70,
+  "eligible": 78,
   "matched": 70,
   "sum_error": -358.8,
   "sum_absolute": 411.8,

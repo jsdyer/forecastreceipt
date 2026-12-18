@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 99,
+  "eligible": 103,
   "matched": 99,
   "sum_error": -20.2,
   "sum_absolute": 90.2,
@@ -100,17 +100,17 @@
   "sum_error": -21.3,
   "sum_absolute": 77.5,
   "largest_revision": {
-   "valid": "2026-12-07T21:00:00Z",
-   "change": 1.8,
+   "valid": "2026-12-19T18:00:00Z",
+   "change": 2.2,
    "before": {
-    "capture": "2026-12-05T20:22:10Z",
-    "forecast": -3.4,
-    "path": "receipts/2026-12/20261205T18-stjohns-noaa-gfs.json"
+    "capture": "2026-12-17T20:24:26Z",
+    "forecast": 2.5,
+    "path": "receipts/2026-12/20261217T18-stjohns-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-06T02:21:51Z",
-    "forecast": -1.6,
-    "path": "receipts/2026-12/20261206T00-stjohns-noaa-gfs.json"
+    "capture": "2026-12-18T02:32:47Z",
+    "forecast": 4.7,
+    "path": "receipts/2026-12/20261218T00-stjohns-noaa-gfs.json"
    }
   }
  },
@@ -118,7 +118,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 91,
+  "eligible": 95,
   "matched": 91,
   "sum_error": -27.0,
   "sum_absolute": 91.4,
@@ -210,7 +210,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 83,
+  "eligible": 87,
   "matched": 83,
   "sum_error": -64.3,
   "sum_absolute": 97.1,
@@ -302,7 +302,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 75,
+  "eligible": 79,
   "matched": 75,
   "sum_error": -67.7,
   "sum_absolute": 99.5,
@@ -394,7 +394,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Evening",
-  "eligible": 67,
+  "eligible": 71,
   "matched": 67,
   "sum_error": -106.4,
   "sum_absolute": 134.6,

@@ -26,22 +26,22 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 41,
+  "eligible": 45,
   "matched": 41,
   "sum_error": -13.6,
   "sum_absolute": 47.32,
   "largest_revision": {
-   "valid": "2026-12-15T03:00:00Z",
-   "change": 2.85,
+   "valid": "2026-12-18T03:00:00Z",
+   "change": -3.19,
    "before": {
-    "capture": "2026-12-14T20:25:46Z",
-    "forecast": -11.05,
-    "path": "receipts/2026-12/20261214T18-winnipeg-openweather.json"
+    "capture": "2026-12-17T20:23:52Z",
+    "forecast": -8.92,
+    "path": "receipts/2026-12/20261217T18-winnipeg-openweather.json"
    },
    "after": {
-    "capture": "2026-12-15T02:23:30Z",
-    "forecast": -8.2,
-    "path": "receipts/2026-12/20261215T00-winnipeg-openweather.json"
+    "capture": "2026-12-18T02:28:31Z",
+    "forecast": -12.11,
+    "path": "receipts/2026-12/20261218T00-winnipeg-openweather.json"
    }
   }
  },
@@ -118,7 +118,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 33,
+  "eligible": 37,
   "matched": 33,
   "sum_error": -56.78,
   "sum_absolute": 58.2,
@@ -210,7 +210,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 25,
+  "eligible": 29,
   "matched": 25,
   "sum_error": -37.04,
   "sum_absolute": 50.46,
@@ -284,17 +284,17 @@
   "sum_error": -27.49,
   "sum_absolute": 28.77,
   "largest_revision": {
-   "valid": "2026-12-16T18:00:00Z",
-   "change": 2.12,
+   "valid": "2026-12-21T18:00:00Z",
+   "change": 2.41,
    "before": {
-    "capture": "2026-12-12T20:22:12Z",
-    "forecast": -1.61,
-    "path": "receipts/2026-12/20261212T18-winnipeg-openweather.json"
+    "capture": "2026-12-17T20:23:52Z",
+    "forecast": -4.59,
+    "path": "receipts/2026-12/20261217T18-winnipeg-openweather.json"
    },
    "after": {
-    "capture": "2026-12-13T02:21:40Z",
-    "forecast": 0.51,
-    "path": "receipts/2026-12/20261213T00-winnipeg-openweather.json"
+    "capture": "2026-12-18T02:28:31Z",
+    "forecast": -2.18,
+    "path": "receipts/2026-12/20261218T00-winnipeg-openweather.json"
    }
   }
  },
@@ -302,7 +302,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 17,
+  "eligible": 21,
   "matched": 17,
   "sum_error": -38.1,
   "sum_absolute": 40.16,
@@ -394,7 +394,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Evening",
-  "eligible": 9,
+  "eligible": 13,
   "matched": 9,
   "sum_error": -36.03,
   "sum_absolute": 36.03,

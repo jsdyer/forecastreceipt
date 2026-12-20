@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 57,
+  "eligible": 61,
   "matched": 57,
   "sum_error": -37.21,
   "sum_absolute": 100.53,
@@ -78,16 +78,16 @@
   "sum_absolute": 85.83,
   "largest_revision": {
    "valid": "2026-12-20T09:00:00Z",
-   "change": 0.8,
+   "change": -0.86,
    "before": {
-    "capture": "2026-12-19T14:22:31Z",
-    "forecast": -6.19,
-    "path": "receipts/2026-12/20261219T12-calgary-metoffice-global-spot.json"
-   },
-   "after": {
     "capture": "2026-12-19T20:22:27Z",
     "forecast": -5.39,
     "path": "receipts/2026-12/20261219T18-calgary-metoffice-global-spot.json"
+   },
+   "after": {
+    "capture": "2026-12-20T02:26:38Z",
+    "forecast": -6.25,
+    "path": "receipts/2026-12/20261220T00-calgary-metoffice-global-spot.json"
    }
   }
  }

@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 115,
+  "eligible": 119,
   "matched": 115,
   "sum_error": -6.5,
   "sum_absolute": 113.3,
@@ -118,7 +118,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 107,
+  "eligible": 111,
   "matched": 107,
   "sum_error": -7.1,
   "sum_absolute": 103.3,
@@ -210,7 +210,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 99,
+  "eligible": 103,
   "matched": 99,
   "sum_error": 9.5,
   "sum_absolute": 104.1,
@@ -302,7 +302,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 91,
+  "eligible": 95,
   "matched": 91,
   "sum_error": 6.0,
   "sum_absolute": 93.6,
@@ -394,7 +394,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Evening",
-  "eligible": 83,
+  "eligible": 87,
   "matched": 83,
   "sum_error": -1.6,
   "sum_absolute": 106.0,
@@ -422,17 +422,17 @@
   "sum_error": 14.2,
   "sum_absolute": 112.4,
   "largest_revision": {
-   "valid": "2026-12-15T12:00:00Z",
-   "change": 5.7,
+   "valid": "2026-12-24T15:00:00Z",
+   "change": 6.5,
    "before": {
-    "capture": "2026-12-10T20:23:10Z",
-    "forecast": 0.5,
-    "path": "receipts/2026-12/20261210T18-toronto-noaa-gfs.json"
+    "capture": "2026-12-19T20:23:24Z",
+    "forecast": 5.7,
+    "path": "receipts/2026-12/20261219T18-toronto-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-11T02:22:11Z",
-    "forecast": 6.2,
-    "path": "receipts/2026-12/20261211T00-toronto-noaa-gfs.json"
+    "capture": "2026-12-20T02:29:08Z",
+    "forecast": 12.2,
+    "path": "receipts/2026-12/20261220T00-toronto-noaa-gfs.json"
    }
   }
  },

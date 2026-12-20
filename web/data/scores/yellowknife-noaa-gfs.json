@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 115,
+  "eligible": 119,
   "matched": 115,
   "sum_error": -106.2,
   "sum_absolute": 315.4,
@@ -100,17 +100,17 @@
   "sum_error": -90.9,
   "sum_absolute": 255.3,
   "largest_revision": {
-   "valid": "2026-12-08T21:00:00Z",
-   "change": 4.6,
+   "valid": "2026-12-21T21:00:00Z",
+   "change": -5.7,
    "before": {
-    "capture": "2026-12-07T08:01:21Z",
-    "forecast": -12.0,
-    "path": "receipts/2026-12/20261207T06-yellowknife-noaa-gfs.json"
+    "capture": "2026-12-19T20:24:32Z",
+    "forecast": -19.4,
+    "path": "receipts/2026-12/20261219T18-yellowknife-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-07T14:23:06Z",
-    "forecast": -7.4,
-    "path": "receipts/2026-12/20261207T12-yellowknife-noaa-gfs.json"
+    "capture": "2026-12-20T02:34:17Z",
+    "forecast": -25.1,
+    "path": "receipts/2026-12/20261220T00-yellowknife-noaa-gfs.json"
    }
   }
  },
@@ -118,7 +118,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 107,
+  "eligible": 111,
   "matched": 107,
   "sum_error": -211.7,
   "sum_absolute": 382.7,
@@ -192,17 +192,17 @@
   "sum_error": -37.5,
   "sum_absolute": 226.7,
   "largest_revision": {
-   "valid": "2026-12-15T18:00:00Z",
-   "change": -5.5,
+   "valid": "2026-12-22T18:00:00Z",
+   "change": -6.8,
    "before": {
-    "capture": "2026-12-12T20:23:16Z",
-    "forecast": -6.0,
-    "path": "receipts/2026-12/20261212T18-yellowknife-noaa-gfs.json"
+    "capture": "2026-12-19T20:24:32Z",
+    "forecast": -21.6,
+    "path": "receipts/2026-12/20261219T18-yellowknife-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-13T02:22:16Z",
-    "forecast": -11.5,
-    "path": "receipts/2026-12/20261213T00-yellowknife-noaa-gfs.json"
+    "capture": "2026-12-20T02:34:17Z",
+    "forecast": -28.4,
+    "path": "receipts/2026-12/20261220T00-yellowknife-noaa-gfs.json"
    }
   }
  },
@@ -210,7 +210,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 99,
+  "eligible": 103,
   "matched": 99,
   "sum_error": -181.6,
   "sum_absolute": 347.6,
@@ -302,7 +302,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 91,
+  "eligible": 95,
   "matched": 91,
   "sum_error": -108.2,
   "sum_absolute": 324.4,
@@ -394,7 +394,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Evening",
-  "eligible": 83,
+  "eligible": 87,
   "matched": 83,
   "sum_error": -85.2,
   "sum_absolute": 336.6,

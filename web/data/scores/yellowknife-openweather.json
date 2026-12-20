@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 57,
+  "eligible": 61,
   "matched": 57,
   "sum_error": -1.18,
   "sum_absolute": 116.94,
@@ -100,17 +100,17 @@
   "sum_error": 58.51,
   "sum_absolute": 83.15,
   "largest_revision": {
-   "valid": "2026-12-14T18:00:00Z",
-   "change": 3.14,
+   "valid": "2026-12-21T21:00:00Z",
+   "change": -5.67,
    "before": {
-    "capture": "2026-12-12T14:24:43Z",
-    "forecast": -10.7,
-    "path": "receipts/2026-12/20261212T12-yellowknife-openweather.json"
+    "capture": "2026-12-19T20:24:32Z",
+    "forecast": -19.42,
+    "path": "receipts/2026-12/20261219T18-yellowknife-openweather.json"
    },
    "after": {
-    "capture": "2026-12-12T20:23:16Z",
-    "forecast": -7.56,
-    "path": "receipts/2026-12/20261212T18-yellowknife-openweather.json"
+    "capture": "2026-12-20T02:34:17Z",
+    "forecast": -25.09,
+    "path": "receipts/2026-12/20261220T00-yellowknife-openweather.json"
    }
   }
  },
@@ -118,22 +118,22 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 49,
+  "eligible": 53,
   "matched": 49,
   "sum_error": 15.9,
   "sum_absolute": 111.04,
   "largest_revision": {
-   "valid": "2026-12-16T00:00:00Z",
-   "change": -3.31,
+   "valid": "2026-12-22T00:00:00Z",
+   "change": -5.03,
    "before": {
-    "capture": "2026-12-13T20:24:36Z",
-    "forecast": -8.73,
-    "path": "receipts/2026-12/20261213T18-yellowknife-openweather.json"
+    "capture": "2026-12-19T20:24:32Z",
+    "forecast": -22.42,
+    "path": "receipts/2026-12/20261219T18-yellowknife-openweather.json"
    },
    "after": {
-    "capture": "2026-12-14T02:25:10Z",
-    "forecast": -12.04,
-    "path": "receipts/2026-12/20261214T00-yellowknife-openweather.json"
+    "capture": "2026-12-20T02:34:17Z",
+    "forecast": -27.45,
+    "path": "receipts/2026-12/20261220T00-yellowknife-openweather.json"
    }
   }
  },
@@ -146,17 +146,17 @@
   "sum_error": 56.9,
   "sum_absolute": 92.38,
   "largest_revision": {
-   "valid": "2026-12-14T15:00:00Z",
-   "change": 3.92,
+   "valid": "2026-12-21T15:00:00Z",
+   "change": -4.0,
    "before": {
-    "capture": "2026-12-12T14:24:43Z",
-    "forecast": -10.8,
-    "path": "receipts/2026-12/20261212T12-yellowknife-openweather.json"
+    "capture": "2026-12-19T20:24:32Z",
+    "forecast": -19.62,
+    "path": "receipts/2026-12/20261219T18-yellowknife-openweather.json"
    },
    "after": {
-    "capture": "2026-12-12T20:23:16Z",
-    "forecast": -6.88,
-    "path": "receipts/2026-12/20261212T18-yellowknife-openweather.json"
+    "capture": "2026-12-20T02:34:17Z",
+    "forecast": -23.62,
+    "path": "receipts/2026-12/20261220T00-yellowknife-openweather.json"
    }
   }
  },
@@ -192,17 +192,17 @@
   "sum_error": 68.83,
   "sum_absolute": 77.11,
   "largest_revision": {
-   "valid": "2026-12-21T18:00:00Z",
-   "change": 5.19,
+   "valid": "2026-12-22T18:00:00Z",
+   "change": -6.77,
    "before": {
-    "capture": "2026-12-19T02:22:28Z",
-    "forecast": -24.15,
-    "path": "receipts/2026-12/20261219T00-yellowknife-openweather.json"
+    "capture": "2026-12-19T20:24:32Z",
+    "forecast": -21.7,
+    "path": "receipts/2026-12/20261219T18-yellowknife-openweather.json"
    },
    "after": {
-    "capture": "2026-12-19T08:26:14Z",
-    "forecast": -18.96,
-    "path": "receipts/2026-12/20261219T06-yellowknife-openweather.json"
+    "capture": "2026-12-20T02:34:17Z",
+    "forecast": -28.47,
+    "path": "receipts/2026-12/20261220T00-yellowknife-openweather.json"
    }
   }
  },
@@ -210,7 +210,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 41,
+  "eligible": 45,
   "matched": 41,
   "sum_error": 11.28,
   "sum_absolute": 108.28,
@@ -302,7 +302,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 33,
+  "eligible": 37,
   "matched": 33,
   "sum_error": -1.03,
   "sum_absolute": 95.09,
@@ -394,7 +394,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Evening",
-  "eligible": 25,
+  "eligible": 29,
   "matched": 25,
   "sum_error": -22.18,
   "sum_absolute": 47.46,

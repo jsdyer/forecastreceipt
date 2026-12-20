@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20T14:38:39Z",
+ "checked": "2026-12-20T17:18:03Z",
  "stations": {
   "langley": {
    "name": "Langley Regional, BC",
@@ -103,79 +103,79 @@
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "ECCC refresh unavailable. Showing the last saved readings."
+   "observed": "Retrieved"
   },
   "halifax": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "ECCC refresh unavailable. Showing the last saved readings."
+   "observed": "Retrieved"
   },
   "calgary": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "ECCC refresh unavailable. Showing the last saved readings."
+   "observed": "Retrieved"
   },
   "regina": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "ECCC refresh unavailable. Showing the last saved readings."
+   "observed": "Retrieved"
   },
   "winnipeg": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "ECCC refresh unavailable. Showing the last saved readings."
+   "observed": "Retrieved"
   },
   "toronto": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "ECCC refresh unavailable. Showing the last saved readings."
+   "observed": "Retrieved"
   },
   "montreal": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "ECCC refresh unavailable. Showing the last saved readings."
+   "observed": "Retrieved"
   },
   "moncton": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "ECCC refresh unavailable. Showing the last saved readings."
+   "observed": "Retrieved"
   },
   "charlottetown": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "ECCC refresh unavailable. Showing the last saved readings."
+   "observed": "Retrieved"
   },
   "stjohns": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "ECCC refresh unavailable. Showing the last saved readings."
+   "observed": "Retrieved"
   },
   "whitehorse": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "ECCC refresh unavailable. Showing the last saved readings."
+   "observed": "Retrieved"
   },
   "yellowknife": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "ECCC refresh unavailable. Showing the last saved readings."
+   "observed": "Retrieved"
   },
   "iqaluit": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "ECCC refresh unavailable. Showing the last saved readings."
+   "observed": "Retrieved"
   }
  },
  "receipts": [

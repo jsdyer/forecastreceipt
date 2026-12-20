@@ -72,7 +72,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 60,
+  "eligible": 68,
   "matched": 60,
   "sum_error": -125.02,
   "sum_absolute": 146.72,

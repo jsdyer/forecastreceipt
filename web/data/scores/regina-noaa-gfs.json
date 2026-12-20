@@ -3,7 +3,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Afternoon",
-  "eligible": 121,
+  "eligible": 125,
   "matched": 121,
   "sum_error": -7.0,
   "sum_absolute": 199.4,
@@ -95,7 +95,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Afternoon",
-  "eligible": 113,
+  "eligible": 117,
   "matched": 113,
   "sum_error": -27.1,
   "sum_absolute": 194.9,
@@ -187,7 +187,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Afternoon",
-  "eligible": 105,
+  "eligible": 109,
   "matched": 105,
   "sum_error": -70.5,
   "sum_absolute": 170.1,
@@ -279,7 +279,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Afternoon",
-  "eligible": 97,
+  "eligible": 101,
   "matched": 97,
   "sum_error": -80.6,
   "sum_absolute": 215.6,
@@ -371,7 +371,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Afternoon",
-  "eligible": 89,
+  "eligible": 93,
   "matched": 89,
   "sum_error": -48.0,
   "sum_absolute": 254.2,
@@ -399,17 +399,17 @@
   "sum_error": 61.7,
   "sum_absolute": 290.7,
   "largest_revision": {
-   "valid": "2026-12-25T00:00:00Z",
-   "change": 6.3,
+   "valid": "2026-12-25T03:00:00Z",
+   "change": -6.6,
    "before": {
-    "capture": "2026-12-20T02:27:27Z",
-    "forecast": -18.3,
-    "path": "receipts/2026-12/20261220T00-regina-noaa-gfs.json"
+    "capture": "2026-12-20T12:08:56Z",
+    "forecast": -11.3,
+    "path": "receipts/2026-12/20261220T12-regina-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-20T08:30:30Z",
-    "forecast": -12.0,
-    "path": "receipts/2026-12/20261220T06-regina-noaa-gfs.json"
+    "capture": "2026-12-20T20:25:49Z",
+    "forecast": -17.9,
+    "path": "receipts/2026-12/20261220T18-regina-noaa-gfs.json"
    }
   }
  },
@@ -445,17 +445,17 @@
   "sum_error": 147.4,
   "sum_absolute": 327.8,
   "largest_revision": {
-   "valid": "2026-12-24T09:00:00Z",
-   "change": -7.9,
+   "valid": "2026-12-25T06:00:00Z",
+   "change": -11.9,
    "before": {
-    "capture": "2026-12-19T20:22:54Z",
-    "forecast": -16.5,
-    "path": "receipts/2026-12/20261219T18-regina-noaa-gfs.json"
+    "capture": "2026-12-20T12:08:56Z",
+    "forecast": -9.9,
+    "path": "receipts/2026-12/20261220T12-regina-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-20T02:27:27Z",
-    "forecast": -24.4,
-    "path": "receipts/2026-12/20261220T00-regina-noaa-gfs.json"
+    "capture": "2026-12-20T20:25:49Z",
+    "forecast": -21.8,
+    "path": "receipts/2026-12/20261220T18-regina-noaa-gfs.json"
    }
   }
  }

@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 65,
+  "eligible": 69,
   "matched": 65,
   "sum_error": 77.26,
   "sum_absolute": 136.68,
@@ -118,7 +118,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 57,
+  "eligible": 61,
   "matched": 57,
   "sum_error": 32.86,
   "sum_absolute": 138.82,
@@ -210,7 +210,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 49,
+  "eligible": 53,
   "matched": 49,
   "sum_error": -64.03,
   "sum_absolute": 115.29,
@@ -302,7 +302,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 41,
+  "eligible": 45,
   "matched": 41,
   "sum_error": -37.08,
   "sum_absolute": 70.74,
@@ -330,17 +330,17 @@
   "sum_error": -46.0,
   "sum_absolute": 63.28,
   "largest_revision": {
-   "valid": "2026-12-16T15:00:00Z",
-   "change": -2.99,
+   "valid": "2026-12-24T12:00:00Z",
+   "change": -4.21,
    "before": {
-    "capture": "2026-12-12T20:22:45Z",
-    "forecast": 13.46,
-    "path": "receipts/2026-12/20261212T18-charlottetown-openweather.json"
+    "capture": "2026-12-20T20:29:31Z",
+    "forecast": -1.51,
+    "path": "receipts/2026-12/20261220T18-charlottetown-openweather.json"
    },
    "after": {
-    "capture": "2026-12-13T02:22:11Z",
-    "forecast": 10.47,
-    "path": "receipts/2026-12/20261213T00-charlottetown-openweather.json"
+    "capture": "2026-12-21T02:27:16Z",
+    "forecast": -5.72,
+    "path": "receipts/2026-12/20261221T00-charlottetown-openweather.json"
    }
   }
  },
@@ -353,17 +353,17 @@
   "sum_error": -72.23,
   "sum_absolute": 80.55,
   "largest_revision": {
-   "valid": "2026-12-17T06:00:00Z",
-   "change": 6.57,
+   "valid": "2026-12-24T06:00:00Z",
+   "change": -7.99,
    "before": {
-    "capture": "2026-12-13T13:23:15Z",
-    "forecast": 2.65,
-    "path": "receipts/2026-12/20261213T12-charlottetown-openweather.json"
+    "capture": "2026-12-20T20:29:31Z",
+    "forecast": -1.79,
+    "path": "receipts/2026-12/20261220T18-charlottetown-openweather.json"
    },
    "after": {
-    "capture": "2026-12-13T20:24:06Z",
-    "forecast": 9.22,
-    "path": "receipts/2026-12/20261213T18-charlottetown-openweather.json"
+    "capture": "2026-12-21T02:27:16Z",
+    "forecast": -9.78,
+    "path": "receipts/2026-12/20261221T00-charlottetown-openweather.json"
    }
   }
  },
@@ -394,7 +394,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Evening",
-  "eligible": 33,
+  "eligible": 37,
   "matched": 33,
   "sum_error": -62.71,
   "sum_absolute": 81.93,

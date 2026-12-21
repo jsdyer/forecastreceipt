@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 123,
+  "eligible": 127,
   "matched": 123,
   "sum_error": -540.9,
   "sum_absolute": 554.3,
@@ -118,7 +118,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 115,
+  "eligible": 119,
   "matched": 115,
   "sum_error": -549.7,
   "sum_absolute": 552.1,
@@ -210,7 +210,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 107,
+  "eligible": 111,
   "matched": 107,
   "sum_error": -515.4,
   "sum_absolute": 537.0,
@@ -302,22 +302,22 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 99,
+  "eligible": 103,
   "matched": 99,
   "sum_error": -464.7,
   "sum_absolute": 471.3,
   "largest_revision": {
-   "valid": "2026-12-15T03:00:00Z",
-   "change": -5.8,
+   "valid": "2026-12-25T00:00:00Z",
+   "change": 6.9,
    "before": {
-    "capture": "2026-12-11T08:19:26Z",
-    "forecast": -2.8,
-    "path": "receipts/2026-12/20261211T06-calgary-noaa-gfs.json"
+    "capture": "2026-12-20T20:24:49Z",
+    "forecast": -9.6,
+    "path": "receipts/2026-12/20261220T18-calgary-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-11T14:23:06Z",
-    "forecast": -8.6,
-    "path": "receipts/2026-12/20261211T12-calgary-noaa-gfs.json"
+    "capture": "2026-12-21T02:25:41Z",
+    "forecast": -2.7,
+    "path": "receipts/2026-12/20261221T00-calgary-noaa-gfs.json"
    }
   }
  },
@@ -394,7 +394,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Evening",
-  "eligible": 91,
+  "eligible": 95,
   "matched": 91,
   "sum_error": -367.6,
   "sum_absolute": 384.8,

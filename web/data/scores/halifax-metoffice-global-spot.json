@@ -3,7 +3,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Afternoon",
-  "eligible": 79,
+  "eligible": 83,
   "matched": 79,
   "sum_error": -20.73,
   "sum_absolute": 75.41,
@@ -49,22 +49,22 @@
   "month": "2026-12",
   "day": 1,
   "period": "Morning",
-  "eligible": 81,
+  "eligible": 85,
   "matched": 77,
   "sum_error": -3.13,
   "sum_absolute": 62.81,
   "largest_revision": {
-   "valid": "2026-12-16T12:00:00Z",
-   "change": 0.75,
+   "valid": "2026-12-23T12:00:00Z",
+   "change": 1.46,
    "before": {
-    "capture": "2026-12-16T02:20:10Z",
-    "forecast": 11.31,
-    "path": "receipts/2026-12/20261216T00-halifax-metoffice-global-spot.json"
+    "capture": "2026-12-22T13:55:30Z",
+    "forecast": -7.07,
+    "path": "receipts/2026-12/20261222T12-halifax-metoffice-global-spot.json"
    },
    "after": {
-    "capture": "2026-12-16T08:21:37Z",
-    "forecast": 12.06,
-    "path": "receipts/2026-12/20261216T06-halifax-metoffice-global-spot.json"
+    "capture": "2026-12-22T20:21:18Z",
+    "forecast": -5.61,
+    "path": "receipts/2026-12/20261222T18-halifax-metoffice-global-spot.json"
    }
   }
  },
@@ -77,17 +77,17 @@
   "sum_error": -15.17,
   "sum_absolute": 74.59,
   "largest_revision": {
-   "valid": "2026-12-22T06:00:00Z",
-   "change": 1.1,
+   "valid": "2026-12-23T09:00:00Z",
+   "change": 1.73,
    "before": {
-    "capture": "2026-12-21T14:20:43Z",
-    "forecast": -5.55,
-    "path": "receipts/2026-12/20261221T12-halifax-metoffice-global-spot.json"
+    "capture": "2026-12-22T13:55:30Z",
+    "forecast": -6.58,
+    "path": "receipts/2026-12/20261222T12-halifax-metoffice-global-spot.json"
    },
    "after": {
-    "capture": "2026-12-21T20:21:26Z",
-    "forecast": -4.45,
-    "path": "receipts/2026-12/20261221T18-halifax-metoffice-global-spot.json"
+    "capture": "2026-12-22T20:21:18Z",
+    "forecast": -4.85,
+    "path": "receipts/2026-12/20261222T18-halifax-metoffice-global-spot.json"
    }
   }
  }

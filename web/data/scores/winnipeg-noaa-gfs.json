@@ -3,7 +3,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Afternoon",
-  "eligible": 137,
+  "eligible": 141,
   "matched": 137,
   "sum_error": 26.6,
   "sum_absolute": 151.2,
@@ -31,17 +31,17 @@
   "sum_error": -60.7,
   "sum_absolute": 145.1,
   "largest_revision": {
-   "valid": "2026-12-10T00:00:00Z",
-   "change": 1.9,
+   "valid": "2026-12-23T03:00:00Z",
+   "change": -1.9,
    "before": {
-    "capture": "2026-12-09T02:22:14Z",
-    "forecast": -1.0,
-    "path": "receipts/2026-12/20261209T00-winnipeg-noaa-gfs.json"
+    "capture": "2026-12-22T13:56:01Z",
+    "forecast": -9.6,
+    "path": "receipts/2026-12/20261222T12-winnipeg-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-09T14:30:25Z",
-    "forecast": 0.9,
-    "path": "receipts/2026-12/20261209T12-winnipeg-noaa-gfs.json"
+    "capture": "2026-12-22T20:21:49Z",
+    "forecast": -11.5,
+    "path": "receipts/2026-12/20261222T18-winnipeg-noaa-gfs.json"
    }
   }
  },
@@ -49,7 +49,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Morning",
-  "eligible": 139,
+  "eligible": 143,
   "matched": 135,
   "sum_error": 104.8,
   "sum_absolute": 205.8,
@@ -77,17 +77,17 @@
   "sum_error": -15.2,
   "sum_absolute": 202.2,
   "largest_revision": {
-   "valid": "2026-12-15T06:00:00Z",
-   "change": 1.8,
+   "valid": "2026-12-23T06:00:00Z",
+   "change": -1.9,
    "before": {
-    "capture": "2026-12-14T02:24:03Z",
-    "forecast": -14.4,
-    "path": "receipts/2026-12/20261214T00-winnipeg-noaa-gfs.json"
+    "capture": "2026-12-22T13:56:01Z",
+    "forecast": -10.0,
+    "path": "receipts/2026-12/20261222T12-winnipeg-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-14T07:49:34Z",
-    "forecast": -12.6,
-    "path": "receipts/2026-12/20261214T06-winnipeg-noaa-gfs.json"
+    "capture": "2026-12-22T20:21:49Z",
+    "forecast": -11.9,
+    "path": "receipts/2026-12/20261222T18-winnipeg-noaa-gfs.json"
    }
   }
  },
@@ -95,7 +95,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Afternoon",
-  "eligible": 129,
+  "eligible": 133,
   "matched": 129,
   "sum_error": 13.7,
   "sum_absolute": 140.9,
@@ -141,7 +141,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Morning",
-  "eligible": 131,
+  "eligible": 135,
   "matched": 127,
   "sum_error": 51.9,
   "sum_absolute": 193.3,
@@ -187,7 +187,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Afternoon",
-  "eligible": 121,
+  "eligible": 125,
   "matched": 121,
   "sum_error": 14.7,
   "sum_absolute": 197.7,
@@ -233,7 +233,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Morning",
-  "eligible": 123,
+  "eligible": 127,
   "matched": 119,
   "sum_error": 84.0,
   "sum_absolute": 234.6,
@@ -279,7 +279,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Afternoon",
-  "eligible": 113,
+  "eligible": 117,
   "matched": 113,
   "sum_error": -32.3,
   "sum_absolute": 213.9,
@@ -325,7 +325,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Morning",
-  "eligible": 115,
+  "eligible": 119,
   "matched": 111,
   "sum_error": 59.0,
   "sum_absolute": 240.6,
@@ -371,7 +371,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Afternoon",
-  "eligible": 105,
+  "eligible": 109,
   "matched": 105,
   "sum_error": -34.5,
   "sum_absolute": 272.3,
@@ -417,7 +417,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Morning",
-  "eligible": 107,
+  "eligible": 111,
   "matched": 103,
   "sum_error": 29.7,
   "sum_absolute": 314.5,

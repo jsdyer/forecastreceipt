@@ -72,7 +72,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 76,
+  "eligible": 84,
   "matched": 76,
   "sum_error": 99.25,
   "sum_absolute": 123.51,
@@ -123,17 +123,17 @@
   "sum_error": 39.0,
   "sum_absolute": 119.96,
   "largest_revision": {
-   "valid": "2026-12-17T03:00:00Z",
-   "change": 3.0,
+   "valid": "2026-12-24T06:00:00Z",
+   "change": 3.15,
    "before": {
-    "capture": "2026-12-15T08:19:21Z",
-    "forecast": 3.56,
-    "path": "receipts/2026-12/20261215T06-langley-openweather.json"
+    "capture": "2026-12-22T08:25:11Z",
+    "forecast": 4.79,
+    "path": "receipts/2026-12/20261222T06-langley-openweather.json"
    },
    "after": {
-    "capture": "2026-12-15T14:22:27Z",
-    "forecast": 6.56,
-    "path": "receipts/2026-12/20261215T12-langley-openweather.json"
+    "capture": "2026-12-22T13:55:27Z",
+    "forecast": 7.94,
+    "path": "receipts/2026-12/20261222T12-langley-openweather.json"
    }
   }
  },
@@ -164,7 +164,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Overnight",
-  "eligible": 68,
+  "eligible": 76,
   "matched": 68,
   "sum_error": 69.15,
   "sum_absolute": 108.57,
@@ -256,7 +256,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Overnight",
-  "eligible": 60,
+  "eligible": 68,
   "matched": 60,
   "sum_error": -0.95,
   "sum_absolute": 76.23,
@@ -348,7 +348,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Overnight",
-  "eligible": 52,
+  "eligible": 60,
   "matched": 52,
   "sum_error": -12.22,
   "sum_absolute": 77.02,
@@ -440,7 +440,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Overnight",
-  "eligible": 44,
+  "eligible": 52,
   "matched": 44,
   "sum_error": -5.36,
   "sum_absolute": 71.84,

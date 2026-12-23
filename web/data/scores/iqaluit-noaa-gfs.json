@@ -3,7 +3,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Afternoon",
-  "eligible": 145,
+  "eligible": 149,
   "matched": 145,
   "sum_error": -396.3,
   "sum_absolute": 496.7,
@@ -49,7 +49,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Morning",
-  "eligible": 147,
+  "eligible": 151,
   "matched": 143,
   "sum_error": -388.4,
   "sum_absolute": 459.2,
@@ -95,22 +95,22 @@
   "month": "2026-12",
   "day": 2,
   "period": "Afternoon",
-  "eligible": 137,
+  "eligible": 141,
   "matched": 137,
   "sum_error": -343.1,
   "sum_absolute": 510.9,
   "largest_revision": {
-   "valid": "2026-12-19T21:00:00Z",
-   "change": -6.9,
+   "valid": "2026-12-25T18:00:00Z",
+   "change": 11.5,
    "before": {
-    "capture": "2026-12-18T12:40:20Z",
-    "forecast": -11.4,
-    "path": "receipts/2026-12/20261218T12-iqaluit-noaa-gfs.json"
+    "capture": "2026-12-23T13:42:39Z",
+    "forecast": -22.8,
+    "path": "receipts/2026-12/20261223T12-iqaluit-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-18T20:27:13Z",
-    "forecast": -18.3,
-    "path": "receipts/2026-12/20261218T18-iqaluit-noaa-gfs.json"
+    "capture": "2026-12-23T20:24:04Z",
+    "forecast": -11.3,
+    "path": "receipts/2026-12/20261223T18-iqaluit-noaa-gfs.json"
    }
   }
  },
@@ -141,22 +141,22 @@
   "month": "2026-12",
   "day": 2,
   "period": "Morning",
-  "eligible": 139,
+  "eligible": 143,
   "matched": 135,
   "sum_error": -386.9,
   "sum_absolute": 496.9,
   "largest_revision": {
-   "valid": "2026-12-17T12:00:00Z",
-   "change": 5.2,
+   "valid": "2026-12-25T15:00:00Z",
+   "change": 8.3,
    "before": {
-    "capture": "2026-12-15T20:28:11Z",
-    "forecast": -16.4,
-    "path": "receipts/2026-12/20261215T18-iqaluit-noaa-gfs.json"
+    "capture": "2026-12-23T13:42:39Z",
+    "forecast": -22.9,
+    "path": "receipts/2026-12/20261223T12-iqaluit-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-16T02:21:49Z",
-    "forecast": -11.2,
-    "path": "receipts/2026-12/20261216T00-iqaluit-noaa-gfs.json"
+    "capture": "2026-12-23T20:24:04Z",
+    "forecast": -14.6,
+    "path": "receipts/2026-12/20261223T18-iqaluit-noaa-gfs.json"
    }
   }
  },
@@ -169,17 +169,17 @@
   "sum_error": -474.2,
   "sum_absolute": 550.8,
   "largest_revision": {
-   "valid": "2026-12-20T09:00:00Z",
-   "change": 4.2,
+   "valid": "2026-12-25T09:00:00Z",
+   "change": 5.7,
    "before": {
-    "capture": "2026-12-18T08:22:26Z",
-    "forecast": -20.4,
-    "path": "receipts/2026-12/20261218T06-iqaluit-noaa-gfs.json"
+    "capture": "2026-12-23T13:42:39Z",
+    "forecast": -26.1,
+    "path": "receipts/2026-12/20261223T12-iqaluit-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-18T12:40:20Z",
-    "forecast": -16.2,
-    "path": "receipts/2026-12/20261218T12-iqaluit-noaa-gfs.json"
+    "capture": "2026-12-23T20:24:04Z",
+    "forecast": -20.4,
+    "path": "receipts/2026-12/20261223T18-iqaluit-noaa-gfs.json"
    }
   }
  },
@@ -187,7 +187,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Afternoon",
-  "eligible": 129,
+  "eligible": 133,
   "matched": 129,
   "sum_error": -302.3,
   "sum_absolute": 490.3,
@@ -233,7 +233,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Morning",
-  "eligible": 131,
+  "eligible": 135,
   "matched": 127,
   "sum_error": -438.2,
   "sum_absolute": 537.6,
@@ -279,7 +279,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Afternoon",
-  "eligible": 121,
+  "eligible": 125,
   "matched": 121,
   "sum_error": -234.9,
   "sum_absolute": 495.3,
@@ -325,7 +325,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Morning",
-  "eligible": 123,
+  "eligible": 127,
   "matched": 119,
   "sum_error": -302.3,
   "sum_absolute": 435.5,
@@ -371,7 +371,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Afternoon",
-  "eligible": 113,
+  "eligible": 117,
   "matched": 113,
   "sum_error": -347.6,
   "sum_absolute": 723.2,
@@ -417,7 +417,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Morning",
-  "eligible": 115,
+  "eligible": 119,
   "matched": 111,
   "sum_error": -289.6,
   "sum_absolute": 683.8,

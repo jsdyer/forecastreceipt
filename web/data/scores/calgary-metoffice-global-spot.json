@@ -4,9 +4,9 @@
   "day": 1,
   "period": "Afternoon",
   "eligible": 87,
-  "matched": 79,
-  "sum_error": -37.19,
-  "sum_absolute": 86.89,
+  "matched": 87,
+  "sum_error": -39.89,
+  "sum_absolute": 94.79,
   "largest_revision": {
    "valid": "2026-12-14T21:00:00Z",
    "change": 1.22,
@@ -27,9 +27,9 @@
   "day": 1,
   "period": "Evening",
   "eligible": 89,
-  "matched": 81,
-  "sum_error": -26.64,
-  "sum_absolute": 113.12,
+  "matched": 89,
+  "sum_error": -83.31,
+  "sum_absolute": 169.79,
   "largest_revision": {
    "valid": "2026-12-23T03:00:00Z",
    "change": -2.78,
@@ -50,21 +50,21 @@
   "day": 1,
   "period": "Morning",
   "eligible": 85,
-  "matched": 77,
-  "sum_error": -13.16,
-  "sum_absolute": 120.96,
+  "matched": 85,
+  "sum_error": -3.09,
+  "sum_absolute": 131.03,
   "largest_revision": {
-   "valid": "2026-12-16T15:00:00Z",
-   "change": -0.77,
+   "valid": "2026-12-23T15:00:00Z",
+   "change": 0.89,
    "before": {
-    "capture": "2026-12-16T02:20:11Z",
-    "forecast": -4.97,
-    "path": "receipts/2026-12/20261216T00-calgary-metoffice-global-spot.json"
+    "capture": "2026-12-23T02:24:22Z",
+    "forecast": -12.32,
+    "path": "receipts/2026-12/20261223T00-calgary-metoffice-global-spot.json"
    },
    "after": {
-    "capture": "2026-12-16T08:21:39Z",
-    "forecast": -5.74,
-    "path": "receipts/2026-12/20261216T06-calgary-metoffice-global-spot.json"
+    "capture": "2026-12-23T08:22:16Z",
+    "forecast": -11.43,
+    "path": "receipts/2026-12/20261223T06-calgary-metoffice-global-spot.json"
    }
   }
  },
@@ -72,10 +72,10 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 83,
-  "matched": 75,
-  "sum_error": -37.16,
-  "sum_absolute": 127.12,
+  "eligible": 87,
+  "matched": 83,
+  "sum_error": -32.74,
+  "sum_absolute": 131.54,
   "largest_revision": {
    "valid": "2026-12-23T06:00:00Z",
    "change": -1.25,

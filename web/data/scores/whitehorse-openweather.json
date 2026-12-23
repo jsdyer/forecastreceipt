@@ -54,17 +54,17 @@
   "sum_error": -320.48,
   "sum_absolute": 351.2,
   "largest_revision": {
-   "valid": "2026-12-15T15:00:00Z",
-   "change": 5.3,
+   "valid": "2026-12-23T15:00:00Z",
+   "change": 5.52,
    "before": {
-    "capture": "2026-12-15T02:24:34Z",
-    "forecast": -12.35,
-    "path": "receipts/2026-12/20261215T00-whitehorse-openweather.json"
+    "capture": "2026-12-23T08:23:19Z",
+    "forecast": -11.52,
+    "path": "receipts/2026-12/20261223T06-whitehorse-openweather.json"
    },
    "after": {
-    "capture": "2026-12-15T08:20:09Z",
-    "forecast": -7.05,
-    "path": "receipts/2026-12/20261215T06-whitehorse-openweather.json"
+    "capture": "2026-12-23T13:42:11Z",
+    "forecast": -6,
+    "path": "receipts/2026-12/20261223T12-whitehorse-openweather.json"
    }
   }
  },
@@ -72,7 +72,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 84,
+  "eligible": 92,
   "matched": 84,
   "sum_error": -281.26,
   "sum_absolute": 302.04,
@@ -164,7 +164,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Overnight",
-  "eligible": 76,
+  "eligible": 84,
   "matched": 76,
   "sum_error": -427.78,
   "sum_absolute": 427.78,
@@ -256,22 +256,22 @@
   "month": "2026-12",
   "day": 3,
   "period": "Overnight",
-  "eligible": 68,
+  "eligible": 76,
   "matched": 68,
   "sum_error": -430.44,
   "sum_absolute": 430.44,
   "largest_revision": {
-   "valid": "2026-12-15T09:00:00Z",
-   "change": 4.16,
+   "valid": "2026-12-26T12:00:00Z",
+   "change": -5.47,
    "before": {
-    "capture": "2026-12-12T14:24:14Z",
-    "forecast": -11.52,
-    "path": "receipts/2026-12/20261212T12-whitehorse-openweather.json"
+    "capture": "2026-12-23T08:23:19Z",
+    "forecast": -14.64,
+    "path": "receipts/2026-12/20261223T06-whitehorse-openweather.json"
    },
    "after": {
-    "capture": "2026-12-12T20:23:14Z",
-    "forecast": -7.36,
-    "path": "receipts/2026-12/20261212T18-whitehorse-openweather.json"
+    "capture": "2026-12-23T13:42:11Z",
+    "forecast": -20.11,
+    "path": "receipts/2026-12/20261223T12-whitehorse-openweather.json"
    }
   }
  },
@@ -330,17 +330,17 @@
   "sum_error": -349.54,
   "sum_absolute": 357.7,
   "largest_revision": {
-   "valid": "2026-12-22T15:00:00Z",
-   "change": -4.87,
+   "valid": "2026-12-26T15:00:00Z",
+   "change": -5.75,
    "before": {
-    "capture": "2026-12-19T02:21:59Z",
-    "forecast": -13.99,
-    "path": "receipts/2026-12/20261219T00-whitehorse-openweather.json"
+    "capture": "2026-12-23T08:23:19Z",
+    "forecast": -14.36,
+    "path": "receipts/2026-12/20261223T06-whitehorse-openweather.json"
    },
    "after": {
-    "capture": "2026-12-19T08:25:47Z",
-    "forecast": -18.86,
-    "path": "receipts/2026-12/20261219T06-whitehorse-openweather.json"
+    "capture": "2026-12-23T13:42:11Z",
+    "forecast": -20.11,
+    "path": "receipts/2026-12/20261223T12-whitehorse-openweather.json"
    }
   }
  },
@@ -348,7 +348,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Overnight",
-  "eligible": 60,
+  "eligible": 68,
   "matched": 60,
   "sum_error": -353.3,
   "sum_absolute": 353.3,
@@ -399,17 +399,17 @@
   "sum_error": -274.39,
   "sum_absolute": 283.71,
   "largest_revision": {
-   "valid": "2026-12-18T03:00:00Z",
-   "change": -3.36,
+   "valid": "2026-12-28T06:00:00Z",
+   "change": -6.32,
    "before": {
-    "capture": "2026-12-13T08:24:44Z",
-    "forecast": -9.41,
-    "path": "receipts/2026-12/20261213T06-whitehorse-openweather.json"
+    "capture": "2026-12-23T08:23:19Z",
+    "forecast": -15.06,
+    "path": "receipts/2026-12/20261223T06-whitehorse-openweather.json"
    },
    "after": {
-    "capture": "2026-12-13T13:23:45Z",
-    "forecast": -12.77,
-    "path": "receipts/2026-12/20261213T12-whitehorse-openweather.json"
+    "capture": "2026-12-23T13:42:11Z",
+    "forecast": -21.38,
+    "path": "receipts/2026-12/20261223T12-whitehorse-openweather.json"
    }
   }
  },
@@ -440,7 +440,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Overnight",
-  "eligible": 52,
+  "eligible": 60,
   "matched": 52,
   "sum_error": -291.17,
   "sum_absolute": 291.19,

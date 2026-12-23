@@ -49,7 +49,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Morning",
-  "eligible": 143,
+  "eligible": 147,
   "matched": 143,
   "sum_error": -178.0,
   "sum_absolute": 402.2,
@@ -72,7 +72,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 145,
+  "eligible": 149,
   "matched": 141,
   "sum_error": -113.6,
   "sum_absolute": 352.4,
@@ -141,7 +141,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Morning",
-  "eligible": 135,
+  "eligible": 139,
   "matched": 135,
   "sum_error": -222.5,
   "sum_absolute": 393.3,
@@ -164,7 +164,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Overnight",
-  "eligible": 137,
+  "eligible": 141,
   "matched": 133,
   "sum_error": -208.2,
   "sum_absolute": 372.2,
@@ -233,22 +233,22 @@
   "month": "2026-12",
   "day": 3,
   "period": "Morning",
-  "eligible": 127,
+  "eligible": 131,
   "matched": 127,
   "sum_error": -129.7,
   "sum_absolute": 370.9,
   "largest_revision": {
-   "valid": "2026-12-09T12:00:00Z",
-   "change": -5.9,
+   "valid": "2026-12-26T12:00:00Z",
+   "change": 7.0,
    "before": {
-    "capture": "2026-12-06T14:20:23Z",
-    "forecast": -13.9,
-    "path": "receipts/2026-12/20261206T12-yellowknife-noaa-gfs.json"
+    "capture": "2026-12-23T08:23:21Z",
+    "forecast": -21.1,
+    "path": "receipts/2026-12/20261223T06-yellowknife-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-06T20:22:47Z",
-    "forecast": -19.8,
-    "path": "receipts/2026-12/20261206T18-yellowknife-noaa-gfs.json"
+    "capture": "2026-12-23T13:42:12Z",
+    "forecast": -14.1,
+    "path": "receipts/2026-12/20261223T12-yellowknife-noaa-gfs.json"
    }
   }
  },
@@ -256,22 +256,22 @@
   "month": "2026-12",
   "day": 3,
   "period": "Overnight",
-  "eligible": 129,
+  "eligible": 133,
   "matched": 125,
   "sum_error": -205.5,
   "sum_absolute": 374.3,
   "largest_revision": {
-   "valid": "2026-12-20T06:00:00Z",
-   "change": 5.7,
+   "valid": "2026-12-26T09:00:00Z",
+   "change": 6.6,
    "before": {
-    "capture": "2026-12-17T00:02:45Z",
-    "forecast": -20.6,
-    "path": "receipts/2026-12/20261217T00-yellowknife-noaa-gfs.json"
+    "capture": "2026-12-23T08:23:21Z",
+    "forecast": -19.3,
+    "path": "receipts/2026-12/20261223T06-yellowknife-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-17T08:26:27Z",
-    "forecast": -14.9,
-    "path": "receipts/2026-12/20261217T06-yellowknife-noaa-gfs.json"
+    "capture": "2026-12-23T13:42:12Z",
+    "forecast": -12.7,
+    "path": "receipts/2026-12/20261223T12-yellowknife-noaa-gfs.json"
    }
   }
  },
@@ -325,7 +325,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Morning",
-  "eligible": 119,
+  "eligible": 123,
   "matched": 119,
   "sum_error": -125.2,
   "sum_absolute": 457.4,
@@ -348,7 +348,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Overnight",
-  "eligible": 121,
+  "eligible": 125,
   "matched": 117,
   "sum_error": -191.4,
   "sum_absolute": 462.8,
@@ -417,7 +417,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Morning",
-  "eligible": 111,
+  "eligible": 115,
   "matched": 111,
   "sum_error": -81.5,
   "sum_absolute": 510.5,
@@ -440,7 +440,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Overnight",
-  "eligible": 113,
+  "eligible": 117,
   "matched": 109,
   "sum_error": -176.8,
   "sum_absolute": 446.0,

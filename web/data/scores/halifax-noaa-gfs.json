@@ -486,22 +486,22 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 170,
+  "eligible": 173,
   "matched": 166,
   "sum_error": -29.5,
   "sum_absolute": 127.5,
   "largest_revision": {
-   "valid": "2026-12-08T03:00:00Z",
-   "change": -1.7,
+   "valid": "2026-12-24T00:00:00Z",
+   "change": -2.2,
    "before": {
-    "capture": "2026-12-07T20:21:51Z",
-    "forecast": 9.8,
-    "path": "receipts/2026-12/20261207T18-halifax-noaa-gfs.json"
+    "capture": "2026-12-22T20:21:18Z",
+    "forecast": -1.5,
+    "path": "receipts/2026-12/20261222T18-halifax-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-08T01:56:00Z",
-    "forecast": 8.1,
-    "path": "receipts/2026-12/20261208T00-halifax-noaa-gfs.json"
+    "capture": "2026-12-23T05:55:43Z",
+    "forecast": -3.7,
+    "path": "receipts/2026-12/20261223T00-halifax-noaa-gfs.json"
    }
   }
  },
@@ -578,7 +578,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 170,
+  "eligible": 174,
   "matched": 166,
   "sum_error": -18.8,
   "sum_absolute": 147.8,
@@ -670,7 +670,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 170,
+  "eligible": 174,
   "matched": 166,
   "sum_error": -17.7,
   "sum_absolute": 157.5,
@@ -762,7 +762,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 170,
+  "eligible": 174,
   "matched": 166,
   "sum_error": -45.9,
   "sum_absolute": 219.9,
@@ -854,7 +854,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Evening",
-  "eligible": 170,
+  "eligible": 174,
   "matched": 166,
   "sum_error": -79.9,
   "sum_absolute": 363.9,

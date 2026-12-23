@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 81,
+  "eligible": 85,
   "matched": 81,
   "sum_error": 50.21,
   "sum_absolute": 130.15,
@@ -118,22 +118,22 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 73,
+  "eligible": 77,
   "matched": 73,
   "sum_error": 23.71,
   "sum_absolute": 99.87,
   "largest_revision": {
-   "valid": "2026-12-21T03:00:00Z",
-   "change": 2.69,
+   "valid": "2026-12-24T03:00:00Z",
+   "change": 2.8,
    "before": {
-    "capture": "2026-12-19T08:25:09Z",
-    "forecast": -10.73,
-    "path": "receipts/2026-12/20261219T06-regina-openweather.json"
+    "capture": "2026-12-22T20:21:22Z",
+    "forecast": -18,
+    "path": "receipts/2026-12/20261222T18-regina-openweather.json"
    },
    "after": {
-    "capture": "2026-12-19T14:22:58Z",
-    "forecast": -8.04,
-    "path": "receipts/2026-12/20261219T12-regina-openweather.json"
+    "capture": "2026-12-23T02:25:14Z",
+    "forecast": -15.2,
+    "path": "receipts/2026-12/20261223T00-regina-openweather.json"
    }
   }
  },
@@ -210,7 +210,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 65,
+  "eligible": 69,
   "matched": 65,
   "sum_error": -7.42,
   "sum_absolute": 88.76,
@@ -302,7 +302,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 57,
+  "eligible": 61,
   "matched": 57,
   "sum_error": -5.64,
   "sum_absolute": 92.42,
@@ -376,17 +376,17 @@
   "sum_error": -60.82,
   "sum_absolute": 110.68,
   "largest_revision": {
-   "valid": "2026-12-21T21:00:00Z",
-   "change": 4.8,
+   "valid": "2026-12-27T18:00:00Z",
+   "change": 7.34,
    "before": {
-    "capture": "2026-12-17T08:25:20Z",
-    "forecast": -6.01,
-    "path": "receipts/2026-12/20261217T06-regina-openweather.json"
+    "capture": "2026-12-22T20:21:22Z",
+    "forecast": -10.62,
+    "path": "receipts/2026-12/20261222T18-regina-openweather.json"
    },
    "after": {
-    "capture": "2026-12-17T12:57:11Z",
-    "forecast": -1.21,
-    "path": "receipts/2026-12/20261217T12-regina-openweather.json"
+    "capture": "2026-12-23T02:25:14Z",
+    "forecast": -3.28,
+    "path": "receipts/2026-12/20261223T00-regina-openweather.json"
    }
   }
  },
@@ -394,7 +394,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Evening",
-  "eligible": 49,
+  "eligible": 53,
   "matched": 49,
   "sum_error": 18.31,
   "sum_absolute": 73.13,
@@ -422,17 +422,17 @@
   "sum_error": 21.91,
   "sum_absolute": 84.65,
   "largest_revision": {
-   "valid": "2026-12-18T15:00:00Z",
-   "change": 6.22,
+   "valid": "2026-12-27T12:00:00Z",
+   "change": 9.68,
    "before": {
-    "capture": "2026-12-13T20:23:33Z",
-    "forecast": -8.74,
-    "path": "receipts/2026-12/20261213T18-regina-openweather.json"
+    "capture": "2026-12-22T20:21:22Z",
+    "forecast": -15.61,
+    "path": "receipts/2026-12/20261222T18-regina-openweather.json"
    },
    "after": {
-    "capture": "2026-12-14T02:24:00Z",
-    "forecast": -2.52,
-    "path": "receipts/2026-12/20261214T00-regina-openweather.json"
+    "capture": "2026-12-23T02:25:14Z",
+    "forecast": -5.93,
+    "path": "receipts/2026-12/20261223T00-regina-openweather.json"
    }
   }
  },
@@ -445,17 +445,17 @@
   "sum_error": 58.71,
   "sum_absolute": 102.99,
   "largest_revision": {
-   "valid": "2026-12-25T09:00:00Z",
-   "change": 4.41,
+   "valid": "2026-12-27T09:00:00Z",
+   "change": 7.51,
    "before": {
-    "capture": "2026-12-20T20:25:49Z",
-    "forecast": -7.53,
-    "path": "receipts/2026-12/20261220T18-regina-openweather.json"
+    "capture": "2026-12-22T20:21:22Z",
+    "forecast": -14.53,
+    "path": "receipts/2026-12/20261222T18-regina-openweather.json"
    },
    "after": {
-    "capture": "2026-12-21T02:26:09Z",
-    "forecast": -3.12,
-    "path": "receipts/2026-12/20261221T00-regina-openweather.json"
+    "capture": "2026-12-23T02:25:14Z",
+    "forecast": -7.02,
+    "path": "receipts/2026-12/20261223T00-regina-openweather.json"
    }
   }
  }

@@ -54,17 +54,17 @@
   "sum_error": 44.65,
   "sum_absolute": 156.49,
   "largest_revision": {
-   "valid": "2026-12-13T15:00:00Z",
-   "change": -4.17,
+   "valid": "2026-12-24T12:00:00Z",
+   "change": -4.25,
    "before": {
-    "capture": "2026-12-13T08:23:39Z",
-    "forecast": -15.51,
-    "path": "receipts/2026-12/20261213T06-regina-openweather.json"
+    "capture": "2026-12-24T02:22:27Z",
+    "forecast": -15.98,
+    "path": "receipts/2026-12/20261224T00-regina-openweather.json"
    },
    "after": {
-    "capture": "2026-12-13T13:22:36Z",
-    "forecast": -19.68,
-    "path": "receipts/2026-12/20261213T12-regina-openweather.json"
+    "capture": "2026-12-24T08:25:22Z",
+    "forecast": -20.23,
+    "path": "receipts/2026-12/20261224T06-regina-openweather.json"
    }
   }
  },
@@ -72,22 +72,22 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 91,
+  "eligible": 95,
   "matched": 83,
   "sum_error": 88.39,
   "sum_absolute": 129.05,
   "largest_revision": {
-   "valid": "2026-12-14T09:00:00Z",
-   "change": -4.65,
+   "valid": "2026-12-24T09:00:00Z",
+   "change": -5.87,
    "before": {
-    "capture": "2026-12-14T02:24:00Z",
-    "forecast": -14.35,
-    "path": "receipts/2026-12/20261214T00-regina-openweather.json"
+    "capture": "2026-12-24T02:22:27Z",
+    "forecast": -15.96,
+    "path": "receipts/2026-12/20261224T00-regina-openweather.json"
    },
    "after": {
-    "capture": "2026-12-14T07:49:31Z",
-    "forecast": -19,
-    "path": "receipts/2026-12/20261214T06-regina-openweather.json"
+    "capture": "2026-12-24T08:25:22Z",
+    "forecast": -21.83,
+    "path": "receipts/2026-12/20261224T06-regina-openweather.json"
    }
   }
  },
@@ -164,7 +164,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Overnight",
-  "eligible": 83,
+  "eligible": 87,
   "matched": 75,
   "sum_error": 84.13,
   "sum_absolute": 133.19,
@@ -256,7 +256,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Overnight",
-  "eligible": 75,
+  "eligible": 79,
   "matched": 67,
   "sum_error": 38.08,
   "sum_absolute": 137.54,
@@ -348,7 +348,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Overnight",
-  "eligible": 67,
+  "eligible": 71,
   "matched": 59,
   "sum_error": 21.42,
   "sum_absolute": 131.82,
@@ -440,7 +440,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Overnight",
-  "eligible": 59,
+  "eligible": 63,
   "matched": 51,
   "sum_error": 42.17,
   "sum_absolute": 119.53,

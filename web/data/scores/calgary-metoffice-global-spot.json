@@ -54,17 +54,17 @@
   "sum_error": -3.09,
   "sum_absolute": 131.03,
   "largest_revision": {
-   "valid": "2026-12-23T15:00:00Z",
-   "change": 0.89,
+   "valid": "2026-12-24T15:00:00Z",
+   "change": 1.88,
    "before": {
-    "capture": "2026-12-23T02:24:22Z",
-    "forecast": -12.32,
-    "path": "receipts/2026-12/20261223T00-calgary-metoffice-global-spot.json"
+    "capture": "2026-12-24T02:22:24Z",
+    "forecast": -4.36,
+    "path": "receipts/2026-12/20261224T00-calgary-metoffice-global-spot.json"
    },
    "after": {
-    "capture": "2026-12-23T08:22:16Z",
-    "forecast": -11.43,
-    "path": "receipts/2026-12/20261223T06-calgary-metoffice-global-spot.json"
+    "capture": "2026-12-24T08:24:32Z",
+    "forecast": -2.48,
+    "path": "receipts/2026-12/20261224T06-calgary-metoffice-global-spot.json"
    }
   }
  },
@@ -72,7 +72,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 91,
+  "eligible": 95,
   "matched": 83,
   "sum_error": -32.74,
   "sum_absolute": 131.54,

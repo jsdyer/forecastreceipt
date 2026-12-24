@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 89,
+  "eligible": 93,
   "matched": 89,
   "sum_error": -264.41,
   "sum_absolute": 348.65,
@@ -118,7 +118,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 81,
+  "eligible": 85,
   "matched": 81,
   "sum_error": -298.66,
   "sum_absolute": 414.66,
@@ -210,7 +210,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 73,
+  "eligible": 77,
   "matched": 73,
   "sum_error": -236.88,
   "sum_absolute": 395.08,
@@ -261,17 +261,17 @@
   "sum_error": -257.79,
   "sum_absolute": 275.81,
   "largest_revision": {
-   "valid": "2026-12-19T09:00:00Z",
-   "change": -4.6,
+   "valid": "2026-12-26T09:00:00Z",
+   "change": 5.06,
    "before": {
-    "capture": "2026-12-16T08:23:13Z",
-    "forecast": -10.59,
-    "path": "receipts/2026-12/20261216T06-iqaluit-openweather.json"
+    "capture": "2026-12-23T20:24:05Z",
+    "forecast": -20.98,
+    "path": "receipts/2026-12/20261223T18-iqaluit-openweather.json"
    },
    "after": {
-    "capture": "2026-12-16T14:26:25Z",
-    "forecast": -15.19,
-    "path": "receipts/2026-12/20261216T12-iqaluit-openweather.json"
+    "capture": "2026-12-24T02:23:27Z",
+    "forecast": -15.92,
+    "path": "receipts/2026-12/20261224T00-iqaluit-openweather.json"
    }
   }
  },
@@ -302,7 +302,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 65,
+  "eligible": 69,
   "matched": 65,
   "sum_error": -27.11,
   "sum_absolute": 268.41,
@@ -394,7 +394,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Evening",
-  "eligible": 57,
+  "eligible": 61,
   "matched": 57,
   "sum_error": -143.8,
   "sum_absolute": 367.86,

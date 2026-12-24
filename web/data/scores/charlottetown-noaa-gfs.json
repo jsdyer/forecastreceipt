@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 146,
+  "eligible": 150,
   "matched": 146,
   "sum_error": 32.7,
   "sum_absolute": 170.7,
@@ -118,22 +118,22 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 139,
+  "eligible": 143,
   "matched": 139,
   "sum_error": 33.7,
   "sum_absolute": 173.7,
   "largest_revision": {
-   "valid": "2026-12-17T03:00:00Z",
-   "change": 6.8,
+   "valid": "2026-12-26T00:00:00Z",
+   "change": 7.4,
    "before": {
-    "capture": "2026-12-15T08:20:04Z",
-    "forecast": 4.4,
-    "path": "receipts/2026-12/20261215T06-charlottetown-noaa-gfs.json"
+    "capture": "2026-12-23T20:23:36Z",
+    "forecast": 2.7,
+    "path": "receipts/2026-12/20261223T18-charlottetown-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-15T14:23:29Z",
-    "forecast": 11.2,
-    "path": "receipts/2026-12/20261215T12-charlottetown-noaa-gfs.json"
+    "capture": "2026-12-24T02:23:01Z",
+    "forecast": 10.1,
+    "path": "receipts/2026-12/20261224T00-charlottetown-noaa-gfs.json"
    }
   }
  },
@@ -210,7 +210,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 131,
+  "eligible": 135,
   "matched": 131,
   "sum_error": 20.1,
   "sum_absolute": 165.7,
@@ -302,7 +302,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 123,
+  "eligible": 127,
   "matched": 123,
   "sum_error": 3.7,
   "sum_absolute": 179.3,
@@ -394,7 +394,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Evening",
-  "eligible": 115,
+  "eligible": 119,
   "matched": 115,
   "sum_error": -27.2,
   "sum_absolute": 229.4,

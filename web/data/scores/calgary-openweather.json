@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 89,
+  "eligible": 93,
   "matched": 89,
   "sum_error": -33.72,
   "sum_absolute": 169.88,
@@ -118,7 +118,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 81,
+  "eligible": 85,
   "matched": 81,
   "sum_error": -86.75,
   "sum_absolute": 224.03,
@@ -210,7 +210,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 73,
+  "eligible": 77,
   "matched": 73,
   "sum_error": -160.44,
   "sum_absolute": 182.3,
@@ -302,7 +302,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 65,
+  "eligible": 69,
   "matched": 65,
   "sum_error": -100.5,
   "sum_absolute": 122.34,
@@ -330,17 +330,17 @@
   "sum_error": -72.95,
   "sum_absolute": 121.53,
   "largest_revision": {
-   "valid": "2026-12-24T15:00:00Z",
-   "change": 5.07,
+   "valid": "2026-12-27T15:00:00Z",
+   "change": -6.55,
    "before": {
-    "capture": "2026-12-20T20:24:49Z",
-    "forecast": -5.52,
-    "path": "receipts/2026-12/20261220T18-calgary-openweather.json"
+    "capture": "2026-12-23T20:22:32Z",
+    "forecast": -1.54,
+    "path": "receipts/2026-12/20261223T18-calgary-openweather.json"
    },
    "after": {
-    "capture": "2026-12-21T02:25:41Z",
-    "forecast": -0.45,
-    "path": "receipts/2026-12/20261221T00-calgary-openweather.json"
+    "capture": "2026-12-24T02:22:24Z",
+    "forecast": -8.09,
+    "path": "receipts/2026-12/20261224T00-calgary-openweather.json"
    }
   }
  },
@@ -394,7 +394,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Evening",
-  "eligible": 57,
+  "eligible": 61,
   "matched": 57,
   "sum_error": -102.84,
   "sum_absolute": 123.06,

@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 146,
+  "eligible": 150,
   "matched": 146,
   "sum_error": 28.3,
   "sum_absolute": 207.1,
@@ -118,7 +118,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 139,
+  "eligible": 143,
   "matched": 139,
   "sum_error": 16.3,
   "sum_absolute": 218.1,
@@ -210,7 +210,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 131,
+  "eligible": 135,
   "matched": 131,
   "sum_error": 26.0,
   "sum_absolute": 225.2,
@@ -284,17 +284,17 @@
   "sum_error": 79.5,
   "sum_absolute": 163.3,
   "largest_revision": {
-   "valid": "2026-12-15T18:00:00Z",
-   "change": -2.7,
+   "valid": "2026-12-27T18:00:00Z",
+   "change": -3.0,
    "before": {
-    "capture": "2026-12-12T08:22:09Z",
-    "forecast": 8.0,
-    "path": "receipts/2026-12/20261212T06-montreal-noaa-gfs.json"
+    "capture": "2026-12-23T20:23:31Z",
+    "forecast": 4.7,
+    "path": "receipts/2026-12/20261223T18-montreal-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-12T14:23:39Z",
-    "forecast": 5.3,
-    "path": "receipts/2026-12/20261212T12-montreal-noaa-gfs.json"
+    "capture": "2026-12-24T02:22:36Z",
+    "forecast": 1.7,
+    "path": "receipts/2026-12/20261224T00-montreal-noaa-gfs.json"
    }
   }
  },
@@ -302,7 +302,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 123,
+  "eligible": 127,
   "matched": 123,
   "sum_error": 41.2,
   "sum_absolute": 217.0,
@@ -394,7 +394,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Evening",
-  "eligible": 115,
+  "eligible": 119,
   "matched": 115,
   "sum_error": 68.7,
   "sum_absolute": 214.7,

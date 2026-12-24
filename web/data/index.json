@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T08:33:54Z",
+ "checked": "2026-12-24T13:46:51Z",
  "stations": {
   "langley": {
    "name": "Langley Regional, BC",
@@ -103,79 +103,79 @@
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "ECCC refresh unavailable. Showing the last saved readings."
+   "observed": "Retrieved"
   },
   "halifax": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "ECCC refresh unavailable. Showing the last saved readings."
+   "observed": "Retrieved"
   },
   "calgary": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "ECCC refresh unavailable. Showing the last saved readings."
+   "observed": "Retrieved"
   },
   "regina": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "ECCC refresh unavailable. Showing the last saved readings."
+   "observed": "Retrieved"
   },
   "winnipeg": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "ECCC refresh unavailable. Showing the last saved readings."
+   "observed": "Retrieved"
   },
   "toronto": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "ECCC refresh unavailable. Showing the last saved readings."
+   "observed": "Retrieved"
   },
   "montreal": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "ECCC refresh unavailable. Showing the last saved readings."
+   "observed": "Retrieved"
   },
   "moncton": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "ECCC refresh unavailable. Showing the last saved readings."
+   "observed": "Retrieved"
   },
   "charlottetown": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "ECCC refresh unavailable. Showing the last saved readings."
+   "observed": "Retrieved"
   },
   "stjohns": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "ECCC refresh unavailable. Showing the last saved readings."
+   "observed": "Retrieved"
   },
   "whitehorse": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "ECCC refresh unavailable. Showing the last saved readings."
+   "observed": "Retrieved"
   },
   "yellowknife": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "ECCC refresh unavailable. Showing the last saved readings."
+   "observed": "Retrieved"
   },
   "iqaluit": {
    "noaa-gfs": "Captured for this six-hour window.",
    "openweather": "Captured for this six-hour window.",
    "metoffice-global-spot": "Captured for this six-hour window.",
-   "observed": "ECCC refresh unavailable. Showing the last saved readings."
+   "observed": "Retrieved"
   }
  },
  "receipts": [
@@ -17195,9 +17195,282 @@
    "capture": "2026-12-24T08:32:12Z",
    "count": 40,
    "path": "receipts/2026-12/20261224T06-yellowknife-openweather.json"
+  },
+  {
+   "station": "calgary",
+   "provider": "metoffice-global-spot",
+   "capture": "2026-12-24T13:46:34Z",
+   "count": 8,
+   "path": "receipts/2026-12/20261224T12-calgary-metoffice-global-spot.json"
+  },
+  {
+   "station": "calgary",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-24T13:46:33Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261224T12-calgary-noaa-gfs.json"
+  },
+  {
+   "station": "calgary",
+   "provider": "openweather",
+   "capture": "2026-12-24T13:46:33Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261224T12-calgary-openweather.json"
+  },
+  {
+   "station": "charlottetown",
+   "provider": "metoffice-global-spot",
+   "capture": "2026-12-24T13:46:43Z",
+   "count": 8,
+   "path": "receipts/2026-12/20261224T12-charlottetown-metoffice-global-spot.json"
+  },
+  {
+   "station": "charlottetown",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-24T13:46:42Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261224T12-charlottetown-noaa-gfs.json"
+  },
+  {
+   "station": "charlottetown",
+   "provider": "openweather",
+   "capture": "2026-12-24T13:46:42Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261224T12-charlottetown-openweather.json"
+  },
+  {
+   "station": "halifax",
+   "provider": "metoffice-global-spot",
+   "capture": "2026-12-24T13:46:32Z",
+   "count": 8,
+   "path": "receipts/2026-12/20261224T12-halifax-metoffice-global-spot.json"
+  },
+  {
+   "station": "halifax",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-24T13:46:32Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261224T12-halifax-noaa-gfs.json"
+  },
+  {
+   "station": "halifax",
+   "provider": "openweather",
+   "capture": "2026-12-24T13:46:32Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261224T12-halifax-openweather.json"
+  },
+  {
+   "station": "iqaluit",
+   "provider": "metoffice-global-spot",
+   "capture": "2026-12-24T13:46:50Z",
+   "count": 8,
+   "path": "receipts/2026-12/20261224T12-iqaluit-metoffice-global-spot.json"
+  },
+  {
+   "station": "iqaluit",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-24T13:46:50Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261224T12-iqaluit-noaa-gfs.json"
+  },
+  {
+   "station": "iqaluit",
+   "provider": "openweather",
+   "capture": "2026-12-24T13:46:50Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261224T12-iqaluit-openweather.json"
+  },
+  {
+   "station": "langley",
+   "provider": "metoffice-global-spot",
+   "capture": "2026-12-24T13:46:31Z",
+   "count": 8,
+   "path": "receipts/2026-12/20261224T12-langley-metoffice-global-spot.json"
+  },
+  {
+   "station": "langley",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-24T13:46:30Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261224T12-langley-noaa-gfs.json"
+  },
+  {
+   "station": "langley",
+   "provider": "openweather",
+   "capture": "2026-12-24T13:46:30Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261224T12-langley-openweather.json"
+  },
+  {
+   "station": "moncton",
+   "provider": "metoffice-global-spot",
+   "capture": "2026-12-24T13:46:41Z",
+   "count": 8,
+   "path": "receipts/2026-12/20261224T12-moncton-metoffice-global-spot.json"
+  },
+  {
+   "station": "moncton",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-24T13:46:41Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261224T12-moncton-noaa-gfs.json"
+  },
+  {
+   "station": "moncton",
+   "provider": "openweather",
+   "capture": "2026-12-24T13:46:41Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261224T12-moncton-openweather.json"
+  },
+  {
+   "station": "montreal",
+   "provider": "metoffice-global-spot",
+   "capture": "2026-12-24T13:46:39Z",
+   "count": 8,
+   "path": "receipts/2026-12/20261224T12-montreal-metoffice-global-spot.json"
+  },
+  {
+   "station": "montreal",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-24T13:46:39Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261224T12-montreal-noaa-gfs.json"
+  },
+  {
+   "station": "montreal",
+   "provider": "openweather",
+   "capture": "2026-12-24T13:46:39Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261224T12-montreal-openweather.json"
+  },
+  {
+   "station": "regina",
+   "provider": "metoffice-global-spot",
+   "capture": "2026-12-24T13:46:35Z",
+   "count": 8,
+   "path": "receipts/2026-12/20261224T12-regina-metoffice-global-spot.json"
+  },
+  {
+   "station": "regina",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-24T13:46:35Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261224T12-regina-noaa-gfs.json"
+  },
+  {
+   "station": "regina",
+   "provider": "openweather",
+   "capture": "2026-12-24T13:46:35Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261224T12-regina-openweather.json"
+  },
+  {
+   "station": "stjohns",
+   "provider": "metoffice-global-spot",
+   "capture": "2026-12-24T13:46:45Z",
+   "count": 8,
+   "path": "receipts/2026-12/20261224T12-stjohns-metoffice-global-spot.json"
+  },
+  {
+   "station": "stjohns",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-24T13:46:45Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261224T12-stjohns-noaa-gfs.json"
+  },
+  {
+   "station": "stjohns",
+   "provider": "openweather",
+   "capture": "2026-12-24T13:46:45Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261224T12-stjohns-openweather.json"
+  },
+  {
+   "station": "toronto",
+   "provider": "metoffice-global-spot",
+   "capture": "2026-12-24T13:46:38Z",
+   "count": 8,
+   "path": "receipts/2026-12/20261224T12-toronto-metoffice-global-spot.json"
+  },
+  {
+   "station": "toronto",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-24T13:46:38Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261224T12-toronto-noaa-gfs.json"
+  },
+  {
+   "station": "toronto",
+   "provider": "openweather",
+   "capture": "2026-12-24T13:46:38Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261224T12-toronto-openweather.json"
+  },
+  {
+   "station": "whitehorse",
+   "provider": "metoffice-global-spot",
+   "capture": "2026-12-24T13:46:47Z",
+   "count": 8,
+   "path": "receipts/2026-12/20261224T12-whitehorse-metoffice-global-spot.json"
+  },
+  {
+   "station": "whitehorse",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-24T13:46:46Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261224T12-whitehorse-noaa-gfs.json"
+  },
+  {
+   "station": "whitehorse",
+   "provider": "openweather",
+   "capture": "2026-12-24T13:46:46Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261224T12-whitehorse-openweather.json"
+  },
+  {
+   "station": "winnipeg",
+   "provider": "metoffice-global-spot",
+   "capture": "2026-12-24T13:46:37Z",
+   "count": 8,
+   "path": "receipts/2026-12/20261224T12-winnipeg-metoffice-global-spot.json"
+  },
+  {
+   "station": "winnipeg",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-24T13:46:36Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261224T12-winnipeg-noaa-gfs.json"
+  },
+  {
+   "station": "winnipeg",
+   "provider": "openweather",
+   "capture": "2026-12-24T13:46:36Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261224T12-winnipeg-openweather.json"
+  },
+  {
+   "station": "yellowknife",
+   "provider": "metoffice-global-spot",
+   "capture": "2026-12-24T13:46:49Z",
+   "count": 8,
+   "path": "receipts/2026-12/20261224T12-yellowknife-metoffice-global-spot.json"
+  },
+  {
+   "station": "yellowknife",
+   "provider": "noaa-gfs",
+   "capture": "2026-12-24T13:46:48Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261224T12-yellowknife-noaa-gfs.json"
+  },
+  {
+   "station": "yellowknife",
+   "provider": "openweather",
+   "capture": "2026-12-24T13:46:48Z",
+   "count": 40,
+   "path": "receipts/2026-12/20261224T12-yellowknife-openweather.json"
   }
  ],
  "first_capture": "2026-11-19T04:43:08Z",
- "last_capture": "2026-12-24T08:33:05Z",
- "forecast_points": 76440
+ "last_capture": "2026-12-24T13:46:50Z",
+ "forecast_points": 77584
 }

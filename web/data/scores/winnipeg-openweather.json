@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 97,
+  "eligible": 101,
   "matched": 97,
   "sum_error": 2.83,
   "sum_absolute": 117.89,
@@ -118,7 +118,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 89,
+  "eligible": 93,
   "matched": 89,
   "sum_error": -76.0,
   "sum_absolute": 118.68,
@@ -146,17 +146,17 @@
   "sum_error": 25.48,
   "sum_absolute": 89.6,
   "largest_revision": {
-   "valid": "2026-12-25T12:00:00Z",
-   "change": -2.79,
+   "valid": "2026-12-26T15:00:00Z",
+   "change": -3.36,
    "before": {
-    "capture": "2026-12-23T08:22:44Z",
-    "forecast": -13.69,
-    "path": "receipts/2026-12/20261223T06-winnipeg-openweather.json"
+    "capture": "2026-12-24T20:24:08Z",
+    "forecast": -7.18,
+    "path": "receipts/2026-12/20261224T18-winnipeg-openweather.json"
    },
    "after": {
-    "capture": "2026-12-23T13:41:35Z",
-    "forecast": -16.48,
-    "path": "receipts/2026-12/20261223T12-winnipeg-openweather.json"
+    "capture": "2026-12-25T02:20:27Z",
+    "forecast": -10.54,
+    "path": "receipts/2026-12/20261225T00-winnipeg-openweather.json"
    }
   }
  },
@@ -210,7 +210,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 81,
+  "eligible": 85,
   "matched": 81,
   "sum_error": -1.44,
   "sum_absolute": 148.14,
@@ -302,7 +302,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 73,
+  "eligible": 77,
   "matched": 73,
   "sum_error": -17.83,
   "sum_absolute": 141.19,
@@ -394,7 +394,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Evening",
-  "eligible": 65,
+  "eligible": 69,
   "matched": 65,
   "sum_error": -18.01,
   "sum_absolute": 177.99,

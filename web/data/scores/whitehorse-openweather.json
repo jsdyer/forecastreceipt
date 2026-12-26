@@ -72,7 +72,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 108,
+  "eligible": 116,
   "matched": 108,
   "sum_error": -425.6,
   "sum_absolute": 446.98,
@@ -146,17 +146,17 @@
   "sum_error": -646.91,
   "sum_absolute": 657.79,
   "largest_revision": {
-   "valid": "2026-12-19T18:00:00Z",
-   "change": 3.17,
+   "valid": "2026-12-27T18:00:00Z",
+   "change": -4.0,
    "before": {
-    "capture": "2026-12-18T02:33:38Z",
-    "forecast": -17.51,
-    "path": "receipts/2026-12/20261218T00-whitehorse-openweather.json"
+    "capture": "2026-12-26T08:23:34Z",
+    "forecast": -14.65,
+    "path": "receipts/2026-12/20261226T06-whitehorse-openweather.json"
    },
    "after": {
-    "capture": "2026-12-18T08:21:54Z",
-    "forecast": -14.34,
-    "path": "receipts/2026-12/20261218T06-whitehorse-openweather.json"
+    "capture": "2026-12-26T12:58:06Z",
+    "forecast": -18.65,
+    "path": "receipts/2026-12/20261226T12-whitehorse-openweather.json"
    }
   }
  },
@@ -164,7 +164,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Overnight",
-  "eligible": 100,
+  "eligible": 108,
   "matched": 100,
   "sum_error": -621.94,
   "sum_absolute": 621.94,
@@ -256,7 +256,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Overnight",
-  "eligible": 92,
+  "eligible": 100,
   "matched": 92,
   "sum_error": -621.6,
   "sum_absolute": 621.6,
@@ -307,17 +307,17 @@
   "sum_error": -543.76,
   "sum_absolute": 547.74,
   "largest_revision": {
-   "valid": "2026-12-16T03:00:00Z",
-   "change": -5.06,
+   "valid": "2026-12-30T06:00:00Z",
+   "change": -5.6,
    "before": {
-    "capture": "2026-12-12T04:31:09Z",
-    "forecast": -8.91,
-    "path": "receipts/2026-12/20261212T00-whitehorse-openweather.json"
+    "capture": "2026-12-26T08:23:34Z",
+    "forecast": -14.27,
+    "path": "receipts/2026-12/20261226T06-whitehorse-openweather.json"
    },
    "after": {
-    "capture": "2026-12-12T08:23:11Z",
-    "forecast": -13.97,
-    "path": "receipts/2026-12/20261212T06-whitehorse-openweather.json"
+    "capture": "2026-12-26T12:58:06Z",
+    "forecast": -19.87,
+    "path": "receipts/2026-12/20261226T12-whitehorse-openweather.json"
    }
   }
  },
@@ -348,7 +348,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Overnight",
-  "eligible": 84,
+  "eligible": 92,
   "matched": 84,
   "sum_error": -539.11,
   "sum_absolute": 539.11,
@@ -440,7 +440,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Overnight",
-  "eligible": 76,
+  "eligible": 84,
   "matched": 76,
   "sum_error": -449.27,
   "sum_absolute": 449.29,

@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 163,
+  "eligible": 167,
   "matched": 163,
   "sum_error": -481.3,
   "sum_absolute": 591.5,
@@ -118,7 +118,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 155,
+  "eligible": 159,
   "matched": 155,
   "sum_error": -432.8,
   "sum_absolute": 597.0,
@@ -210,7 +210,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 146,
+  "eligible": 150,
   "matched": 146,
   "sum_error": -402.3,
   "sum_absolute": 607.5,
@@ -302,7 +302,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 139,
+  "eligible": 143,
   "matched": 139,
   "sum_error": -160.8,
   "sum_absolute": 573.4,
@@ -394,7 +394,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Evening",
-  "eligible": 131,
+  "eligible": 135,
   "matched": 131,
   "sum_error": -355.5,
   "sum_absolute": 775.9,
@@ -422,17 +422,17 @@
   "sum_error": -323.0,
   "sum_absolute": 729.4,
   "largest_revision": {
-   "valid": "2026-12-26T12:00:00Z",
-   "change": -8.2,
+   "valid": "2026-12-30T15:00:00Z",
+   "change": -8.8,
    "before": {
-    "capture": "2026-12-22T00:32:03Z",
-    "forecast": -13.4,
-    "path": "receipts/2026-12/20261222T00-iqaluit-noaa-gfs.json"
+    "capture": "2026-12-25T20:22:19Z",
+    "forecast": -13.2,
+    "path": "receipts/2026-12/20261225T18-iqaluit-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-22T08:27:26Z",
-    "forecast": -21.6,
-    "path": "receipts/2026-12/20261222T06-iqaluit-noaa-gfs.json"
+    "capture": "2026-12-26T02:23:14Z",
+    "forecast": -22.0,
+    "path": "receipts/2026-12/20261226T00-iqaluit-noaa-gfs.json"
    }
   }
  },

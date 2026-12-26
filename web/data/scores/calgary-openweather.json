@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 105,
+  "eligible": 109,
   "matched": 105,
   "sum_error": -45.13,
   "sum_absolute": 209.37,
@@ -100,17 +100,17 @@
   "sum_error": -79.44,
   "sum_absolute": 218.04,
   "largest_revision": {
-   "valid": "2026-12-20T18:00:00Z",
-   "change": -5.64,
+   "valid": "2026-12-27T18:00:00Z",
+   "change": 6.99,
    "before": {
-    "capture": "2026-12-19T02:20:23Z",
-    "forecast": -2.2,
-    "path": "receipts/2026-12/20261219T00-calgary-openweather.json"
+    "capture": "2026-12-25T20:20:43Z",
+    "forecast": -2.78,
+    "path": "receipts/2026-12/20261225T18-calgary-openweather.json"
    },
    "after": {
-    "capture": "2026-12-19T08:24:42Z",
-    "forecast": -7.84,
-    "path": "receipts/2026-12/20261219T06-calgary-openweather.json"
+    "capture": "2026-12-26T02:21:32Z",
+    "forecast": 4.21,
+    "path": "receipts/2026-12/20261226T00-calgary-openweather.json"
    }
   }
  },
@@ -118,7 +118,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 97,
+  "eligible": 101,
   "matched": 97,
   "sum_error": -104.95,
   "sum_absolute": 271.17,
@@ -169,17 +169,17 @@
   "sum_error": -45.24,
   "sum_absolute": 170.56,
   "largest_revision": {
-   "valid": "2026-12-21T09:00:00Z",
-   "change": 4.76,
+   "valid": "2026-12-27T09:00:00Z",
+   "change": 7.66,
    "before": {
-    "capture": "2026-12-19T20:22:26Z",
-    "forecast": -9.4,
-    "path": "receipts/2026-12/20261219T18-calgary-openweather.json"
+    "capture": "2026-12-25T20:20:43Z",
+    "forecast": -3.55,
+    "path": "receipts/2026-12/20261225T18-calgary-openweather.json"
    },
    "after": {
-    "capture": "2026-12-20T02:26:37Z",
-    "forecast": -4.64,
-    "path": "receipts/2026-12/20261220T00-calgary-openweather.json"
+    "capture": "2026-12-26T02:21:32Z",
+    "forecast": 4.11,
+    "path": "receipts/2026-12/20261226T00-calgary-openweather.json"
    }
   }
  },
@@ -210,7 +210,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 89,
+  "eligible": 93,
   "matched": 89,
   "sum_error": -176.18,
   "sum_absolute": 231.32,
@@ -302,7 +302,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 81,
+  "eligible": 85,
   "matched": 81,
   "sum_error": -148.36,
   "sum_absolute": 174.4,
@@ -394,7 +394,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Evening",
-  "eligible": 73,
+  "eligible": 77,
   "matched": 73,
   "sum_error": -143.71,
   "sum_absolute": 174.93,

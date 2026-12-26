@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 163,
+  "eligible": 167,
   "matched": 163,
   "sum_error": 114.2,
   "sum_absolute": 259.2,
@@ -118,7 +118,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 155,
+  "eligible": 159,
   "matched": 155,
   "sum_error": 66.8,
   "sum_absolute": 266.0,
@@ -193,16 +193,16 @@
   "sum_absolute": 241.4,
   "largest_revision": {
    "valid": "2026-12-28T18:00:00Z",
-   "change": -3.6,
+   "change": 3.8,
    "before": {
-    "capture": "2026-12-25T13:39:45Z",
-    "forecast": -8.7,
-    "path": "receipts/2026-12/20261225T12-regina-noaa-gfs.json"
-   },
-   "after": {
     "capture": "2026-12-25T20:20:44Z",
     "forecast": -12.3,
     "path": "receipts/2026-12/20261225T18-regina-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-26T02:21:34Z",
+    "forecast": -8.5,
+    "path": "receipts/2026-12/20261226T00-regina-noaa-gfs.json"
    }
   }
  },
@@ -210,7 +210,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 146,
+  "eligible": 150,
   "matched": 146,
   "sum_error": 99.4,
   "sum_absolute": 262.2,
@@ -302,7 +302,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 139,
+  "eligible": 143,
   "matched": 139,
   "sum_error": 52.4,
   "sum_absolute": 344.6,
@@ -394,7 +394,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Evening",
-  "eligible": 131,
+  "eligible": 135,
   "matched": 131,
   "sum_error": 27.1,
   "sum_absolute": 399.5,

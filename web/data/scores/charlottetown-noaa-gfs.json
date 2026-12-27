@@ -72,7 +72,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 173,
+  "eligible": 177,
   "matched": 165,
   "sum_error": 50.8,
   "sum_absolute": 176.4,
@@ -164,7 +164,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Overnight",
-  "eligible": 165,
+  "eligible": 169,
   "matched": 157,
   "sum_error": 49.6,
   "sum_absolute": 181.8,
@@ -256,7 +256,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Overnight",
-  "eligible": 157,
+  "eligible": 161,
   "matched": 149,
   "sum_error": 27.5,
   "sum_absolute": 235.1,
@@ -348,7 +348,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Overnight",
-  "eligible": 149,
+  "eligible": 153,
   "matched": 141,
   "sum_error": -27.3,
   "sum_absolute": 270.3,
@@ -440,7 +440,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Overnight",
-  "eligible": 141,
+  "eligible": 145,
   "matched": 133,
   "sum_error": 10.2,
   "sum_absolute": 306.2,
@@ -458,5 +458,15 @@
     "path": "receipts/2026-12/20261213T12-charlottetown-noaa-gfs.json"
    }
   }
+ },
+ {
+  "month": "2027-01",
+  "day": 5,
+  "period": "Overnight",
+  "eligible": 0,
+  "matched": 0,
+  "sum_error": 0,
+  "sum_absolute": 0,
+  "largest_revision": null
  }
 ]

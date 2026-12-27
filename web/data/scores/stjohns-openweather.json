@@ -72,7 +72,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 115,
+  "eligible": 119,
   "matched": 107,
   "sum_error": -8.97,
   "sum_absolute": 128.81,
@@ -164,7 +164,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Overnight",
-  "eligible": 107,
+  "eligible": 111,
   "matched": 99,
   "sum_error": 10.48,
   "sum_absolute": 147.24,
@@ -256,7 +256,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Overnight",
-  "eligible": 99,
+  "eligible": 103,
   "matched": 91,
   "sum_error": -2.24,
   "sum_absolute": 146.68,
@@ -348,7 +348,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Overnight",
-  "eligible": 91,
+  "eligible": 95,
   "matched": 83,
   "sum_error": -27.85,
   "sum_absolute": 143.45,
@@ -440,7 +440,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Overnight",
-  "eligible": 83,
+  "eligible": 87,
   "matched": 75,
   "sum_error": -33.44,
   "sum_absolute": 139.14,
@@ -458,5 +458,15 @@
     "path": "receipts/2026-12/20261212T18-stjohns-openweather.json"
    }
   }
+ },
+ {
+  "month": "2027-01",
+  "day": 5,
+  "period": "Overnight",
+  "eligible": 0,
+  "matched": 0,
+  "sum_error": 0,
+  "sum_absolute": 0,
+  "largest_revision": null
  }
 ]

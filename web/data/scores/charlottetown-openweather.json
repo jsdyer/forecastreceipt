@@ -72,7 +72,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 115,
+  "eligible": 119,
   "matched": 107,
   "sum_error": 85.57,
   "sum_absolute": 153.17,
@@ -164,7 +164,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Overnight",
-  "eligible": 107,
+  "eligible": 111,
   "matched": 99,
   "sum_error": 41.6,
   "sum_absolute": 165.56,
@@ -256,7 +256,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Overnight",
-  "eligible": 99,
+  "eligible": 103,
   "matched": 91,
   "sum_error": -58.71,
   "sum_absolute": 170.79,
@@ -348,7 +348,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Overnight",
-  "eligible": 91,
+  "eligible": 95,
   "matched": 83,
   "sum_error": -74.48,
   "sum_absolute": 199.6,
@@ -422,17 +422,17 @@
   "sum_error": -26.27,
   "sum_absolute": 143.67,
   "largest_revision": {
-   "valid": "2026-12-24T12:00:00Z",
-   "change": -2.81,
+   "valid": "2026-12-31T12:00:00Z",
+   "change": 3.33,
    "before": {
-    "capture": "2026-12-19T20:23:58Z",
-    "forecast": 1.61,
-    "path": "receipts/2026-12/20261219T18-charlottetown-openweather.json"
+    "capture": "2026-12-27T02:24:11Z",
+    "forecast": -4.56,
+    "path": "receipts/2026-12/20261227T00-charlottetown-openweather.json"
    },
    "after": {
-    "capture": "2026-12-20T02:31:39Z",
-    "forecast": -1.2,
-    "path": "receipts/2026-12/20261220T00-charlottetown-openweather.json"
+    "capture": "2026-12-27T08:21:10Z",
+    "forecast": -1.23,
+    "path": "receipts/2026-12/20261227T06-charlottetown-openweather.json"
    }
   }
  },
@@ -440,7 +440,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Overnight",
-  "eligible": 83,
+  "eligible": 87,
   "matched": 75,
   "sum_error": -66.0,
   "sum_absolute": 174.44,
@@ -458,5 +458,15 @@
     "path": "receipts/2026-12/20261213T18-charlottetown-openweather.json"
    }
   }
+ },
+ {
+  "month": "2027-01",
+  "day": 5,
+  "period": "Overnight",
+  "eligible": 0,
+  "matched": 0,
+  "sum_error": 0,
+  "sum_absolute": 0,
+  "largest_revision": null
  }
 ]

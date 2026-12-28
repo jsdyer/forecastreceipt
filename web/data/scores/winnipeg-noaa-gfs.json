@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 179,
+  "eligible": 183,
   "matched": 179,
   "sum_error": -101.9,
   "sum_absolute": 195.9,
@@ -118,7 +118,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 171,
+  "eligible": 175,
   "matched": 171,
   "sum_error": -146.5,
   "sum_absolute": 229.1,
@@ -210,7 +210,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 163,
+  "eligible": 167,
   "matched": 163,
   "sum_error": -159.9,
   "sum_absolute": 293.5,
@@ -302,7 +302,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 155,
+  "eligible": 159,
   "matched": 155,
   "sum_error": -185.5,
   "sum_absolute": 372.5,
@@ -394,7 +394,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Evening",
-  "eligible": 146,
+  "eligible": 150,
   "matched": 146,
   "sum_error": -203.5,
   "sum_absolute": 458.9,
@@ -467,6 +467,29 @@
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
+  "largest_revision": {
+   "valid": "2027-01-01T18:00:00Z",
+   "change": -1.2,
+   "before": {
+    "capture": "2026-12-27T20:20:38Z",
+    "forecast": 0.2,
+    "path": "receipts/2026-12/20261227T18-winnipeg-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-28T02:22:51Z",
+    "forecast": -1.0,
+    "path": "receipts/2026-12/20261228T00-winnipeg-noaa-gfs.json"
+   }
+  }
+ },
+ {
+  "month": "2027-01",
+  "day": 5,
+  "period": "Evening",
+  "eligible": 0,
+  "matched": 0,
+  "sum_error": 0,
+  "sum_absolute": 0,
   "largest_revision": null
  },
  {
@@ -478,17 +501,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-01T12:00:00Z",
-   "change": 3.9,
+   "valid": "2027-01-01T15:00:00Z",
+   "change": -5.6,
    "before": {
-    "capture": "2026-12-27T13:08:54Z",
-    "forecast": -4.3,
-    "path": "receipts/2026-12/20261227T12-winnipeg-noaa-gfs.json"
+    "capture": "2026-12-27T20:20:38Z",
+    "forecast": -0.3,
+    "path": "receipts/2026-12/20261227T18-winnipeg-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-27T20:20:38Z",
-    "forecast": -0.4,
-    "path": "receipts/2026-12/20261227T18-winnipeg-noaa-gfs.json"
+    "capture": "2026-12-28T02:22:51Z",
+    "forecast": -5.9,
+    "path": "receipts/2026-12/20261228T00-winnipeg-noaa-gfs.json"
    }
   }
  },

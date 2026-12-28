@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 121,
+  "eligible": 125,
   "matched": 121,
   "sum_error": -0.0,
   "sum_absolute": 132.86,
@@ -118,7 +118,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 113,
+  "eligible": 117,
   "matched": 113,
   "sum_error": -100.16,
   "sum_absolute": 146.02,
@@ -210,7 +210,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 105,
+  "eligible": 109,
   "matched": 105,
   "sum_error": -50.51,
   "sum_absolute": 197.73,
@@ -302,7 +302,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 97,
+  "eligible": 101,
   "matched": 97,
   "sum_error": -94.59,
   "sum_absolute": 217.95,
@@ -394,7 +394,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Evening",
-  "eligible": 89,
+  "eligible": 93,
   "matched": 89,
   "sum_error": -75.23,
   "sum_absolute": 253.23,
@@ -467,6 +467,29 @@
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
+  "largest_revision": {
+   "valid": "2027-01-01T18:00:00Z",
+   "change": 1.75,
+   "before": {
+    "capture": "2026-12-27T20:20:38Z",
+    "forecast": -7.15,
+    "path": "receipts/2026-12/20261227T18-winnipeg-openweather.json"
+   },
+   "after": {
+    "capture": "2026-12-28T02:22:51Z",
+    "forecast": -5.4,
+    "path": "receipts/2026-12/20261228T00-winnipeg-openweather.json"
+   }
+  }
+ },
+ {
+  "month": "2027-01",
+  "day": 5,
+  "period": "Evening",
+  "eligible": 0,
+  "matched": 0,
+  "sum_error": 0,
+  "sum_absolute": 0,
   "largest_revision": null
  },
  {
@@ -478,17 +501,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-01T12:00:00Z",
-   "change": 0.87,
+   "valid": "2027-01-01T15:00:00Z",
+   "change": 1.66,
    "before": {
-    "capture": "2026-12-27T13:08:54Z",
-    "forecast": -7.64,
-    "path": "receipts/2026-12/20261227T12-winnipeg-openweather.json"
+    "capture": "2026-12-27T20:20:38Z",
+    "forecast": -8.09,
+    "path": "receipts/2026-12/20261227T18-winnipeg-openweather.json"
    },
    "after": {
-    "capture": "2026-12-27T20:20:38Z",
-    "forecast": -6.77,
-    "path": "receipts/2026-12/20261227T18-winnipeg-openweather.json"
+    "capture": "2026-12-28T02:22:51Z",
+    "forecast": -6.43,
+    "path": "receipts/2026-12/20261228T00-winnipeg-openweather.json"
    }
   }
  },

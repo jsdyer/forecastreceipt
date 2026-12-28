@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 183,
+  "eligible": 187,
   "matched": 179,
   "sum_error": -101.9,
   "sum_absolute": 195.9,
@@ -72,7 +72,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 181,
+  "eligible": 185,
   "matched": 173,
   "sum_error": -26.7,
   "sum_absolute": 259.3,
@@ -118,7 +118,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 175,
+  "eligible": 179,
   "matched": 171,
   "sum_error": -146.5,
   "sum_absolute": 229.1,
@@ -164,7 +164,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Overnight",
-  "eligible": 173,
+  "eligible": 177,
   "matched": 165,
   "sum_error": -32.0,
   "sum_absolute": 275.4,
@@ -210,7 +210,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 167,
+  "eligible": 171,
   "matched": 163,
   "sum_error": -159.9,
   "sum_absolute": 293.5,
@@ -256,7 +256,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Overnight",
-  "eligible": 165,
+  "eligible": 169,
   "matched": 157,
   "sum_error": -35.4,
   "sum_absolute": 280.8,
@@ -302,7 +302,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 159,
+  "eligible": 163,
   "matched": 155,
   "sum_error": -185.5,
   "sum_absolute": 372.5,
@@ -348,7 +348,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Overnight",
-  "eligible": 157,
+  "eligible": 161,
   "matched": 149,
   "sum_error": -51.5,
   "sum_absolute": 316.3,
@@ -394,7 +394,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Evening",
-  "eligible": 150,
+  "eligible": 155,
   "matched": 146,
   "sum_error": -203.5,
   "sum_absolute": 458.9,
@@ -440,7 +440,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Overnight",
-  "eligible": 149,
+  "eligible": 153,
   "matched": 141,
   "sum_error": -52.8,
   "sum_absolute": 394.6,
@@ -456,6 +456,29 @@
     "capture": "2026-12-26T02:22:02Z",
     "forecast": -9.1,
     "path": "receipts/2026-12/20261226T00-winnipeg-noaa-gfs.json"
+   }
+  }
+ },
+ {
+  "month": "2027-01",
+  "day": 4,
+  "period": "Overnight",
+  "eligible": 0,
+  "matched": 0,
+  "sum_error": 0,
+  "sum_absolute": 0,
+  "largest_revision": {
+   "valid": "2027-01-01T06:00:00Z",
+   "change": 0.5,
+   "before": {
+    "capture": "2026-12-28T02:22:51Z",
+    "forecast": -2.9,
+    "path": "receipts/2026-12/20261228T00-winnipeg-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-28T06:17:45Z",
+    "forecast": -2.4,
+    "path": "receipts/2026-12/20261228T06-winnipeg-noaa-gfs.json"
    }
   }
  },
@@ -490,7 +513,20 @@
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2027-01-02T00:00:00Z",
+   "change": 3.2,
+   "before": {
+    "capture": "2026-12-28T02:22:51Z",
+    "forecast": -7.1,
+    "path": "receipts/2026-12/20261228T00-winnipeg-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-28T06:17:45Z",
+    "forecast": -3.9,
+    "path": "receipts/2026-12/20261228T06-winnipeg-noaa-gfs.json"
+   }
+  }
  },
  {
   "month": "2027-01",

@@ -49,7 +49,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Morning",
-  "eligible": 126,
+  "eligible": 134,
   "matched": 126,
   "sum_error": 105.15,
   "sum_absolute": 209.97,
@@ -141,7 +141,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Morning",
-  "eligible": 118,
+  "eligible": 126,
   "matched": 118,
   "sum_error": 86.68,
   "sum_absolute": 188.7,
@@ -233,7 +233,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Morning",
-  "eligible": 110,
+  "eligible": 118,
   "matched": 110,
   "sum_error": -22.77,
   "sum_absolute": 159.47,
@@ -325,7 +325,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Morning",
-  "eligible": 102,
+  "eligible": 110,
   "matched": 102,
   "sum_error": -60.82,
   "sum_absolute": 158.26,
@@ -417,7 +417,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Morning",
-  "eligible": 94,
+  "eligible": 102,
   "matched": 94,
   "sum_error": -71.47,
   "sum_absolute": 172.21,
@@ -456,6 +456,29 @@
     "capture": "2026-12-27T02:23:42Z",
     "forecast": 4.62,
     "path": "receipts/2026-12/20261227T00-langley-openweather.json"
+   }
+  }
+ },
+ {
+  "month": "2027-01",
+  "day": 4,
+  "period": "Morning",
+  "eligible": 0,
+  "matched": 0,
+  "sum_error": 0,
+  "sum_absolute": 0,
+  "largest_revision": {
+   "valid": "2027-01-01T15:00:00Z",
+   "change": 0.0,
+   "before": {
+    "capture": "2026-12-28T14:19:56Z",
+    "forecast": 0.2,
+    "path": "receipts/2026-12/20261228T12-langley-openweather.json"
+   },
+   "after": {
+    "capture": "2026-12-28T20:21:06Z",
+    "forecast": 0.2,
+    "path": "receipts/2026-12/20261228T18-langley-openweather.json"
    }
   }
  },

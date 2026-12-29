@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 129,
+  "eligible": 133,
   "matched": 129,
   "sum_error": 42.9,
   "sum_absolute": 137.02,
@@ -118,7 +118,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 121,
+  "eligible": 125,
   "matched": 121,
   "sum_error": -78.16,
   "sum_absolute": 152.14,
@@ -210,7 +210,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 113,
+  "eligible": 117,
   "matched": 113,
   "sum_error": -113.81,
   "sum_absolute": 160.67,
@@ -302,7 +302,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 105,
+  "eligible": 109,
   "matched": 105,
   "sum_error": -145.02,
   "sum_absolute": 158.8,
@@ -394,7 +394,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Evening",
-  "eligible": 97,
+  "eligible": 101,
   "matched": 97,
   "sum_error": -135.18,
   "sum_absolute": 169.34,
@@ -469,16 +469,39 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2027-01-01T18:00:00Z",
-   "change": 0.0,
+   "change": 1.11,
    "before": {
-    "capture": "2026-12-28T14:20:31Z",
-    "forecast": 1.78,
-    "path": "receipts/2026-12/20261228T12-toronto-openweather.json"
-   },
-   "after": {
     "capture": "2026-12-28T20:21:40Z",
     "forecast": 1.78,
     "path": "receipts/2026-12/20261228T18-toronto-openweather.json"
+   },
+   "after": {
+    "capture": "2026-12-29T02:22:32Z",
+    "forecast": 2.89,
+    "path": "receipts/2026-12/20261229T00-toronto-openweather.json"
+   }
+  }
+ },
+ {
+  "month": "2027-01",
+  "day": 4,
+  "period": "Evening",
+  "eligible": 0,
+  "matched": 0,
+  "sum_error": 0,
+  "sum_absolute": 0,
+  "largest_revision": {
+   "valid": "2027-01-02T00:00:00Z",
+   "change": 1.06,
+   "before": {
+    "capture": "2026-12-28T20:21:40Z",
+    "forecast": -0.36,
+    "path": "receipts/2026-12/20261228T18-toronto-openweather.json"
+   },
+   "after": {
+    "capture": "2026-12-29T02:22:32Z",
+    "forecast": 0.7,
+    "path": "receipts/2026-12/20261229T00-toronto-openweather.json"
    }
   }
  },
@@ -583,17 +606,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-01T15:00:00Z",
-   "change": -2.49,
+   "valid": "2027-01-02T12:00:00Z",
+   "change": 3.12,
    "before": {
-    "capture": "2026-12-27T20:21:06Z",
-    "forecast": 0.91,
-    "path": "receipts/2026-12/20261227T18-toronto-openweather.json"
+    "capture": "2026-12-28T20:21:40Z",
+    "forecast": -5.02,
+    "path": "receipts/2026-12/20261228T18-toronto-openweather.json"
    },
    "after": {
-    "capture": "2026-12-28T02:22:53Z",
-    "forecast": -1.58,
-    "path": "receipts/2026-12/20261228T00-toronto-openweather.json"
+    "capture": "2026-12-29T02:22:32Z",
+    "forecast": -1.9,
+    "path": "receipts/2026-12/20261229T00-toronto-openweather.json"
    }
   }
  },

@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 129,
+  "eligible": 133,
   "matched": 129,
   "sum_error": 7.43,
   "sum_absolute": 150.55,
@@ -118,7 +118,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 121,
+  "eligible": 125,
   "matched": 121,
   "sum_error": -121.6,
   "sum_absolute": 180.0,
@@ -210,7 +210,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 113,
+  "eligible": 117,
   "matched": 113,
   "sum_error": -148.0,
   "sum_absolute": 183.16,
@@ -302,7 +302,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 105,
+  "eligible": 109,
   "matched": 105,
   "sum_error": -94.12,
   "sum_absolute": 150.88,
@@ -394,7 +394,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Evening",
-  "eligible": 97,
+  "eligible": 101,
   "matched": 97,
   "sum_error": -121.54,
   "sum_absolute": 187.64,
@@ -469,16 +469,39 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2027-01-01T18:00:00Z",
-   "change": 0,
+   "change": -2.09,
    "before": {
-    "capture": "2026-12-28T14:19:58Z",
-    "forecast": 2,
-    "path": "receipts/2026-12/20261228T12-halifax-openweather.json"
-   },
-   "after": {
     "capture": "2026-12-28T20:21:08Z",
     "forecast": 2,
     "path": "receipts/2026-12/20261228T18-halifax-openweather.json"
+   },
+   "after": {
+    "capture": "2026-12-29T02:21:31Z",
+    "forecast": -0.09,
+    "path": "receipts/2026-12/20261229T00-halifax-openweather.json"
+   }
+  }
+ },
+ {
+  "month": "2027-01",
+  "day": 4,
+  "period": "Evening",
+  "eligible": 0,
+  "matched": 0,
+  "sum_error": 0,
+  "sum_absolute": 0,
+  "largest_revision": {
+   "valid": "2027-01-02T00:00:00Z",
+   "change": -0.99,
+   "before": {
+    "capture": "2026-12-28T20:21:08Z",
+    "forecast": -2.39,
+    "path": "receipts/2026-12/20261228T18-halifax-openweather.json"
+   },
+   "after": {
+    "capture": "2026-12-29T02:21:31Z",
+    "forecast": -3.38,
+    "path": "receipts/2026-12/20261229T00-halifax-openweather.json"
    }
   }
  },
@@ -491,17 +514,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-01T12:00:00Z",
-   "change": -0.66,
+   "valid": "2027-01-01T15:00:00Z",
+   "change": -1.71,
    "before": {
-    "capture": "2026-12-28T06:17:15Z",
-    "forecast": -2.82,
-    "path": "receipts/2026-12/20261228T06-halifax-openweather.json"
+    "capture": "2026-12-28T20:21:08Z",
+    "forecast": -0.1,
+    "path": "receipts/2026-12/20261228T18-halifax-openweather.json"
    },
    "after": {
-    "capture": "2026-12-28T14:19:58Z",
-    "forecast": -3.48,
-    "path": "receipts/2026-12/20261228T12-halifax-openweather.json"
+    "capture": "2026-12-29T02:21:31Z",
+    "forecast": -1.81,
+    "path": "receipts/2026-12/20261229T00-halifax-openweather.json"
    }
   }
  },
@@ -515,16 +538,16 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2027-01-01T09:00:00Z",
-   "change": -0.15,
+   "change": 0.96,
    "before": {
-    "capture": "2026-12-28T06:17:15Z",
-    "forecast": -3.44,
-    "path": "receipts/2026-12/20261228T06-halifax-openweather.json"
+    "capture": "2026-12-28T20:21:08Z",
+    "forecast": -3.59,
+    "path": "receipts/2026-12/20261228T18-halifax-openweather.json"
    },
    "after": {
-    "capture": "2026-12-28T14:19:58Z",
-    "forecast": -3.59,
-    "path": "receipts/2026-12/20261228T12-halifax-openweather.json"
+    "capture": "2026-12-29T02:21:31Z",
+    "forecast": -2.63,
+    "path": "receipts/2026-12/20261229T00-halifax-openweather.json"
    }
   }
  },
@@ -537,17 +560,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-01T18:00:00Z",
-   "change": -2.98,
+   "valid": "2027-01-02T18:00:00Z",
+   "change": -4.31,
    "before": {
-    "capture": "2026-12-27T20:20:05Z",
-    "forecast": 2.73,
-    "path": "receipts/2026-12/20261227T18-halifax-openweather.json"
+    "capture": "2026-12-28T20:21:08Z",
+    "forecast": 2.31,
+    "path": "receipts/2026-12/20261228T18-halifax-openweather.json"
    },
    "after": {
-    "capture": "2026-12-28T02:22:20Z",
-    "forecast": -0.25,
-    "path": "receipts/2026-12/20261228T00-halifax-openweather.json"
+    "capture": "2026-12-29T02:21:31Z",
+    "forecast": -2,
+    "path": "receipts/2026-12/20261229T00-halifax-openweather.json"
    }
   }
  },
@@ -583,17 +606,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-01T15:00:00Z",
-   "change": -1.76,
+   "valid": "2027-01-02T15:00:00Z",
+   "change": -3.04,
    "before": {
-    "capture": "2026-12-27T20:20:05Z",
-    "forecast": 0.35,
-    "path": "receipts/2026-12/20261227T18-halifax-openweather.json"
+    "capture": "2026-12-28T20:21:08Z",
+    "forecast": 0.42,
+    "path": "receipts/2026-12/20261228T18-halifax-openweather.json"
    },
    "after": {
-    "capture": "2026-12-28T02:22:20Z",
-    "forecast": -1.41,
-    "path": "receipts/2026-12/20261228T00-halifax-openweather.json"
+    "capture": "2026-12-29T02:21:31Z",
+    "forecast": -2.62,
+    "path": "receipts/2026-12/20261229T00-halifax-openweather.json"
    }
   }
  },

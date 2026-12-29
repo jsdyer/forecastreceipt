@@ -486,7 +486,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 214,
+  "eligible": 218,
   "matched": 214,
   "sum_error": -55.5,
   "sum_absolute": 163.1,
@@ -578,7 +578,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 214,
+  "eligible": 218,
   "matched": 214,
   "sum_error": -31.2,
   "sum_absolute": 176.0,
@@ -670,7 +670,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 214,
+  "eligible": 218,
   "matched": 214,
   "sum_error": -41.2,
   "sum_absolute": 206.0,
@@ -762,7 +762,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 214,
+  "eligible": 218,
   "matched": 214,
   "sum_error": -75.3,
   "sum_absolute": 289.9,
@@ -854,7 +854,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Evening",
-  "eligible": 214,
+  "eligible": 218,
   "matched": 214,
   "sum_error": -81.8,
   "sum_absolute": 430.0,
@@ -929,16 +929,39 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2027-01-01T18:00:00Z",
-   "change": -1.1,
+   "change": 1.4,
    "before": {
-    "capture": "2026-12-28T14:19:58Z",
-    "forecast": 1.5,
-    "path": "receipts/2026-12/20261228T12-halifax-noaa-gfs.json"
-   },
-   "after": {
     "capture": "2026-12-28T20:21:08Z",
     "forecast": 0.4,
     "path": "receipts/2026-12/20261228T18-halifax-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-29T02:21:31Z",
+    "forecast": 1.8,
+    "path": "receipts/2026-12/20261229T00-halifax-noaa-gfs.json"
+   }
+  }
+ },
+ {
+  "month": "2027-01",
+  "day": 4,
+  "period": "Evening",
+  "eligible": 0,
+  "matched": 0,
+  "sum_error": 0,
+  "sum_absolute": 0,
+  "largest_revision": {
+   "valid": "2027-01-02T00:00:00Z",
+   "change": -0.2,
+   "before": {
+    "capture": "2026-12-28T20:21:08Z",
+    "forecast": -0.7,
+    "path": "receipts/2026-12/20261228T18-halifax-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-29T02:21:31Z",
+    "forecast": -0.9,
+    "path": "receipts/2026-12/20261229T00-halifax-noaa-gfs.json"
    }
   }
  },
@@ -997,17 +1020,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-01T21:00:00Z",
-   "change": -1.2,
+   "valid": "2027-01-02T18:00:00Z",
+   "change": -1.7,
    "before": {
-    "capture": "2026-12-28T02:22:20Z",
-    "forecast": 0.2,
-    "path": "receipts/2026-12/20261228T00-halifax-noaa-gfs.json"
+    "capture": "2026-12-28T20:21:08Z",
+    "forecast": 2.1,
+    "path": "receipts/2026-12/20261228T18-halifax-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-28T06:17:15Z",
-    "forecast": -1.0,
-    "path": "receipts/2026-12/20261228T06-halifax-noaa-gfs.json"
+    "capture": "2026-12-29T02:21:31Z",
+    "forecast": 0.4,
+    "path": "receipts/2026-12/20261229T00-halifax-noaa-gfs.json"
    }
   }
  },

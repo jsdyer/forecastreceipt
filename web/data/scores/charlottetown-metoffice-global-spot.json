@@ -8,17 +8,17 @@
   "sum_error": -65.52,
   "sum_absolute": 94.16,
   "largest_revision": {
-   "valid": "2026-12-21T21:00:00Z",
-   "change": -0.6,
+   "valid": "2026-12-29T18:00:00Z",
+   "change": 0.62,
    "before": {
-    "capture": "2026-12-21T02:27:16Z",
-    "forecast": -1.99,
-    "path": "receipts/2026-12/20261221T00-charlottetown-metoffice-global-spot.json"
+    "capture": "2026-12-29T02:23:07Z",
+    "forecast": 10.01,
+    "path": "receipts/2026-12/20261229T00-charlottetown-metoffice-global-spot.json"
    },
    "after": {
-    "capture": "2026-12-21T08:28:58Z",
-    "forecast": -2.59,
-    "path": "receipts/2026-12/20261221T06-charlottetown-metoffice-global-spot.json"
+    "capture": "2026-12-29T07:00:39Z",
+    "forecast": 10.63,
+    "path": "receipts/2026-12/20261229T06-charlottetown-metoffice-global-spot.json"
    }
   }
  },
@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 133,
+  "eligible": 137,
   "matched": 129,
   "sum_error": 21.03,
   "sum_absolute": 128.25,
@@ -72,7 +72,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 131,
+  "eligible": 135,
   "matched": 123,
   "sum_error": 14.02,
   "sum_absolute": 128.54,

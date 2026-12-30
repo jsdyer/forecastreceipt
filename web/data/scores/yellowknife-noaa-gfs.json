@@ -3,7 +3,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Afternoon",
-  "eligible": 201,
+  "eligible": 205,
   "matched": 201,
   "sum_error": -263.0,
   "sum_absolute": 486.2,
@@ -95,7 +95,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Afternoon",
-  "eligible": 193,
+  "eligible": 197,
   "matched": 193,
   "sum_error": -391.5,
   "sum_absolute": 625.9,
@@ -187,7 +187,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Afternoon",
-  "eligible": 185,
+  "eligible": 189,
   "matched": 185,
   "sum_error": -247.9,
   "sum_absolute": 526.1,
@@ -279,7 +279,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Afternoon",
-  "eligible": 177,
+  "eligible": 181,
   "matched": 177,
   "sum_error": -274.0,
   "sum_absolute": 656.2,
@@ -371,7 +371,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Afternoon",
-  "eligible": 169,
+  "eligible": 173,
   "matched": 169,
   "sum_error": -221.0,
   "sum_absolute": 718.0,
@@ -462,6 +462,29 @@
  {
   "month": "2027-01",
   "day": 2,
+  "period": "Afternoon",
+  "eligible": 0,
+  "matched": 0,
+  "sum_error": 0,
+  "sum_absolute": 0,
+  "largest_revision": {
+   "valid": "2027-01-01T18:00:00Z",
+   "change": -0.5,
+   "before": {
+    "capture": "2026-12-30T14:17:10Z",
+    "forecast": -14.0,
+    "path": "receipts/2026-12/20261230T12-yellowknife-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-30T20:22:36Z",
+    "forecast": -14.5,
+    "path": "receipts/2026-12/20261230T18-yellowknife-noaa-gfs.json"
+   }
+  }
+ },
+ {
+  "month": "2027-01",
+  "day": 2,
   "period": "Morning",
   "eligible": 0,
   "matched": 0,
@@ -492,16 +515,16 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2027-01-01T09:00:00Z",
-   "change": -3.9,
+   "change": 4.4,
    "before": {
-    "capture": "2026-12-30T06:14:42Z",
-    "forecast": -10.2,
-    "path": "receipts/2026-12/20261230T06-yellowknife-noaa-gfs.json"
-   },
-   "after": {
     "capture": "2026-12-30T14:17:10Z",
     "forecast": -14.1,
     "path": "receipts/2026-12/20261230T12-yellowknife-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-30T20:22:36Z",
+    "forecast": -9.7,
+    "path": "receipts/2026-12/20261230T18-yellowknife-noaa-gfs.json"
    }
   }
  },

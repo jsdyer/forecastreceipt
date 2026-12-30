@@ -3,7 +3,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Afternoon",
-  "eligible": 143,
+  "eligible": 147,
   "matched": 143,
   "sum_error": -82.14,
   "sum_absolute": 220.84,
@@ -95,7 +95,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Afternoon",
-  "eligible": 135,
+  "eligible": 139,
   "matched": 135,
   "sum_error": -81.27,
   "sum_absolute": 250.19,
@@ -187,7 +187,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Afternoon",
-  "eligible": 127,
+  "eligible": 131,
   "matched": 127,
   "sum_error": -100.07,
   "sum_absolute": 233.93,
@@ -279,7 +279,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Afternoon",
-  "eligible": 119,
+  "eligible": 123,
   "matched": 119,
   "sum_error": -107.32,
   "sum_absolute": 275.4,
@@ -371,7 +371,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Afternoon",
-  "eligible": 111,
+  "eligible": 115,
   "matched": 111,
   "sum_error": -73.36,
   "sum_absolute": 290.1,
@@ -456,6 +456,29 @@
     "capture": "2026-12-27T08:20:44Z",
     "forecast": -1.43,
     "path": "receipts/2026-12/20261227T06-moncton-openweather.json"
+   }
+  }
+ },
+ {
+  "month": "2027-01",
+  "day": 2,
+  "period": "Afternoon",
+  "eligible": 0,
+  "matched": 0,
+  "sum_error": 0,
+  "sum_absolute": 0,
+  "largest_revision": {
+   "valid": "2027-01-01T18:00:00Z",
+   "change": 0.0,
+   "before": {
+    "capture": "2026-12-30T14:16:38Z",
+    "forecast": -0.51,
+    "path": "receipts/2026-12/20261230T12-moncton-openweather.json"
+   },
+   "after": {
+    "capture": "2026-12-30T20:22:05Z",
+    "forecast": -0.51,
+    "path": "receipts/2026-12/20261230T18-moncton-openweather.json"
    }
   }
  },

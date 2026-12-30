@@ -3,7 +3,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Afternoon",
-  "eligible": 201,
+  "eligible": 205,
   "matched": 201,
   "sum_error": -20.7,
   "sum_absolute": 134.3,
@@ -95,7 +95,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Afternoon",
-  "eligible": 193,
+  "eligible": 197,
   "matched": 193,
   "sum_error": -42.2,
   "sum_absolute": 143.2,
@@ -187,7 +187,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Afternoon",
-  "eligible": 185,
+  "eligible": 189,
   "matched": 185,
   "sum_error": -60.7,
   "sum_absolute": 162.1,
@@ -279,7 +279,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Afternoon",
-  "eligible": 177,
+  "eligible": 181,
   "matched": 177,
   "sum_error": -63.9,
   "sum_absolute": 172.9,
@@ -371,7 +371,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Afternoon",
-  "eligible": 169,
+  "eligible": 173,
   "matched": 169,
   "sum_error": -26.9,
   "sum_absolute": 251.7,
@@ -462,23 +462,46 @@
  {
   "month": "2027-01",
   "day": 2,
+  "period": "Afternoon",
+  "eligible": 0,
+  "matched": 0,
+  "sum_error": 0,
+  "sum_absolute": 0,
+  "largest_revision": {
+   "valid": "2027-01-01T18:00:00Z",
+   "change": -0.4,
+   "before": {
+    "capture": "2026-12-30T14:17:07Z",
+    "forecast": 1.8,
+    "path": "receipts/2026-12/20261230T12-stjohns-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-30T20:22:07Z",
+    "forecast": 1.4,
+    "path": "receipts/2026-12/20261230T18-stjohns-noaa-gfs.json"
+   }
+  }
+ },
+ {
+  "month": "2027-01",
+  "day": 2,
   "period": "Morning",
   "eligible": 0,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-01T12:00:00Z",
-   "change": 0.1,
+   "valid": "2027-01-01T15:00:00Z",
+   "change": -0.3,
    "before": {
-    "capture": "2026-12-30T06:14:13Z",
-    "forecast": 0.8,
-    "path": "receipts/2026-12/20261230T06-stjohns-noaa-gfs.json"
+    "capture": "2026-12-30T14:17:07Z",
+    "forecast": 1.8,
+    "path": "receipts/2026-12/20261230T12-stjohns-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-30T14:17:07Z",
-    "forecast": 0.9,
-    "path": "receipts/2026-12/20261230T12-stjohns-noaa-gfs.json"
+    "capture": "2026-12-30T20:22:07Z",
+    "forecast": 1.5,
+    "path": "receipts/2026-12/20261230T18-stjohns-noaa-gfs.json"
    }
   }
  },

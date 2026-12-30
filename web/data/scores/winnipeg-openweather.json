@@ -3,7 +3,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Afternoon",
-  "eligible": 139,
+  "eligible": 143,
   "matched": 135,
   "sum_error": -10.63,
   "sum_absolute": 150.73,
@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 137,
+  "eligible": 141,
   "matched": 137,
   "sum_error": 11.56,
   "sum_absolute": 151.72,
@@ -95,7 +95,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Afternoon",
-  "eligible": 131,
+  "eligible": 135,
   "matched": 127,
   "sum_error": -12.81,
   "sum_absolute": 151.31,
@@ -118,7 +118,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 129,
+  "eligible": 133,
   "matched": 129,
   "sum_error": -98.43,
   "sum_absolute": 169.01,
@@ -187,7 +187,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Afternoon",
-  "eligible": 123,
+  "eligible": 127,
   "matched": 119,
   "sum_error": 3.48,
   "sum_absolute": 185.64,
@@ -210,7 +210,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 121,
+  "eligible": 125,
   "matched": 121,
   "sum_error": -60.97,
   "sum_absolute": 239.07,
@@ -279,7 +279,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Afternoon",
-  "eligible": 115,
+  "eligible": 119,
   "matched": 111,
   "sum_error": 3.75,
   "sum_absolute": 211.13,
@@ -302,7 +302,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 113,
+  "eligible": 117,
   "matched": 113,
   "sum_error": -112.49,
   "sum_absolute": 248.75,
@@ -371,7 +371,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Afternoon",
-  "eligible": 107,
+  "eligible": 111,
   "matched": 103,
   "sum_error": 3.33,
   "sum_absolute": 224.45,
@@ -394,7 +394,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Evening",
-  "eligible": 105,
+  "eligible": 109,
   "matched": 105,
   "sum_error": -115.96,
   "sum_absolute": 294.08,
@@ -469,16 +469,39 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2027-01-01T18:00:00Z",
-   "change": 0.0,
+   "change": 2.61,
    "before": {
-    "capture": "2026-12-29T14:22:03Z",
-    "forecast": -5.11,
-    "path": "receipts/2026-12/20261229T12-winnipeg-openweather.json"
-   },
-   "after": {
     "capture": "2026-12-29T19:54:51Z",
     "forecast": -5.11,
     "path": "receipts/2026-12/20261229T18-winnipeg-openweather.json"
+   },
+   "after": {
+    "capture": "2026-12-30T02:19:54Z",
+    "forecast": -2.5,
+    "path": "receipts/2026-12/20261230T00-winnipeg-openweather.json"
+   }
+  }
+ },
+ {
+  "month": "2027-01",
+  "day": 3,
+  "period": "Evening",
+  "eligible": 0,
+  "matched": 0,
+  "sum_error": 0,
+  "sum_absolute": 0,
+  "largest_revision": {
+   "valid": "2027-01-02T00:00:00Z",
+   "change": 2.2,
+   "before": {
+    "capture": "2026-12-29T19:54:51Z",
+    "forecast": -4.31,
+    "path": "receipts/2026-12/20261229T18-winnipeg-openweather.json"
+   },
+   "after": {
+    "capture": "2026-12-30T02:19:54Z",
+    "forecast": -2.11,
+    "path": "receipts/2026-12/20261230T00-winnipeg-openweather.json"
    }
   }
  },
@@ -491,17 +514,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-01T12:00:00Z",
-   "change": -1.86,
+   "valid": "2027-01-01T15:00:00Z",
+   "change": 3.35,
    "before": {
-    "capture": "2026-12-29T07:00:06Z",
-    "forecast": -4.6,
-    "path": "receipts/2026-12/20261229T06-winnipeg-openweather.json"
+    "capture": "2026-12-29T19:54:51Z",
+    "forecast": -6.84,
+    "path": "receipts/2026-12/20261229T18-winnipeg-openweather.json"
    },
    "after": {
-    "capture": "2026-12-29T14:22:03Z",
-    "forecast": -6.46,
-    "path": "receipts/2026-12/20261229T12-winnipeg-openweather.json"
+    "capture": "2026-12-30T02:19:54Z",
+    "forecast": -3.49,
+    "path": "receipts/2026-12/20261230T00-winnipeg-openweather.json"
    }
   }
  },
@@ -515,16 +538,16 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2027-01-01T09:00:00Z",
-   "change": -1.75,
+   "change": 2.52,
    "before": {
-    "capture": "2026-12-29T07:00:06Z",
-    "forecast": -4.51,
-    "path": "receipts/2026-12/20261229T06-winnipeg-openweather.json"
+    "capture": "2026-12-29T19:54:51Z",
+    "forecast": -6.26,
+    "path": "receipts/2026-12/20261229T18-winnipeg-openweather.json"
    },
    "after": {
-    "capture": "2026-12-29T14:22:03Z",
-    "forecast": -6.26,
-    "path": "receipts/2026-12/20261229T12-winnipeg-openweather.json"
+    "capture": "2026-12-30T02:19:54Z",
+    "forecast": -3.74,
+    "path": "receipts/2026-12/20261230T00-winnipeg-openweather.json"
    }
   }
  },

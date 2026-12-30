@@ -3,7 +3,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Afternoon",
-  "eligible": 139,
+  "eligible": 143,
   "matched": 135,
   "sum_error": -4.5,
   "sum_absolute": 129.3,
@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 137,
+  "eligible": 141,
   "matched": 137,
   "sum_error": 59.13,
   "sum_absolute": 153.25,
@@ -95,7 +95,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Afternoon",
-  "eligible": 131,
+  "eligible": 135,
   "matched": 127,
   "sum_error": -37.42,
   "sum_absolute": 150.24,
@@ -118,7 +118,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 129,
+  "eligible": 133,
   "matched": 129,
   "sum_error": -73.99,
   "sum_absolute": 161.21,
@@ -187,7 +187,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Afternoon",
-  "eligible": 123,
+  "eligible": 127,
   "matched": 119,
   "sum_error": -67.8,
   "sum_absolute": 139.78,
@@ -210,7 +210,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 121,
+  "eligible": 125,
   "matched": 121,
   "sum_error": -123.33,
   "sum_absolute": 170.19,
@@ -279,7 +279,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Afternoon",
-  "eligible": 115,
+  "eligible": 119,
   "matched": 111,
   "sum_error": -69.59,
   "sum_absolute": 112.95,
@@ -302,7 +302,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 113,
+  "eligible": 117,
   "matched": 113,
   "sum_error": -153.37,
   "sum_absolute": 169.35,
@@ -371,7 +371,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Afternoon",
-  "eligible": 107,
+  "eligible": 111,
   "matched": 103,
   "sum_error": -98.86,
   "sum_absolute": 144.26,
@@ -394,7 +394,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Evening",
-  "eligible": 105,
+  "eligible": 109,
   "matched": 105,
   "sum_error": -154.16,
   "sum_absolute": 188.48,
@@ -469,16 +469,39 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2027-01-01T18:00:00Z",
-   "change": 0.0,
+   "change": -0.58,
    "before": {
-    "capture": "2026-12-29T14:22:05Z",
-    "forecast": 3.93,
-    "path": "receipts/2026-12/20261229T12-toronto-openweather.json"
-   },
-   "after": {
     "capture": "2026-12-29T19:54:54Z",
     "forecast": 3.93,
     "path": "receipts/2026-12/20261229T18-toronto-openweather.json"
+   },
+   "after": {
+    "capture": "2026-12-30T02:19:56Z",
+    "forecast": 3.35,
+    "path": "receipts/2026-12/20261230T00-toronto-openweather.json"
+   }
+  }
+ },
+ {
+  "month": "2027-01",
+  "day": 3,
+  "period": "Evening",
+  "eligible": 0,
+  "matched": 0,
+  "sum_error": 0,
+  "sum_absolute": 0,
+  "largest_revision": {
+   "valid": "2027-01-02T00:00:00Z",
+   "change": 0.49,
+   "before": {
+    "capture": "2026-12-29T19:54:54Z",
+    "forecast": 0.38,
+    "path": "receipts/2026-12/20261229T18-toronto-openweather.json"
+   },
+   "after": {
+    "capture": "2026-12-30T02:19:56Z",
+    "forecast": 0.87,
+    "path": "receipts/2026-12/20261230T00-toronto-openweather.json"
    }
   }
  },
@@ -492,16 +515,16 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2027-01-01T12:00:00Z",
-   "change": -0.75,
+   "change": 1.68,
    "before": {
-    "capture": "2026-12-29T07:00:08Z",
-    "forecast": -0.27,
-    "path": "receipts/2026-12/20261229T06-toronto-openweather.json"
+    "capture": "2026-12-29T19:54:54Z",
+    "forecast": -1.02,
+    "path": "receipts/2026-12/20261229T18-toronto-openweather.json"
    },
    "after": {
-    "capture": "2026-12-29T14:22:05Z",
-    "forecast": -1.02,
-    "path": "receipts/2026-12/20261229T12-toronto-openweather.json"
+    "capture": "2026-12-30T02:19:56Z",
+    "forecast": 0.66,
+    "path": "receipts/2026-12/20261230T00-toronto-openweather.json"
    }
   }
  },
@@ -584,16 +607,16 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2027-01-02T12:00:00Z",
-   "change": -1.81,
+   "change": 2.32,
    "before": {
-    "capture": "2026-12-29T07:00:08Z",
-    "forecast": -1.9,
-    "path": "receipts/2026-12/20261229T06-toronto-openweather.json"
+    "capture": "2026-12-29T19:54:54Z",
+    "forecast": -3.71,
+    "path": "receipts/2026-12/20261229T18-toronto-openweather.json"
    },
    "after": {
-    "capture": "2026-12-29T14:22:05Z",
-    "forecast": -3.71,
-    "path": "receipts/2026-12/20261229T12-toronto-openweather.json"
+    "capture": "2026-12-30T02:19:56Z",
+    "forecast": -1.39,
+    "path": "receipts/2026-12/20261230T00-toronto-openweather.json"
    }
   }
  },
@@ -606,17 +629,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-01T06:00:00Z",
-   "change": 1.94,
+   "valid": "2027-01-02T09:00:00Z",
+   "change": 2.61,
    "before": {
-    "capture": "2026-12-28T06:17:47Z",
-    "forecast": -1.88,
-    "path": "receipts/2026-12/20261228T06-toronto-openweather.json"
+    "capture": "2026-12-29T19:54:54Z",
+    "forecast": -2.42,
+    "path": "receipts/2026-12/20261229T18-toronto-openweather.json"
    },
    "after": {
-    "capture": "2026-12-28T14:20:31Z",
-    "forecast": 0.06,
-    "path": "receipts/2026-12/20261228T12-toronto-openweather.json"
+    "capture": "2026-12-30T02:19:56Z",
+    "forecast": 0.19,
+    "path": "receipts/2026-12/20261230T00-toronto-openweather.json"
    }
   }
  },
@@ -629,17 +652,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-01T21:00:00Z",
-   "change": 2.21,
+   "valid": "2027-01-03T18:00:00Z",
+   "change": -3.83,
    "before": {
-    "capture": "2026-12-28T06:17:47Z",
-    "forecast": -0.7,
-    "path": "receipts/2026-12/20261228T06-toronto-openweather.json"
+    "capture": "2026-12-29T19:54:54Z",
+    "forecast": 1.73,
+    "path": "receipts/2026-12/20261229T18-toronto-openweather.json"
    },
    "after": {
-    "capture": "2026-12-28T14:20:31Z",
-    "forecast": 1.51,
-    "path": "receipts/2026-12/20261228T12-toronto-openweather.json"
+    "capture": "2026-12-30T02:19:56Z",
+    "forecast": -2.1,
+    "path": "receipts/2026-12/20261230T00-toronto-openweather.json"
    }
   }
  },
@@ -675,17 +698,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-02T12:00:00Z",
-   "change": 3.12,
+   "valid": "2027-01-03T15:00:00Z",
+   "change": -3.8,
    "before": {
-    "capture": "2026-12-28T20:21:40Z",
-    "forecast": -5.02,
-    "path": "receipts/2026-12/20261228T18-toronto-openweather.json"
+    "capture": "2026-12-29T19:54:54Z",
+    "forecast": -1.73,
+    "path": "receipts/2026-12/20261229T18-toronto-openweather.json"
    },
    "after": {
-    "capture": "2026-12-29T02:22:32Z",
-    "forecast": -1.9,
-    "path": "receipts/2026-12/20261229T00-toronto-openweather.json"
+    "capture": "2026-12-30T02:19:56Z",
+    "forecast": -5.53,
+    "path": "receipts/2026-12/20261230T00-toronto-openweather.json"
    }
   }
  },
@@ -698,17 +721,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-02T06:00:00Z",
-   "change": 1.75,
+   "valid": "2027-01-03T09:00:00Z",
+   "change": -2.06,
    "before": {
-    "capture": "2026-12-28T06:17:47Z",
-    "forecast": -3.9,
-    "path": "receipts/2026-12/20261228T06-toronto-openweather.json"
+    "capture": "2026-12-29T19:54:54Z",
+    "forecast": -4.78,
+    "path": "receipts/2026-12/20261229T18-toronto-openweather.json"
    },
    "after": {
-    "capture": "2026-12-28T14:20:31Z",
-    "forecast": -2.15,
-    "path": "receipts/2026-12/20261228T12-toronto-openweather.json"
+    "capture": "2026-12-30T02:19:56Z",
+    "forecast": -6.84,
+    "path": "receipts/2026-12/20261230T00-toronto-openweather.json"
    }
   }
  }

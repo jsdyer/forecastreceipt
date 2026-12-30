@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 199,
+  "eligible": 203,
   "matched": 195,
   "sum_error": -6.7,
   "sum_absolute": 186.5,
@@ -72,7 +72,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 197,
+  "eligible": 201,
   "matched": 189,
   "sum_error": 52.4,
   "sum_absolute": 203.4,
@@ -118,7 +118,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 191,
+  "eligible": 195,
   "matched": 187,
   "sum_error": -15.0,
   "sum_absolute": 184.4,
@@ -164,7 +164,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Overnight",
-  "eligible": 189,
+  "eligible": 193,
   "matched": 181,
   "sum_error": 32.6,
   "sum_absolute": 212.0,
@@ -210,7 +210,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 183,
+  "eligible": 187,
   "matched": 179,
   "sum_error": 3.3,
   "sum_absolute": 206.9,
@@ -256,7 +256,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Overnight",
-  "eligible": 181,
+  "eligible": 185,
   "matched": 173,
   "sum_error": 34.5,
   "sum_absolute": 245.9,
@@ -302,7 +302,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 175,
+  "eligible": 179,
   "matched": 171,
   "sum_error": -12.7,
   "sum_absolute": 221.1,
@@ -348,7 +348,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Overnight",
-  "eligible": 173,
+  "eligible": 177,
   "matched": 165,
   "sum_error": 64.5,
   "sum_absolute": 290.1,
@@ -394,7 +394,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Evening",
-  "eligible": 167,
+  "eligible": 171,
   "matched": 163,
   "sum_error": -19.8,
   "sum_absolute": 258.0,
@@ -440,7 +440,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Overnight",
-  "eligible": 165,
+  "eligible": 169,
   "matched": 157,
   "sum_error": 48.6,
   "sum_absolute": 287.2,
@@ -461,6 +461,29 @@
  },
  {
   "month": "2027-01",
+  "day": 2,
+  "period": "Overnight",
+  "eligible": 0,
+  "matched": 0,
+  "sum_error": 0,
+  "sum_absolute": 0,
+  "largest_revision": {
+   "valid": "2027-01-01T06:00:00Z",
+   "change": 0.4,
+   "before": {
+    "capture": "2026-12-30T02:19:56Z",
+    "forecast": 1.0,
+    "path": "receipts/2026-12/20261230T00-toronto-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-30T06:13:40Z",
+    "forecast": 1.4,
+    "path": "receipts/2026-12/20261230T06-toronto-noaa-gfs.json"
+   }
+  }
+ },
+ {
+  "month": "2027-01",
   "day": 3,
   "period": "Afternoon",
   "eligible": 0,
@@ -469,16 +492,16 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2027-01-01T18:00:00Z",
-   "change": 0.1,
+   "change": -0.6,
    "before": {
-    "capture": "2026-12-29T14:22:05Z",
-    "forecast": 4.5,
-    "path": "receipts/2026-12/20261229T12-toronto-noaa-gfs.json"
+    "capture": "2026-12-30T02:19:56Z",
+    "forecast": 4.6,
+    "path": "receipts/2026-12/20261230T00-toronto-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-29T19:54:53Z",
-    "forecast": 4.6,
-    "path": "receipts/2026-12/20261229T18-toronto-noaa-gfs.json"
+    "capture": "2026-12-30T06:13:40Z",
+    "forecast": 4.0,
+    "path": "receipts/2026-12/20261230T06-toronto-noaa-gfs.json"
    }
   }
  },
@@ -492,16 +515,16 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2027-01-02T00:00:00Z",
-   "change": 0.4,
+   "change": -0.9,
    "before": {
-    "capture": "2026-12-29T19:54:53Z",
-    "forecast": 2.8,
-    "path": "receipts/2026-12/20261229T18-toronto-noaa-gfs.json"
-   },
-   "after": {
     "capture": "2026-12-30T02:19:56Z",
     "forecast": 3.2,
     "path": "receipts/2026-12/20261230T00-toronto-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-30T06:13:40Z",
+    "forecast": 2.3,
+    "path": "receipts/2026-12/20261230T06-toronto-noaa-gfs.json"
    }
   }
  },
@@ -537,17 +560,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-01T06:00:00Z",
-   "change": -0.5,
+   "valid": "2027-01-02T06:00:00Z",
+   "change": -0.9,
    "before": {
-    "capture": "2026-12-29T19:54:53Z",
-    "forecast": 1.5,
-    "path": "receipts/2026-12/20261229T18-toronto-noaa-gfs.json"
+    "capture": "2026-12-30T02:19:56Z",
+    "forecast": 2.5,
+    "path": "receipts/2026-12/20261230T00-toronto-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-30T02:19:56Z",
-    "forecast": 1.0,
-    "path": "receipts/2026-12/20261230T00-toronto-noaa-gfs.json"
+    "capture": "2026-12-30T06:13:40Z",
+    "forecast": 1.6,
+    "path": "receipts/2026-12/20261230T06-toronto-noaa-gfs.json"
    }
   }
  },

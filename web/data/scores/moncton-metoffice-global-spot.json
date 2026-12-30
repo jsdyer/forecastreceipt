@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 141,
+  "eligible": 145,
   "matched": 137,
   "sum_error": 133.4,
   "sum_absolute": 281.4,
@@ -72,22 +72,22 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 139,
+  "eligible": 143,
   "matched": 131,
   "sum_error": 117.31,
   "sum_absolute": 299.65,
   "largest_revision": {
-   "valid": "2026-12-29T09:00:00Z",
-   "change": -1.06,
+   "valid": "2026-12-30T09:00:00Z",
+   "change": -1.5,
    "before": {
-    "capture": "2026-12-29T02:22:39Z",
-    "forecast": 3.43,
-    "path": "receipts/2026-12/20261229T00-moncton-metoffice-global-spot.json"
+    "capture": "2026-12-30T02:20:26Z",
+    "forecast": 6.09,
+    "path": "receipts/2026-12/20261230T00-moncton-metoffice-global-spot.json"
    },
    "after": {
-    "capture": "2026-12-29T07:00:11Z",
-    "forecast": 2.37,
-    "path": "receipts/2026-12/20261229T06-moncton-metoffice-global-spot.json"
+    "capture": "2026-12-30T06:14:10Z",
+    "forecast": 4.59,
+    "path": "receipts/2026-12/20261230T06-moncton-metoffice-global-spot.json"
    }
   }
  }

@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 138,
+  "eligible": 146,
   "matched": 138,
   "sum_error": -588.79,
   "sum_absolute": 601.89,
@@ -118,7 +118,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 130,
+  "eligible": 138,
   "matched": 130,
   "sum_error": -790.64,
   "sum_absolute": 790.64,
@@ -210,7 +210,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 122,
+  "eligible": 130,
   "matched": 122,
   "sum_error": -824.65,
   "sum_absolute": 824.65,
@@ -302,7 +302,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 114,
+  "eligible": 122,
   "matched": 114,
   "sum_error": -716.51,
   "sum_absolute": 720.49,
@@ -394,7 +394,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Evening",
-  "eligible": 106,
+  "eligible": 114,
   "matched": 106,
   "sum_error": -615.26,
   "sum_absolute": 624.58,
@@ -479,6 +479,29 @@
     "capture": "2026-12-30T02:20:59Z",
     "forecast": -14.8,
     "path": "receipts/2026-12/20261230T00-whitehorse-openweather.json"
+   }
+  }
+ },
+ {
+  "month": "2027-01",
+  "day": 3,
+  "period": "Evening",
+  "eligible": 0,
+  "matched": 0,
+  "sum_error": 0,
+  "sum_absolute": 0,
+  "largest_revision": {
+   "valid": "2027-01-02T03:00:00Z",
+   "change": 0.0,
+   "before": {
+    "capture": "2026-12-30T02:20:59Z",
+    "forecast": -14.89,
+    "path": "receipts/2026-12/20261230T00-whitehorse-openweather.json"
+   },
+   "after": {
+    "capture": "2026-12-30T06:14:15Z",
+    "forecast": -14.89,
+    "path": "receipts/2026-12/20261230T06-whitehorse-openweather.json"
    }
   }
  },

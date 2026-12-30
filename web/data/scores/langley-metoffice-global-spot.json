@@ -3,7 +3,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Afternoon",
-  "eligible": 144,
+  "eligible": 148,
   "matched": 144,
   "sum_error": -16.52,
   "sum_absolute": 129.84,

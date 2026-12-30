@@ -49,22 +49,22 @@
   "month": "2026-12",
   "day": 1,
   "period": "Morning",
-  "eligible": 141,
+  "eligible": 145,
   "matched": 141,
   "sum_error": -117.37,
   "sum_absolute": 366.89,
   "largest_revision": {
-   "valid": "2026-12-22T15:00:00Z",
-   "change": 7.59,
+   "valid": "2026-12-30T15:00:00Z",
+   "change": 7.97,
    "before": {
-    "capture": "2026-12-22T08:27:23Z",
-    "forecast": -25.59,
-    "path": "receipts/2026-12/20261222T06-yellowknife-openweather.json"
+    "capture": "2026-12-30T06:14:42Z",
+    "forecast": -17.97,
+    "path": "receipts/2026-12/20261230T06-yellowknife-openweather.json"
    },
    "after": {
-    "capture": "2026-12-22T13:57:08Z",
-    "forecast": -18,
-    "path": "receipts/2026-12/20261222T12-yellowknife-openweather.json"
+    "capture": "2026-12-30T14:17:10Z",
+    "forecast": -10,
+    "path": "receipts/2026-12/20261230T12-yellowknife-openweather.json"
    }
   }
  },
@@ -72,7 +72,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 143,
+  "eligible": 147,
   "matched": 139,
   "sum_error": -101.54,
   "sum_absolute": 330.4,
@@ -141,7 +141,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Morning",
-  "eligible": 133,
+  "eligible": 137,
   "matched": 133,
   "sum_error": -189.2,
   "sum_absolute": 452.94,
@@ -164,7 +164,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Overnight",
-  "eligible": 135,
+  "eligible": 139,
   "matched": 131,
   "sum_error": -176.63,
   "sum_absolute": 385.79,
@@ -233,7 +233,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Morning",
-  "eligible": 125,
+  "eligible": 129,
   "matched": 125,
   "sum_error": -226.06,
   "sum_absolute": 452.92,
@@ -256,7 +256,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Overnight",
-  "eligible": 127,
+  "eligible": 131,
   "matched": 123,
   "sum_error": -213.86,
   "sum_absolute": 380.16,
@@ -325,7 +325,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Morning",
-  "eligible": 117,
+  "eligible": 121,
   "matched": 117,
   "sum_error": -217.39,
   "sum_absolute": 496.03,
@@ -348,7 +348,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Overnight",
-  "eligible": 119,
+  "eligible": 123,
   "matched": 115,
   "sum_error": -236.02,
   "sum_absolute": 401.46,
@@ -417,7 +417,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Morning",
-  "eligible": 109,
+  "eligible": 113,
   "matched": 109,
   "sum_error": -224.43,
   "sum_absolute": 528.85,
@@ -440,7 +440,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Overnight",
-  "eligible": 111,
+  "eligible": 115,
   "matched": 107,
   "sum_error": -327.07,
   "sum_absolute": 499.11,
@@ -462,23 +462,46 @@
  {
   "month": "2027-01",
   "day": 2,
+  "period": "Morning",
+  "eligible": 0,
+  "matched": 0,
+  "sum_error": 0,
+  "sum_absolute": 0,
+  "largest_revision": {
+   "valid": "2027-01-01T12:00:00Z",
+   "change": -4.3,
+   "before": {
+    "capture": "2026-12-30T06:14:42Z",
+    "forecast": -9.91,
+    "path": "receipts/2026-12/20261230T06-yellowknife-openweather.json"
+   },
+   "after": {
+    "capture": "2026-12-30T14:17:10Z",
+    "forecast": -14.21,
+    "path": "receipts/2026-12/20261230T12-yellowknife-openweather.json"
+   }
+  }
+ },
+ {
+  "month": "2027-01",
+  "day": 2,
   "period": "Overnight",
   "eligible": 0,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-01T06:00:00Z",
-   "change": 0.0,
+   "valid": "2027-01-01T09:00:00Z",
+   "change": -2.77,
    "before": {
-    "capture": "2026-12-30T02:21:05Z",
-    "forecast": -9.84,
-    "path": "receipts/2026-12/20261230T00-yellowknife-openweather.json"
+    "capture": "2026-12-30T06:14:42Z",
+    "forecast": -10.64,
+    "path": "receipts/2026-12/20261230T06-yellowknife-openweather.json"
    },
    "after": {
-    "capture": "2026-12-30T06:14:42Z",
-    "forecast": -9.84,
-    "path": "receipts/2026-12/20261230T06-yellowknife-openweather.json"
+    "capture": "2026-12-30T14:17:10Z",
+    "forecast": -13.41,
+    "path": "receipts/2026-12/20261230T12-yellowknife-openweather.json"
    }
   }
  },
@@ -491,17 +514,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-01T18:00:00Z",
-   "change": 1.8,
+   "valid": "2027-01-01T21:00:00Z",
+   "change": -5.52,
    "before": {
-    "capture": "2026-12-29T14:23:08Z",
-    "forecast": -9.41,
-    "path": "receipts/2026-12/20261229T12-yellowknife-openweather.json"
+    "capture": "2026-12-30T06:14:42Z",
+    "forecast": -7.1,
+    "path": "receipts/2026-12/20261230T06-yellowknife-openweather.json"
    },
    "after": {
-    "capture": "2026-12-29T19:55:59Z",
-    "forecast": -7.61,
-    "path": "receipts/2026-12/20261229T18-yellowknife-openweather.json"
+    "capture": "2026-12-30T14:17:10Z",
+    "forecast": -12.62,
+    "path": "receipts/2026-12/20261230T12-yellowknife-openweather.json"
    }
   }
  },
@@ -515,16 +538,16 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2027-01-02T00:00:00Z",
-   "change": 0.91,
+   "change": -7.97,
    "before": {
-    "capture": "2026-12-29T19:55:59Z",
-    "forecast": -8.26,
-    "path": "receipts/2026-12/20261229T18-yellowknife-openweather.json"
+    "capture": "2026-12-30T06:14:42Z",
+    "forecast": -7.35,
+    "path": "receipts/2026-12/20261230T06-yellowknife-openweather.json"
    },
    "after": {
-    "capture": "2026-12-30T02:21:05Z",
-    "forecast": -7.35,
-    "path": "receipts/2026-12/20261230T00-yellowknife-openweather.json"
+    "capture": "2026-12-30T14:17:10Z",
+    "forecast": -15.32,
+    "path": "receipts/2026-12/20261230T12-yellowknife-openweather.json"
    }
   }
  },
@@ -538,16 +561,16 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2027-01-01T15:00:00Z",
-   "change": 1.36,
+   "change": -3.76,
    "before": {
-    "capture": "2026-12-29T14:23:08Z",
-    "forecast": -9.73,
-    "path": "receipts/2026-12/20261229T12-yellowknife-openweather.json"
+    "capture": "2026-12-30T06:14:42Z",
+    "forecast": -9.6,
+    "path": "receipts/2026-12/20261230T06-yellowknife-openweather.json"
    },
    "after": {
-    "capture": "2026-12-29T19:55:59Z",
-    "forecast": -8.37,
-    "path": "receipts/2026-12/20261229T18-yellowknife-openweather.json"
+    "capture": "2026-12-30T14:17:10Z",
+    "forecast": -13.36,
+    "path": "receipts/2026-12/20261230T12-yellowknife-openweather.json"
    }
   }
  },

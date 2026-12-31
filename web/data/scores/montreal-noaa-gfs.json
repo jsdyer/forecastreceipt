@@ -3,7 +3,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Afternoon",
-  "eligible": 213,
+  "eligible": 216,
   "matched": 209,
   "sum_error": -37.7,
   "sum_absolute": 234.3,
@@ -95,7 +95,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Afternoon",
-  "eligible": 205,
+  "eligible": 209,
   "matched": 201,
   "sum_error": -2.9,
   "sum_absolute": 273.1,
@@ -187,7 +187,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Afternoon",
-  "eligible": 197,
+  "eligible": 201,
   "matched": 193,
   "sum_error": -18.2,
   "sum_absolute": 247.4,
@@ -279,7 +279,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Afternoon",
-  "eligible": 189,
+  "eligible": 193,
   "matched": 185,
   "sum_error": 7.1,
   "sum_absolute": 261.1,
@@ -371,7 +371,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Afternoon",
-  "eligible": 181,
+  "eligible": 185,
   "matched": 177,
   "sum_error": 9.7,
   "sum_absolute": 273.1,
@@ -456,6 +456,29 @@
     "capture": "2026-12-19T14:23:28Z",
     "forecast": 1.4,
     "path": "receipts/2026-12/20261219T12-montreal-noaa-gfs.json"
+   }
+  }
+ },
+ {
+  "month": "2027-01",
+  "day": 1,
+  "period": "Afternoon",
+  "eligible": 0,
+  "matched": 0,
+  "sum_error": 0,
+  "sum_absolute": 0,
+  "largest_revision": {
+   "valid": "2027-01-01T21:00:00Z",
+   "change": -1.2,
+   "before": {
+    "capture": "2026-12-31T14:21:10Z",
+    "forecast": -4.5,
+    "path": "receipts/2026-12/20261231T12-montreal-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-31T23:31:08Z",
+    "forecast": -5.7,
+    "path": "receipts/2026-12/20261231T18-montreal-noaa-gfs.json"
    }
   }
  },
@@ -606,17 +629,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-01T18:00:00Z",
-   "change": 0.9,
+   "valid": "2027-01-03T18:00:00Z",
+   "change": -1.4,
    "before": {
-    "capture": "2026-12-29T14:22:07Z",
-    "forecast": -2.4,
-    "path": "receipts/2026-12/20261229T12-montreal-noaa-gfs.json"
+    "capture": "2026-12-31T14:21:10Z",
+    "forecast": -1.2,
+    "path": "receipts/2026-12/20261231T12-montreal-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-29T19:55:21Z",
-    "forecast": -1.5,
-    "path": "receipts/2026-12/20261229T18-montreal-noaa-gfs.json"
+    "capture": "2026-12-31T23:31:08Z",
+    "forecast": -2.6,
+    "path": "receipts/2026-12/20261231T18-montreal-noaa-gfs.json"
    }
   }
  },

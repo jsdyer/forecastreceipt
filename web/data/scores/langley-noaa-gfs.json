@@ -486,7 +486,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 230,
+  "eligible": 238,
   "matched": 230,
   "sum_error": -132.9,
   "sum_absolute": 312.1,
@@ -578,7 +578,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 230,
+  "eligible": 238,
   "matched": 230,
   "sum_error": -209.3,
   "sum_absolute": 407.5,
@@ -670,7 +670,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 230,
+  "eligible": 238,
   "matched": 230,
   "sum_error": -264.0,
   "sum_absolute": 410.2,
@@ -762,7 +762,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 230,
+  "eligible": 238,
   "matched": 230,
   "sum_error": -262.4,
   "sum_absolute": 398.2,
@@ -854,7 +854,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Evening",
-  "eligible": 230,
+  "eligible": 238,
   "matched": 230,
   "sum_error": -330.1,
   "sum_absolute": 504.3,
@@ -939,6 +939,29 @@
     "capture": "2026-12-31T02:22:32Z",
     "forecast": 5.3,
     "path": "receipts/2026-12/20261231T00-langley-noaa-gfs.json"
+   }
+  }
+ },
+ {
+  "month": "2027-01",
+  "day": 2,
+  "period": "Evening",
+  "eligible": 0,
+  "matched": 0,
+  "sum_error": 0,
+  "sum_absolute": 0,
+  "largest_revision": {
+   "valid": "2027-01-02T06:00:00Z",
+   "change": 0.2,
+   "before": {
+    "capture": "2026-12-31T02:22:32Z",
+    "forecast": 3.4,
+    "path": "receipts/2026-12/20261231T00-langley-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2026-12-31T06:12:11Z",
+    "forecast": 3.6,
+    "path": "receipts/2026-12/20261231T06-langley-noaa-gfs.json"
    }
   }
  },

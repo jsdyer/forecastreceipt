@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 149,
+  "eligible": 153,
   "matched": 145,
   "sum_error": 10.89,
   "sum_absolute": 138.57,
@@ -72,7 +72,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 147,
+  "eligible": 151,
   "matched": 139,
   "sum_error": 15.91,
   "sum_absolute": 139.17,
@@ -90,5 +90,15 @@
     "path": "receipts/2026-12/20261216T06-charlottetown-metoffice-global-spot.json"
    }
   }
+ },
+ {
+  "month": "2027-01",
+  "day": 1,
+  "period": "Overnight",
+  "eligible": 0,
+  "matched": 0,
+  "sum_error": 0,
+  "sum_absolute": 0,
+  "largest_revision": null
  }
 ]

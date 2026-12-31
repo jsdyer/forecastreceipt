@@ -49,7 +49,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Morning",
-  "eligible": 149,
+  "eligible": 153,
   "matched": 149,
   "sum_error": -21.66,
   "sum_absolute": 116.76,
@@ -72,7 +72,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 151,
+  "eligible": 155,
   "matched": 147,
   "sum_error": 16.86,
   "sum_absolute": 141.5,
@@ -94,11 +94,34 @@
  {
   "month": "2027-01",
   "day": 1,
-  "period": "Overnight",
+  "period": "Morning",
   "eligible": 0,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": null
+ },
+ {
+  "month": "2027-01",
+  "day": 1,
+  "period": "Overnight",
+  "eligible": 0,
+  "matched": 0,
+  "sum_error": 0,
+  "sum_absolute": 0,
+  "largest_revision": {
+   "valid": "2027-01-01T06:00:00Z",
+   "change": -0.23,
+   "before": {
+    "capture": "2026-12-31T06:12:23Z",
+    "forecast": -1.34,
+    "path": "receipts/2026-12/20261231T06-charlottetown-metoffice-global-spot.json"
+   },
+   "after": {
+    "capture": "2026-12-31T14:21:41Z",
+    "forecast": -1.57,
+    "path": "receipts/2026-12/20261231T12-charlottetown-metoffice-global-spot.json"
+   }
+  }
  }
 ]

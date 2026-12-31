@@ -49,7 +49,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Morning",
-  "eligible": 149,
+  "eligible": 153,
   "matched": 149,
   "sum_error": 164.59,
   "sum_absolute": 258.45,
@@ -72,7 +72,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Overnight",
-  "eligible": 151,
+  "eligible": 155,
   "matched": 147,
   "sum_error": 151.54,
   "sum_absolute": 228.6,
@@ -141,7 +141,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Morning",
-  "eligible": 141,
+  "eligible": 145,
   "matched": 141,
   "sum_error": 124.69,
   "sum_absolute": 246.53,
@@ -164,7 +164,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Overnight",
-  "eligible": 143,
+  "eligible": 147,
   "matched": 139,
   "sum_error": 93.55,
   "sum_absolute": 236.39,
@@ -233,7 +233,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Morning",
-  "eligible": 133,
+  "eligible": 137,
   "matched": 133,
   "sum_error": -69.93,
   "sum_absolute": 189.85,
@@ -256,7 +256,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Overnight",
-  "eligible": 135,
+  "eligible": 139,
   "matched": 131,
   "sum_error": -58.61,
   "sum_absolute": 205.35,
@@ -325,7 +325,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Morning",
-  "eligible": 125,
+  "eligible": 129,
   "matched": 125,
   "sum_error": -53.38,
   "sum_absolute": 214.66,
@@ -348,7 +348,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Overnight",
-  "eligible": 127,
+  "eligible": 131,
   "matched": 123,
   "sum_error": -64.25,
   "sum_absolute": 258.37,
@@ -417,7 +417,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Morning",
-  "eligible": 117,
+  "eligible": 121,
   "matched": 117,
   "sum_error": -20.49,
   "sum_absolute": 208.13,
@@ -440,7 +440,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Overnight",
-  "eligible": 119,
+  "eligible": 123,
   "matched": 115,
   "sum_error": -40.24,
   "sum_absolute": 245.34,
@@ -462,23 +462,46 @@
  {
   "month": "2027-01",
   "day": 1,
+  "period": "Morning",
+  "eligible": 0,
+  "matched": 0,
+  "sum_error": 0,
+  "sum_absolute": 0,
+  "largest_revision": {
+   "valid": "2027-01-01T12:00:00Z",
+   "change": -1.28,
+   "before": {
+    "capture": "2026-12-31T06:12:23Z",
+    "forecast": 0.58,
+    "path": "receipts/2026-12/20261231T06-charlottetown-openweather.json"
+   },
+   "after": {
+    "capture": "2026-12-31T14:21:40Z",
+    "forecast": -0.7,
+    "path": "receipts/2026-12/20261231T12-charlottetown-openweather.json"
+   }
+  }
+ },
+ {
+  "month": "2027-01",
+  "day": 1,
   "period": "Overnight",
   "eligible": 0,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-01T06:00:00Z",
-   "change": 0.0,
+   "valid": "2027-01-01T09:00:00Z",
+   "change": -0.25,
    "before": {
-    "capture": "2026-12-31T02:23:40Z",
-    "forecast": 0.88,
-    "path": "receipts/2026-12/20261231T00-charlottetown-openweather.json"
+    "capture": "2026-12-31T06:12:23Z",
+    "forecast": 0.41,
+    "path": "receipts/2026-12/20261231T06-charlottetown-openweather.json"
    },
    "after": {
-    "capture": "2026-12-31T06:12:23Z",
-    "forecast": 0.88,
-    "path": "receipts/2026-12/20261231T06-charlottetown-openweather.json"
+    "capture": "2026-12-31T14:21:40Z",
+    "forecast": 0.16,
+    "path": "receipts/2026-12/20261231T12-charlottetown-openweather.json"
    }
   }
  },
@@ -492,16 +515,16 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2027-01-01T18:00:00Z",
-   "change": 2.03,
+   "change": 2.21,
    "before": {
-    "capture": "2026-12-30T20:22:06Z",
-    "forecast": 0.04,
-    "path": "receipts/2026-12/20261230T18-charlottetown-openweather.json"
+    "capture": "2026-12-31T06:12:23Z",
+    "forecast": 2.07,
+    "path": "receipts/2026-12/20261231T06-charlottetown-openweather.json"
    },
    "after": {
-    "capture": "2026-12-31T02:23:40Z",
-    "forecast": 2.07,
-    "path": "receipts/2026-12/20261231T00-charlottetown-openweather.json"
+    "capture": "2026-12-31T14:21:40Z",
+    "forecast": 4.28,
+    "path": "receipts/2026-12/20261231T12-charlottetown-openweather.json"
    }
   }
  },

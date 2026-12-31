@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 145,
+  "eligible": 149,
   "matched": 145,
   "sum_error": -47.05,
   "sum_absolute": 177.61,
@@ -118,7 +118,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 137,
+  "eligible": 141,
   "matched": 137,
   "sum_error": -50.71,
   "sum_absolute": 206.47,
@@ -210,7 +210,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 129,
+  "eligible": 133,
   "matched": 129,
   "sum_error": -69.62,
   "sum_absolute": 208.04,
@@ -302,7 +302,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 121,
+  "eligible": 125,
   "matched": 121,
   "sum_error": -84.11,
   "sum_absolute": 224.81,
@@ -394,7 +394,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Evening",
-  "eligible": 113,
+  "eligible": 117,
   "matched": 113,
   "sum_error": -27.22,
   "sum_absolute": 227.64,
@@ -468,17 +468,40 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-01T18:00:00Z",
-   "change": -0.24,
+   "valid": "2027-01-01T21:00:00Z",
+   "change": -0.27,
    "before": {
-    "capture": "2026-12-30T14:17:07Z",
-    "forecast": 1.69,
-    "path": "receipts/2026-12/20261230T12-stjohns-openweather.json"
+    "capture": "2026-12-30T20:22:07Z",
+    "forecast": 0.94,
+    "path": "receipts/2026-12/20261230T18-stjohns-openweather.json"
    },
    "after": {
+    "capture": "2026-12-31T02:24:07Z",
+    "forecast": 0.67,
+    "path": "receipts/2026-12/20261231T00-stjohns-openweather.json"
+   }
+  }
+ },
+ {
+  "month": "2027-01",
+  "day": 2,
+  "period": "Evening",
+  "eligible": 0,
+  "matched": 0,
+  "sum_error": 0,
+  "sum_absolute": 0,
+  "largest_revision": {
+   "valid": "2027-01-02T00:00:00Z",
+   "change": -0.01,
+   "before": {
     "capture": "2026-12-30T20:22:07Z",
-    "forecast": 1.45,
+    "forecast": 0.67,
     "path": "receipts/2026-12/20261230T18-stjohns-openweather.json"
+   },
+   "after": {
+    "capture": "2026-12-31T02:24:07Z",
+    "forecast": 0.66,
+    "path": "receipts/2026-12/20261231T00-stjohns-openweather.json"
    }
   }
  },

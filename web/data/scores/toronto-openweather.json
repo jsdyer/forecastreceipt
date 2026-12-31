@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 145,
+  "eligible": 149,
   "matched": 145,
   "sum_error": 69.78,
   "sum_absolute": 163.9,
@@ -118,7 +118,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 137,
+  "eligible": 141,
   "matched": 137,
   "sum_error": -70.19,
   "sum_absolute": 171.03,
@@ -210,7 +210,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 129,
+  "eligible": 133,
   "matched": 129,
   "sum_error": -131.73,
   "sum_absolute": 178.59,
@@ -302,7 +302,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 121,
+  "eligible": 125,
   "matched": 121,
   "sum_error": -174.02,
   "sum_absolute": 190.14,
@@ -394,7 +394,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Evening",
-  "eligible": 113,
+  "eligible": 117,
   "matched": 113,
   "sum_error": -178.09,
   "sum_absolute": 212.41,
@@ -469,16 +469,39 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2027-01-01T18:00:00Z",
-   "change": 0.0,
+   "change": 1.57,
    "before": {
-    "capture": "2026-12-30T14:16:35Z",
-    "forecast": 3.24,
-    "path": "receipts/2026-12/20261230T12-toronto-openweather.json"
-   },
-   "after": {
     "capture": "2026-12-30T20:22:01Z",
     "forecast": 3.24,
     "path": "receipts/2026-12/20261230T18-toronto-openweather.json"
+   },
+   "after": {
+    "capture": "2026-12-31T02:23:08Z",
+    "forecast": 4.81,
+    "path": "receipts/2026-12/20261231T00-toronto-openweather.json"
+   }
+  }
+ },
+ {
+  "month": "2027-01",
+  "day": 2,
+  "period": "Evening",
+  "eligible": 0,
+  "matched": 0,
+  "sum_error": 0,
+  "sum_absolute": 0,
+  "largest_revision": {
+   "valid": "2027-01-02T00:00:00Z",
+   "change": 1.02,
+   "before": {
+    "capture": "2026-12-30T20:22:01Z",
+    "forecast": 0.15,
+    "path": "receipts/2026-12/20261230T18-toronto-openweather.json"
+   },
+   "after": {
+    "capture": "2026-12-31T02:23:08Z",
+    "forecast": 1.17,
+    "path": "receipts/2026-12/20261231T00-toronto-openweather.json"
    }
   }
  },

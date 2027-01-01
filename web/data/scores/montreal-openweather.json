@@ -463,22 +463,22 @@
   "month": "2027-01",
   "day": 1,
   "period": "Afternoon",
-  "eligible": 0,
+  "eligible": 4,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2027-01-01T21:00:00Z",
-   "change": 1.24,
+   "change": 3.12,
    "before": {
-    "capture": "2027-01-01T06:46:41Z",
-    "forecast": -8.3,
-    "path": "receipts/2027-01/20270101T06-montreal-openweather.json"
-   },
-   "after": {
     "capture": "2027-01-01T14:25:34Z",
     "forecast": -7.06,
     "path": "receipts/2027-01/20270101T12-montreal-openweather.json"
+   },
+   "after": {
+    "capture": "2027-01-01T19:48:35Z",
+    "forecast": -3.94,
+    "path": "receipts/2027-01/20270101T18-montreal-openweather.json"
    }
   }
  },
@@ -492,16 +492,16 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2027-01-02T00:00:00Z",
-   "change": 0.54,
+   "change": 3.61,
    "before": {
-    "capture": "2026-12-31T20:24:42Z",
-    "forecast": -9.28,
-    "path": "receipts/2026-12/20261231T18-montreal-openweather.json"
+    "capture": "2027-01-01T14:25:34Z",
+    "forecast": -9.01,
+    "path": "receipts/2027-01/20270101T12-montreal-openweather.json"
    },
    "after": {
-    "capture": "2027-01-01T02:20:14Z",
-    "forecast": -8.74,
-    "path": "receipts/2027-01/20270101T00-montreal-openweather.json"
+    "capture": "2027-01-01T19:48:35Z",
+    "forecast": -5.4,
+    "path": "receipts/2027-01/20270101T18-montreal-openweather.json"
    }
   }
  },
@@ -509,7 +509,7 @@
   "month": "2027-01",
   "day": 1,
   "period": "Morning",
-  "eligible": 4,
+  "eligible": 8,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -555,7 +555,7 @@
   "month": "2027-01",
   "day": 2,
   "period": "Afternoon",
-  "eligible": 0,
+  "eligible": 4,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -601,7 +601,7 @@
   "month": "2027-01",
   "day": 2,
   "period": "Morning",
-  "eligible": 4,
+  "eligible": 8,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -647,7 +647,7 @@
   "month": "2027-01",
   "day": 3,
   "period": "Afternoon",
-  "eligible": 0,
+  "eligible": 4,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -693,7 +693,7 @@
   "month": "2027-01",
   "day": 3,
   "period": "Morning",
-  "eligible": 4,
+  "eligible": 8,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -739,7 +739,7 @@
   "month": "2027-01",
   "day": 4,
   "period": "Afternoon",
-  "eligible": 0,
+  "eligible": 4,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -785,7 +785,7 @@
   "month": "2027-01",
   "day": 4,
   "period": "Morning",
-  "eligible": 4,
+  "eligible": 8,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -831,7 +831,7 @@
   "month": "2027-01",
   "day": 5,
   "period": "Afternoon",
-  "eligible": 0,
+  "eligible": 4,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -877,7 +877,7 @@
   "month": "2027-01",
   "day": 5,
   "period": "Morning",
-  "eligible": 4,
+  "eligible": 8,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,

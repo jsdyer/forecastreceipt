@@ -509,7 +509,7 @@
   "month": "2027-01",
   "day": 1,
   "period": "Morning",
-  "eligible": 0,
+  "eligible": 8,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -601,7 +601,7 @@
   "month": "2027-01",
   "day": 2,
   "period": "Morning",
-  "eligible": 0,
+  "eligible": 8,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -693,7 +693,7 @@
   "month": "2027-01",
   "day": 3,
   "period": "Morning",
-  "eligible": 0,
+  "eligible": 8,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -785,22 +785,22 @@
   "month": "2027-01",
   "day": 4,
   "period": "Morning",
-  "eligible": 0,
+  "eligible": 8,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-04T15:00:00Z",
-   "change": 4.7,
+   "valid": "2027-01-05T15:00:00Z",
+   "change": -7.8,
    "before": {
-    "capture": "2026-12-31T14:22:10Z",
-    "forecast": -26.6,
-    "path": "receipts/2026-12/20261231T12-whitehorse-noaa-gfs.json"
+    "capture": "2027-01-01T14:26:10Z",
+    "forecast": -18.3,
+    "path": "receipts/2027-01/20270101T12-whitehorse-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-31T23:31:37Z",
-    "forecast": -21.9,
-    "path": "receipts/2026-12/20261231T18-whitehorse-noaa-gfs.json"
+    "capture": "2027-01-01T19:49:10Z",
+    "forecast": -26.1,
+    "path": "receipts/2027-01/20270101T18-whitehorse-noaa-gfs.json"
    }
   }
  },
@@ -877,7 +877,7 @@
   "month": "2027-01",
   "day": 5,
   "period": "Morning",
-  "eligible": 0,
+  "eligible": 8,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,

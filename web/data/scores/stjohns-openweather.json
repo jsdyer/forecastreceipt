@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 157,
+  "eligible": 161,
   "matched": 153,
   "sum_error": -75.08,
   "sum_absolute": 205.78,
@@ -118,7 +118,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 149,
+  "eligible": 153,
   "matched": 145,
   "sum_error": -89.04,
   "sum_absolute": 244.8,
@@ -210,7 +210,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 141,
+  "eligible": 145,
   "matched": 137,
   "sum_error": -108.87,
   "sum_absolute": 247.29,
@@ -302,7 +302,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 133,
+  "eligible": 137,
   "matched": 129,
   "sum_error": -134.33,
   "sum_absolute": 275.03,
@@ -394,7 +394,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Evening",
-  "eligible": 125,
+  "eligible": 129,
   "matched": 121,
   "sum_error": -77.23,
   "sum_absolute": 277.65,
@@ -469,16 +469,16 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2027-01-01T21:00:00Z",
-   "change": -0.13,
+   "change": 0.22,
    "before": {
-    "capture": "2026-12-31T20:24:54Z",
-    "forecast": 0.77,
-    "path": "receipts/2026-12/20261231T18-stjohns-openweather.json"
-   },
-   "after": {
     "capture": "2027-01-01T02:20:47Z",
     "forecast": 0.64,
     "path": "receipts/2027-01/20270101T00-stjohns-openweather.json"
+   },
+   "after": {
+    "capture": "2027-01-01T06:46:50Z",
+    "forecast": 0.86,
+    "path": "receipts/2027-01/20270101T06-stjohns-openweather.json"
    }
   }
  },
@@ -515,16 +515,16 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2027-01-01T15:00:00Z",
-   "change": -0.24,
+   "change": 0.32,
    "before": {
-    "capture": "2026-12-31T20:24:54Z",
-    "forecast": 1.53,
-    "path": "receipts/2026-12/20261231T18-stjohns-openweather.json"
-   },
-   "after": {
     "capture": "2027-01-01T02:20:47Z",
     "forecast": 1.29,
     "path": "receipts/2027-01/20270101T00-stjohns-openweather.json"
+   },
+   "after": {
+    "capture": "2027-01-01T06:46:50Z",
+    "forecast": 1.61,
+    "path": "receipts/2027-01/20270101T06-stjohns-openweather.json"
    }
   }
  },
@@ -532,7 +532,7 @@
   "month": "2027-01",
   "day": 1,
   "period": "Overnight",
-  "eligible": 0,
+  "eligible": 4,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -624,22 +624,22 @@
   "month": "2027-01",
   "day": 2,
   "period": "Overnight",
-  "eligible": 0,
+  "eligible": 4,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-01T09:00:00Z",
-   "change": -0.47,
+   "valid": "2027-01-02T09:00:00Z",
+   "change": -0.51,
    "before": {
-    "capture": "2026-12-30T06:14:13Z",
-    "forecast": 1.56,
-    "path": "receipts/2026-12/20261230T06-stjohns-openweather.json"
+    "capture": "2027-01-01T02:20:47Z",
+    "forecast": -0.15,
+    "path": "receipts/2027-01/20270101T00-stjohns-openweather.json"
    },
    "after": {
-    "capture": "2026-12-30T14:17:07Z",
-    "forecast": 1.09,
-    "path": "receipts/2026-12/20261230T12-stjohns-openweather.json"
+    "capture": "2027-01-01T06:46:50Z",
+    "forecast": -0.66,
+    "path": "receipts/2027-01/20270101T06-stjohns-openweather.json"
    }
   }
  },
@@ -716,7 +716,7 @@
   "month": "2027-01",
   "day": 3,
   "period": "Overnight",
-  "eligible": 0,
+  "eligible": 4,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -808,7 +808,7 @@
   "month": "2027-01",
   "day": 4,
   "period": "Overnight",
-  "eligible": 0,
+  "eligible": 4,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -836,17 +836,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-01T18:00:00Z",
-   "change": -1.99,
+   "valid": "2027-01-05T21:00:00Z",
+   "change": -2.42,
    "before": {
-    "capture": "2026-12-28T06:18:19Z",
-    "forecast": 4.01,
-    "path": "receipts/2026-12/20261228T06-stjohns-openweather.json"
+    "capture": "2027-01-01T02:20:47Z",
+    "forecast": -0.68,
+    "path": "receipts/2027-01/20270101T00-stjohns-openweather.json"
    },
    "after": {
-    "capture": "2026-12-28T14:21:03Z",
-    "forecast": 2.02,
-    "path": "receipts/2026-12/20261228T12-stjohns-openweather.json"
+    "capture": "2027-01-01T06:46:50Z",
+    "forecast": -3.1,
+    "path": "receipts/2027-01/20270101T06-stjohns-openweather.json"
    }
   }
  },
@@ -900,7 +900,7 @@
   "month": "2027-01",
   "day": 5,
   "period": "Overnight",
-  "eligible": 0,
+  "eligible": 4,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,

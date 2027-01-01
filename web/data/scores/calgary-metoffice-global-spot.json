@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 157,
+  "eligible": 161,
   "matched": 153,
   "sum_error": -200.95,
   "sum_absolute": 354.49,
@@ -101,16 +101,16 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2027-01-01T18:00:00Z",
-   "change": 0.07,
+   "change": 0.99,
    "before": {
-    "capture": "2026-12-31T20:24:26Z",
-    "forecast": -4.41,
-    "path": "receipts/2026-12/20261231T18-calgary-metoffice-global-spot.json"
-   },
-   "after": {
     "capture": "2027-01-01T02:19:13Z",
     "forecast": -4.34,
     "path": "receipts/2027-01/20270101T00-calgary-metoffice-global-spot.json"
+   },
+   "after": {
+    "capture": "2027-01-01T06:46:31Z",
+    "forecast": -3.35,
+    "path": "receipts/2027-01/20270101T06-calgary-metoffice-global-spot.json"
    }
   }
  },
@@ -122,7 +122,20 @@
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
-  "largest_revision": null
+  "largest_revision": {
+   "valid": "2027-01-02T00:00:00Z",
+   "change": 0.87,
+   "before": {
+    "capture": "2027-01-01T02:19:13Z",
+    "forecast": -4.65,
+    "path": "receipts/2027-01/20270101T00-calgary-metoffice-global-spot.json"
+   },
+   "after": {
+    "capture": "2027-01-01T06:46:31Z",
+    "forecast": -3.78,
+    "path": "receipts/2027-01/20270101T06-calgary-metoffice-global-spot.json"
+   }
+  }
  },
  {
   "month": "2027-01",
@@ -133,17 +146,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-01T12:00:00Z",
-   "change": 0.4,
+   "valid": "2027-01-01T15:00:00Z",
+   "change": 1.03,
    "before": {
-    "capture": "2026-12-31T14:20:37Z",
-    "forecast": -5.84,
-    "path": "receipts/2026-12/20261231T12-calgary-metoffice-global-spot.json"
+    "capture": "2027-01-01T02:19:13Z",
+    "forecast": -6.51,
+    "path": "receipts/2027-01/20270101T00-calgary-metoffice-global-spot.json"
    },
    "after": {
-    "capture": "2026-12-31T20:24:26Z",
-    "forecast": -5.44,
-    "path": "receipts/2026-12/20261231T18-calgary-metoffice-global-spot.json"
+    "capture": "2027-01-01T06:46:31Z",
+    "forecast": -5.48,
+    "path": "receipts/2027-01/20270101T06-calgary-metoffice-global-spot.json"
    }
   }
  },
@@ -151,7 +164,7 @@
   "month": "2027-01",
   "day": 1,
   "period": "Overnight",
-  "eligible": 0,
+  "eligible": 4,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,

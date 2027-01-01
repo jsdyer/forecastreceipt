@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 157,
+  "eligible": 161,
   "matched": 153,
   "sum_error": -439.42,
   "sum_absolute": 548.78,
@@ -118,7 +118,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 149,
+  "eligible": 153,
   "matched": 145,
   "sum_error": -526.8,
   "sum_absolute": 709.0,
@@ -210,7 +210,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 141,
+  "eligible": 145,
   "matched": 137,
   "sum_error": -507.42,
   "sum_absolute": 690.28,
@@ -302,7 +302,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 133,
+  "eligible": 137,
   "matched": 129,
   "sum_error": -298.11,
   "sum_absolute": 644.13,
@@ -394,7 +394,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Evening",
-  "eligible": 125,
+  "eligible": 129,
   "matched": 121,
   "sum_error": -398.15,
   "sum_absolute": 811.83,
@@ -468,17 +468,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-01T18:00:00Z",
-   "change": -0.61,
+   "valid": "2027-01-01T21:00:00Z",
+   "change": 1.22,
    "before": {
-    "capture": "2026-12-31T14:22:14Z",
-    "forecast": -11.78,
-    "path": "receipts/2026-12/20261231T12-iqaluit-openweather.json"
+    "capture": "2027-01-01T02:21:20Z",
+    "forecast": -12.04,
+    "path": "receipts/2027-01/20270101T00-iqaluit-openweather.json"
    },
    "after": {
-    "capture": "2026-12-31T20:25:08Z",
-    "forecast": -12.39,
-    "path": "receipts/2026-12/20261231T18-iqaluit-openweather.json"
+    "capture": "2027-01-01T06:46:58Z",
+    "forecast": -10.82,
+    "path": "receipts/2027-01/20270101T06-iqaluit-openweather.json"
    }
   }
  },
@@ -491,17 +491,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-02T00:00:00Z",
-   "change": 0.62,
+   "valid": "2027-01-02T03:00:00Z",
+   "change": -0.67,
    "before": {
-    "capture": "2026-12-31T20:25:08Z",
-    "forecast": -11.73,
-    "path": "receipts/2026-12/20261231T18-iqaluit-openweather.json"
+    "capture": "2027-01-01T02:21:20Z",
+    "forecast": -12.39,
+    "path": "receipts/2027-01/20270101T00-iqaluit-openweather.json"
    },
    "after": {
-    "capture": "2027-01-01T02:21:20Z",
-    "forecast": -11.11,
-    "path": "receipts/2027-01/20270101T00-iqaluit-openweather.json"
+    "capture": "2027-01-01T06:46:58Z",
+    "forecast": -13.06,
+    "path": "receipts/2027-01/20270101T06-iqaluit-openweather.json"
    }
   }
  },
@@ -532,7 +532,7 @@
   "month": "2027-01",
   "day": 1,
   "period": "Overnight",
-  "eligible": 0,
+  "eligible": 4,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -624,7 +624,7 @@
   "month": "2027-01",
   "day": 2,
   "period": "Overnight",
-  "eligible": 0,
+  "eligible": 4,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -716,7 +716,7 @@
   "month": "2027-01",
   "day": 3,
   "period": "Overnight",
-  "eligible": 0,
+  "eligible": 4,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -808,7 +808,7 @@
   "month": "2027-01",
   "day": 4,
   "period": "Overnight",
-  "eligible": 0,
+  "eligible": 4,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -900,7 +900,7 @@
   "month": "2027-01",
   "day": 5,
   "period": "Overnight",
-  "eligible": 0,
+  "eligible": 4,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,

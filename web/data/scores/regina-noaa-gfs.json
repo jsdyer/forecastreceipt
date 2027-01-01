@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 215,
+  "eligible": 219,
   "matched": 211,
   "sum_error": 133.9,
   "sum_absolute": 345.5,
@@ -118,7 +118,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 207,
+  "eligible": 211,
   "matched": 203,
   "sum_error": 103.4,
   "sum_absolute": 354.2,
@@ -210,7 +210,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 199,
+  "eligible": 203,
   "matched": 195,
   "sum_error": 62.6,
   "sum_absolute": 374.2,
@@ -302,7 +302,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 191,
+  "eligible": 195,
   "matched": 187,
   "sum_error": -40.8,
   "sum_absolute": 460.6,
@@ -394,7 +394,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Evening",
-  "eligible": 183,
+  "eligible": 187,
   "matched": 179,
   "sum_error": -75.2,
   "sum_absolute": 515.8,
@@ -492,16 +492,16 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2027-01-02T00:00:00Z",
-   "change": 0.0,
+   "change": -1.5,
    "before": {
-    "capture": "2026-12-31T23:31:05Z",
-    "forecast": -4.1,
-    "path": "receipts/2026-12/20261231T18-regina-noaa-gfs.json"
-   },
-   "after": {
     "capture": "2027-01-01T02:19:40Z",
     "forecast": -4.1,
     "path": "receipts/2027-01/20270101T00-regina-noaa-gfs.json"
+   },
+   "after": {
+    "capture": "2027-01-01T06:46:33Z",
+    "forecast": -5.6,
+    "path": "receipts/2027-01/20270101T06-regina-noaa-gfs.json"
    }
   }
  },
@@ -532,22 +532,22 @@
   "month": "2027-01",
   "day": 1,
   "period": "Overnight",
-  "eligible": 0,
+  "eligible": 4,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-01T06:00:00Z",
-   "change": 1.9,
+   "valid": "2027-01-01T09:00:00Z",
+   "change": 2.1,
    "before": {
-    "capture": "2026-12-31T14:21:04Z",
-    "forecast": -7.9,
-    "path": "receipts/2026-12/20261231T12-regina-noaa-gfs.json"
+    "capture": "2027-01-01T02:19:40Z",
+    "forecast": -7.4,
+    "path": "receipts/2027-01/20270101T00-regina-noaa-gfs.json"
    },
    "after": {
-    "capture": "2026-12-31T23:31:05Z",
-    "forecast": -6.0,
-    "path": "receipts/2026-12/20261231T18-regina-noaa-gfs.json"
+    "capture": "2027-01-01T06:46:33Z",
+    "forecast": -5.3,
+    "path": "receipts/2027-01/20270101T06-regina-noaa-gfs.json"
    }
   }
  },
@@ -624,7 +624,7 @@
   "month": "2027-01",
   "day": 2,
   "period": "Overnight",
-  "eligible": 0,
+  "eligible": 4,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -716,7 +716,7 @@
   "month": "2027-01",
   "day": 3,
   "period": "Overnight",
-  "eligible": 0,
+  "eligible": 4,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -808,7 +808,7 @@
   "month": "2027-01",
   "day": 4,
   "period": "Overnight",
-  "eligible": 0,
+  "eligible": 4,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -900,7 +900,7 @@
   "month": "2027-01",
   "day": 5,
   "period": "Overnight",
-  "eligible": 0,
+  "eligible": 4,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,

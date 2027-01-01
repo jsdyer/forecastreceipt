@@ -4,9 +4,9 @@
   "day": 1,
   "period": "Afternoon",
   "eligible": 159,
-  "matched": 151,
-  "sum_error": 10.84,
-  "sum_absolute": 326.58,
+  "matched": 159,
+  "sum_error": 25.6,
+  "sum_absolute": 341.34,
   "largest_revision": {
    "valid": "2026-12-30T21:00:00Z",
    "change": 1.59,
@@ -27,9 +27,9 @@
   "day": 1,
   "period": "Evening",
   "eligible": 161,
-  "matched": 153,
-  "sum_error": 62.87,
-  "sum_absolute": 293.05,
+  "matched": 161,
+  "sum_error": 75.36,
+  "sum_absolute": 305.54,
   "largest_revision": {
    "valid": "2026-12-14T00:00:00Z",
    "change": 1.85,
@@ -50,9 +50,9 @@
   "day": 1,
   "period": "Morning",
   "eligible": 157,
-  "matched": 149,
-  "sum_error": -85.03,
-  "sum_absolute": 372.11,
+  "matched": 157,
+  "sum_error": -90.0,
+  "sum_absolute": 378.52,
   "largest_revision": {
    "valid": "2026-12-17T12:00:00Z",
    "change": 2.13,
@@ -73,9 +73,9 @@
   "day": 1,
   "period": "Overnight",
   "eligible": 155,
-  "matched": 147,
-  "sum_error": -21.06,
-  "sum_absolute": 319.42,
+  "matched": 155,
+  "sum_error": -21.12,
+  "sum_absolute": 324.1,
   "largest_revision": {
    "valid": "2026-12-17T09:00:00Z",
    "change": 2.34,
@@ -123,17 +123,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-02T00:00:00Z",
-   "change": 0.04,
+   "valid": "2027-01-02T03:00:00Z",
+   "change": 0.21,
    "before": {
-    "capture": "2027-01-01T02:21:21Z",
-    "forecast": -9.01,
-    "path": "receipts/2027-01/20270101T00-iqaluit-metoffice-global-spot.json"
+    "capture": "2027-01-01T06:46:59Z",
+    "forecast": -10.39,
+    "path": "receipts/2027-01/20270101T06-iqaluit-metoffice-global-spot.json"
    },
    "after": {
-    "capture": "2027-01-01T06:46:59Z",
-    "forecast": -8.97,
-    "path": "receipts/2027-01/20270101T06-iqaluit-metoffice-global-spot.json"
+    "capture": "2027-01-01T14:26:42Z",
+    "forecast": -10.18,
+    "path": "receipts/2027-01/20270101T12-iqaluit-metoffice-global-spot.json"
    }
   }
  },
@@ -141,7 +141,7 @@
   "month": "2027-01",
   "day": 1,
   "period": "Morning",
-  "eligible": 0,
+  "eligible": 4,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -164,7 +164,7 @@
   "month": "2027-01",
   "day": 1,
   "period": "Overnight",
-  "eligible": 4,
+  "eligible": 8,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,

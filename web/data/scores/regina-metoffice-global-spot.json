@@ -4,9 +4,9 @@
   "day": 1,
   "period": "Afternoon",
   "eligible": 159,
-  "matched": 151,
-  "sum_error": 73.97,
-  "sum_absolute": 228.01,
+  "matched": 159,
+  "sum_error": 73.42,
+  "sum_absolute": 230.08,
   "largest_revision": {
    "valid": "2026-12-13T21:00:00Z",
    "change": 2.8,
@@ -27,9 +27,9 @@
   "day": 1,
   "period": "Evening",
   "eligible": 161,
-  "matched": 153,
-  "sum_error": 93.6,
-  "sum_absolute": 216.24,
+  "matched": 161,
+  "sum_error": 89.37,
+  "sum_absolute": 224.37,
   "largest_revision": {
    "valid": "2026-12-14T03:00:00Z",
    "change": 2.65,
@@ -50,9 +50,9 @@
   "day": 1,
   "period": "Morning",
   "eligible": 157,
-  "matched": 149,
-  "sum_error": 207.61,
-  "sum_absolute": 335.65,
+  "matched": 157,
+  "sum_error": 200.08,
+  "sum_absolute": 343.18,
   "largest_revision": {
    "valid": "2026-12-19T12:00:00Z",
    "change": 1.53,
@@ -73,9 +73,9 @@
   "day": 1,
   "period": "Overnight",
   "eligible": 155,
-  "matched": 147,
-  "sum_error": 243.74,
-  "sum_absolute": 303.34,
+  "matched": 155,
+  "sum_error": 238.57,
+  "sum_absolute": 309.05,
   "largest_revision": {
    "valid": "2026-12-14T06:00:00Z",
    "change": 2.51,
@@ -123,17 +123,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-02T00:00:00Z",
-   "change": 0.54,
+   "valid": "2027-01-02T03:00:00Z",
+   "change": -1.04,
    "before": {
-    "capture": "2027-01-01T02:19:41Z",
-    "forecast": -4.96,
-    "path": "receipts/2027-01/20270101T00-regina-metoffice-global-spot.json"
+    "capture": "2027-01-01T06:46:33Z",
+    "forecast": -5.89,
+    "path": "receipts/2027-01/20270101T06-regina-metoffice-global-spot.json"
    },
    "after": {
-    "capture": "2027-01-01T06:46:33Z",
-    "forecast": -4.42,
-    "path": "receipts/2027-01/20270101T06-regina-metoffice-global-spot.json"
+    "capture": "2027-01-01T14:25:02Z",
+    "forecast": -6.93,
+    "path": "receipts/2027-01/20270101T12-regina-metoffice-global-spot.json"
    }
   }
  },
@@ -141,7 +141,7 @@
   "month": "2027-01",
   "day": 1,
   "period": "Morning",
-  "eligible": 0,
+  "eligible": 4,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -164,22 +164,22 @@
   "month": "2027-01",
   "day": 1,
   "period": "Overnight",
-  "eligible": 4,
+  "eligible": 8,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-01T09:00:00Z",
-   "change": 1.09,
+   "valid": "2027-01-02T06:00:00Z",
+   "change": -1.56,
    "before": {
-    "capture": "2026-12-31T14:21:05Z",
-    "forecast": -9.54,
-    "path": "receipts/2026-12/20261231T12-regina-metoffice-global-spot.json"
+    "capture": "2027-01-01T06:46:33Z",
+    "forecast": -6.42,
+    "path": "receipts/2027-01/20270101T06-regina-metoffice-global-spot.json"
    },
    "after": {
-    "capture": "2026-12-31T20:24:30Z",
-    "forecast": -8.45,
-    "path": "receipts/2026-12/20261231T18-regina-metoffice-global-spot.json"
+    "capture": "2027-01-01T14:25:02Z",
+    "forecast": -7.98,
+    "path": "receipts/2027-01/20270101T12-regina-metoffice-global-spot.json"
    }
   }
  }

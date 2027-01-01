@@ -4,9 +4,9 @@
   "day": 1,
   "period": "Afternoon",
   "eligible": 159,
-  "matched": 151,
-  "sum_error": -54.93,
-  "sum_absolute": 267.13,
+  "matched": 159,
+  "sum_error": -32.09,
+  "sum_absolute": 289.97,
   "largest_revision": {
    "valid": "2026-12-15T21:00:00Z",
    "change": -1.42,
@@ -27,9 +27,9 @@
   "day": 1,
   "period": "Evening",
   "eligible": 161,
-  "matched": 153,
-  "sum_error": 160.94,
-  "sum_absolute": 309.94,
+  "matched": 161,
+  "sum_error": 182.46,
+  "sum_absolute": 331.46,
   "largest_revision": {
    "valid": "2026-12-17T00:00:00Z",
    "change": -1.92,
@@ -50,9 +50,9 @@
   "day": 1,
   "period": "Morning",
   "eligible": 157,
-  "matched": 149,
-  "sum_error": 114.49,
-  "sum_absolute": 312.51,
+  "matched": 157,
+  "sum_error": 132.7,
+  "sum_absolute": 330.72,
   "largest_revision": {
    "valid": "2026-12-15T15:00:00Z",
    "change": -1.02,
@@ -73,9 +73,9 @@
   "day": 1,
   "period": "Overnight",
   "eligible": 155,
-  "matched": 147,
-  "sum_error": 120.56,
-  "sum_absolute": 309.16,
+  "matched": 155,
+  "sum_error": 141.0,
+  "sum_absolute": 329.6,
   "largest_revision": {
    "valid": "2026-12-30T09:00:00Z",
    "change": -1.5,
@@ -124,16 +124,16 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2027-01-02T00:00:00Z",
-   "change": -0.1,
+   "change": 0.24,
    "before": {
-    "capture": "2027-01-01T02:20:17Z",
-    "forecast": -1.02,
-    "path": "receipts/2027-01/20270101T00-moncton-metoffice-global-spot.json"
-   },
-   "after": {
     "capture": "2027-01-01T06:46:44Z",
     "forecast": -1.12,
     "path": "receipts/2027-01/20270101T06-moncton-metoffice-global-spot.json"
+   },
+   "after": {
+    "capture": "2027-01-01T14:25:38Z",
+    "forecast": -0.88,
+    "path": "receipts/2027-01/20270101T12-moncton-metoffice-global-spot.json"
    }
   }
  },
@@ -141,7 +141,7 @@
   "month": "2027-01",
   "day": 1,
   "period": "Morning",
-  "eligible": 0,
+  "eligible": 4,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -164,7 +164,7 @@
   "month": "2027-01",
   "day": 1,
   "period": "Overnight",
-  "eligible": 4,
+  "eligible": 8,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,

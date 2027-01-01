@@ -4,9 +4,9 @@
   "day": 1,
   "period": "Afternoon",
   "eligible": 159,
-  "matched": 151,
-  "sum_error": -36.04,
-  "sum_absolute": 283.92,
+  "matched": 159,
+  "sum_error": -32.05,
+  "sum_absolute": 307.79,
   "largest_revision": {
    "valid": "2026-12-14T18:00:00Z",
    "change": -6.98,
@@ -27,9 +27,9 @@
   "day": 1,
   "period": "Evening",
   "eligible": 161,
-  "matched": 153,
-  "sum_error": -25.88,
-  "sum_absolute": 279.78,
+  "matched": 161,
+  "sum_error": -55.16,
+  "sum_absolute": 309.06,
   "largest_revision": {
    "valid": "2026-12-24T03:00:00Z",
    "change": 6.9,
@@ -50,9 +50,9 @@
   "day": 1,
   "period": "Morning",
   "eligible": 157,
-  "matched": 149,
-  "sum_error": -0.18,
-  "sum_absolute": 327.48,
+  "matched": 157,
+  "sum_error": 20.79,
+  "sum_absolute": 350.55,
   "largest_revision": {
    "valid": "2026-12-24T15:00:00Z",
    "change": 6.19,
@@ -73,9 +73,9 @@
   "day": 1,
   "period": "Overnight",
   "eligible": 155,
-  "matched": 147,
-  "sum_error": 32.42,
-  "sum_absolute": 286.76,
+  "matched": 155,
+  "sum_error": 38.6,
+  "sum_absolute": 299.68,
   "largest_revision": {
    "valid": "2026-12-28T06:00:00Z",
    "change": 6.1,
@@ -96,9 +96,9 @@
   "day": 2,
   "period": "Afternoon",
   "eligible": 151,
-  "matched": 143,
-  "sum_error": -90.49,
-  "sum_absolute": 309.47,
+  "matched": 151,
+  "sum_error": -94.93,
+  "sum_absolute": 332.49,
   "largest_revision": {
    "valid": "2026-12-27T18:00:00Z",
    "change": 6.99,
@@ -119,9 +119,9 @@
   "day": 2,
   "period": "Evening",
   "eligible": 153,
-  "matched": 145,
-  "sum_error": -144.45,
-  "sum_absolute": 376.01,
+  "matched": 153,
+  "sum_error": -184.43,
+  "sum_absolute": 415.99,
   "largest_revision": {
    "valid": "2026-12-26T03:00:00Z",
    "change": 6.3,
@@ -142,9 +142,9 @@
   "day": 2,
   "period": "Morning",
   "eligible": 149,
-  "matched": 141,
-  "sum_error": -54.63,
-  "sum_absolute": 330.65,
+  "matched": 149,
+  "sum_error": -35.64,
+  "sum_absolute": 355.44,
   "largest_revision": {
    "valid": "2026-12-21T15:00:00Z",
    "change": 6.38,
@@ -165,9 +165,9 @@
   "day": 2,
   "period": "Overnight",
   "eligible": 147,
-  "matched": 139,
-  "sum_error": -28.31,
-  "sum_absolute": 276.33,
+  "matched": 147,
+  "sum_error": -30.33,
+  "sum_absolute": 291.27,
   "largest_revision": {
    "valid": "2026-12-27T09:00:00Z",
    "change": 7.66,
@@ -188,9 +188,9 @@
   "day": 3,
   "period": "Afternoon",
   "eligible": 143,
-  "matched": 135,
-  "sum_error": -307.22,
-  "sum_absolute": 342.24,
+  "matched": 143,
+  "sum_error": -334.36,
+  "sum_absolute": 369.38,
   "largest_revision": {
    "valid": "2026-12-24T18:00:00Z",
    "change": 4.74,
@@ -211,9 +211,9 @@
   "day": 3,
   "period": "Evening",
   "eligible": 145,
-  "matched": 137,
-  "sum_error": -305.39,
-  "sum_absolute": 367.19,
+  "matched": 145,
+  "sum_error": -358.97,
+  "sum_absolute": 420.77,
   "largest_revision": {
    "valid": "2026-12-29T00:00:00Z",
    "change": 4.12,
@@ -234,9 +234,9 @@
   "day": 3,
   "period": "Morning",
   "eligible": 141,
-  "matched": 133,
-  "sum_error": -270.98,
-  "sum_absolute": 310.94,
+  "matched": 141,
+  "sum_error": -291.76,
+  "sum_absolute": 334.46,
   "largest_revision": {
    "valid": "2026-12-24T15:00:00Z",
    "change": 6.05,
@@ -257,9 +257,9 @@
   "day": 3,
   "period": "Overnight",
   "eligible": 139,
-  "matched": 131,
-  "sum_error": -214.04,
-  "sum_absolute": 296.78,
+  "matched": 139,
+  "sum_error": -229.53,
+  "sum_absolute": 312.27,
   "largest_revision": {
    "valid": "2026-12-31T06:00:00Z",
    "change": -4.61,
@@ -280,9 +280,9 @@
   "day": 4,
   "period": "Afternoon",
   "eligible": 135,
-  "matched": 127,
-  "sum_error": -314.05,
-  "sum_absolute": 348.11,
+  "matched": 135,
+  "sum_error": -352.43,
+  "sum_absolute": 386.49,
   "largest_revision": {
    "valid": "2026-12-28T18:00:00Z",
    "change": -4.78,
@@ -303,9 +303,9 @@
   "day": 4,
   "period": "Evening",
   "eligible": 137,
-  "matched": 129,
-  "sum_error": -271.81,
-  "sum_absolute": 319.77,
+  "matched": 137,
+  "sum_error": -327.27,
+  "sum_absolute": 375.23,
   "largest_revision": {
    "valid": "2026-12-27T00:00:00Z",
    "change": 6.48,
@@ -326,9 +326,9 @@
   "day": 4,
   "period": "Morning",
   "eligible": 133,
-  "matched": 125,
-  "sum_error": -174.95,
-  "sum_absolute": 259.35,
+  "matched": 133,
+  "sum_error": -189.62,
+  "sum_absolute": 278.36,
   "largest_revision": {
    "valid": "2026-12-27T15:00:00Z",
    "change": -6.55,
@@ -349,9 +349,9 @@
   "day": 4,
   "period": "Overnight",
   "eligible": 131,
-  "matched": 123,
-  "sum_error": -199.42,
-  "sum_absolute": 278.54,
+  "matched": 131,
+  "sum_error": -206.61,
+  "sum_absolute": 292.37,
   "largest_revision": {
    "valid": "2026-12-31T06:00:00Z",
    "change": 6.64,
@@ -372,9 +372,9 @@
   "day": 5,
   "period": "Afternoon",
   "eligible": 127,
-  "matched": 119,
-  "sum_error": -281.11,
-  "sum_absolute": 314.91,
+  "matched": 127,
+  "sum_error": -315.33,
+  "sum_absolute": 349.13,
   "largest_revision": {
    "valid": "2026-12-28T18:00:00Z",
    "change": 5.82,
@@ -395,9 +395,9 @@
   "day": 5,
   "period": "Evening",
   "eligible": 129,
-  "matched": 121,
-  "sum_error": -290.08,
-  "sum_absolute": 347.08,
+  "matched": 129,
+  "sum_error": -330.73,
+  "sum_absolute": 387.73,
   "largest_revision": {
    "valid": "2026-12-27T03:00:00Z",
    "change": 6.32,
@@ -418,9 +418,9 @@
   "day": 5,
   "period": "Morning",
   "eligible": 125,
-  "matched": 117,
-  "sum_error": -211.62,
-  "sum_absolute": 311.36,
+  "matched": 125,
+  "sum_error": -235.94,
+  "sum_absolute": 335.68,
   "largest_revision": {
    "valid": "2026-12-30T15:00:00Z",
    "change": 5.37,
@@ -441,9 +441,9 @@
   "day": 5,
   "period": "Overnight",
   "eligible": 123,
-  "matched": 115,
-  "sum_error": -252.86,
-  "sum_absolute": 295.82,
+  "matched": 123,
+  "sum_error": -263.78,
+  "sum_absolute": 313.6,
   "largest_revision": {
    "valid": "2026-12-27T09:00:00Z",
    "change": 6.67,
@@ -468,17 +468,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-01T21:00:00Z",
-   "change": 1.21,
+   "valid": "2027-01-01T18:00:00Z",
+   "change": -6.29,
    "before": {
-    "capture": "2026-12-31T20:24:26Z",
-    "forecast": -0.22,
-    "path": "receipts/2026-12/20261231T18-calgary-openweather.json"
+    "capture": "2027-01-01T06:46:30Z",
+    "forecast": 0.16,
+    "path": "receipts/2027-01/20270101T06-calgary-openweather.json"
    },
    "after": {
-    "capture": "2027-01-01T02:19:13Z",
-    "forecast": 0.99,
-    "path": "receipts/2027-01/20270101T00-calgary-openweather.json"
+    "capture": "2027-01-01T14:24:33Z",
+    "forecast": -6.13,
+    "path": "receipts/2027-01/20270101T12-calgary-openweather.json"
    }
   }
  },
@@ -491,17 +491,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-02T00:00:00Z",
-   "change": -0.49,
+   "valid": "2027-01-02T03:00:00Z",
+   "change": 2.97,
    "before": {
-    "capture": "2026-12-31T20:24:26Z",
-    "forecast": -1.01,
-    "path": "receipts/2026-12/20261231T18-calgary-openweather.json"
+    "capture": "2027-01-01T06:46:30Z",
+    "forecast": -7.04,
+    "path": "receipts/2027-01/20270101T06-calgary-openweather.json"
    },
    "after": {
-    "capture": "2027-01-01T02:19:13Z",
-    "forecast": -1.5,
-    "path": "receipts/2027-01/20270101T00-calgary-openweather.json"
+    "capture": "2027-01-01T14:24:33Z",
+    "forecast": -4.07,
+    "path": "receipts/2027-01/20270101T12-calgary-openweather.json"
    }
   }
  },
@@ -509,7 +509,7 @@
   "month": "2027-01",
   "day": 1,
   "period": "Morning",
-  "eligible": 0,
+  "eligible": 4,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -532,7 +532,7 @@
   "month": "2027-01",
   "day": 1,
   "period": "Overnight",
-  "eligible": 4,
+  "eligible": 8,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -601,7 +601,7 @@
   "month": "2027-01",
   "day": 2,
   "period": "Morning",
-  "eligible": 0,
+  "eligible": 4,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -624,7 +624,7 @@
   "month": "2027-01",
   "day": 2,
   "period": "Overnight",
-  "eligible": 4,
+  "eligible": 8,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -652,17 +652,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-02T18:00:00Z",
-   "change": 1.35,
+   "valid": "2027-01-03T21:00:00Z",
+   "change": -1.62,
    "before": {
-    "capture": "2026-12-30T20:21:31Z",
-    "forecast": -7.49,
-    "path": "receipts/2026-12/20261230T18-calgary-openweather.json"
+    "capture": "2027-01-01T06:46:30Z",
+    "forecast": -6.09,
+    "path": "receipts/2027-01/20270101T06-calgary-openweather.json"
    },
    "after": {
-    "capture": "2026-12-31T02:22:36Z",
-    "forecast": -6.14,
-    "path": "receipts/2026-12/20261231T00-calgary-openweather.json"
+    "capture": "2027-01-01T14:24:33Z",
+    "forecast": -7.71,
+    "path": "receipts/2027-01/20270101T12-calgary-openweather.json"
    }
   }
  },
@@ -676,16 +676,16 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2027-01-04T03:00:00Z",
-   "change": 6.4,
+   "change": -6.87,
    "before": {
-    "capture": "2027-01-01T02:19:13Z",
-    "forecast": -11.63,
-    "path": "receipts/2027-01/20270101T00-calgary-openweather.json"
-   },
-   "after": {
     "capture": "2027-01-01T06:46:30Z",
     "forecast": -5.23,
     "path": "receipts/2027-01/20270101T06-calgary-openweather.json"
+   },
+   "after": {
+    "capture": "2027-01-01T14:24:33Z",
+    "forecast": -12.1,
+    "path": "receipts/2027-01/20270101T12-calgary-openweather.json"
    }
   }
  },
@@ -693,7 +693,7 @@
   "month": "2027-01",
   "day": 3,
   "period": "Morning",
-  "eligible": 0,
+  "eligible": 4,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -716,7 +716,7 @@
   "month": "2027-01",
   "day": 3,
   "period": "Overnight",
-  "eligible": 4,
+  "eligible": 8,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -785,22 +785,22 @@
   "month": "2027-01",
   "day": 4,
   "period": "Morning",
-  "eligible": 0,
+  "eligible": 4,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-04T15:00:00Z",
-   "change": 8.11,
+   "valid": "2027-01-05T12:00:00Z",
+   "change": -10.4,
    "before": {
-    "capture": "2027-01-01T02:19:13Z",
-    "forecast": -15.08,
-    "path": "receipts/2027-01/20270101T00-calgary-openweather.json"
+    "capture": "2027-01-01T06:46:30Z",
+    "forecast": -1.76,
+    "path": "receipts/2027-01/20270101T06-calgary-openweather.json"
    },
    "after": {
-    "capture": "2027-01-01T06:46:30Z",
-    "forecast": -6.97,
-    "path": "receipts/2027-01/20270101T06-calgary-openweather.json"
+    "capture": "2027-01-01T14:24:33Z",
+    "forecast": -12.16,
+    "path": "receipts/2027-01/20270101T12-calgary-openweather.json"
    }
   }
  },
@@ -808,22 +808,22 @@
   "month": "2027-01",
   "day": 4,
   "period": "Overnight",
-  "eligible": 4,
+  "eligible": 8,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-05T06:00:00Z",
-   "change": 4.22,
+   "valid": "2027-01-05T09:00:00Z",
+   "change": -7.01,
    "before": {
-    "capture": "2027-01-01T02:19:13Z",
-    "forecast": -9.38,
-    "path": "receipts/2027-01/20270101T00-calgary-openweather.json"
+    "capture": "2027-01-01T06:46:30Z",
+    "forecast": -3.31,
+    "path": "receipts/2027-01/20270101T06-calgary-openweather.json"
    },
    "after": {
-    "capture": "2027-01-01T06:46:30Z",
-    "forecast": -5.16,
-    "path": "receipts/2027-01/20270101T06-calgary-openweather.json"
+    "capture": "2027-01-01T14:24:33Z",
+    "forecast": -10.32,
+    "path": "receipts/2027-01/20270101T12-calgary-openweather.json"
    }
   }
  },
@@ -877,22 +877,22 @@
   "month": "2027-01",
   "day": 5,
   "period": "Morning",
-  "eligible": 0,
+  "eligible": 4,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-05T12:00:00Z",
-   "change": 5.9,
+   "valid": "2027-01-05T15:00:00Z",
+   "change": -9.17,
    "before": {
-    "capture": "2027-01-01T02:19:13Z",
-    "forecast": -7.66,
-    "path": "receipts/2027-01/20270101T00-calgary-openweather.json"
+    "capture": "2027-01-01T06:46:30Z",
+    "forecast": -1.41,
+    "path": "receipts/2027-01/20270101T06-calgary-openweather.json"
    },
    "after": {
-    "capture": "2027-01-01T06:46:30Z",
-    "forecast": -1.76,
-    "path": "receipts/2027-01/20270101T06-calgary-openweather.json"
+    "capture": "2027-01-01T14:24:33Z",
+    "forecast": -10.58,
+    "path": "receipts/2027-01/20270101T12-calgary-openweather.json"
    }
   }
  },
@@ -900,7 +900,7 @@
   "month": "2027-01",
   "day": 5,
   "period": "Overnight",
-  "eligible": 4,
+  "eligible": 8,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,

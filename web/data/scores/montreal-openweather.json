@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 153,
+  "eligible": 157,
   "matched": 153,
   "sum_error": -5.77,
   "sum_absolute": 199.17,
@@ -118,7 +118,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Evening",
-  "eligible": 145,
+  "eligible": 149,
   "matched": 145,
   "sum_error": -135.7,
   "sum_absolute": 237.68,
@@ -210,7 +210,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Evening",
-  "eligible": 137,
+  "eligible": 141,
   "matched": 137,
   "sum_error": -146.87,
   "sum_absolute": 231.41,
@@ -302,7 +302,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Evening",
-  "eligible": 129,
+  "eligible": 133,
   "matched": 129,
   "sum_error": -118.58,
   "sum_absolute": 195.44,
@@ -394,7 +394,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Evening",
-  "eligible": 121,
+  "eligible": 125,
   "matched": 121,
   "sum_error": -140.1,
   "sum_absolute": 208.32,
@@ -469,16 +469,39 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2027-01-01T18:00:00Z",
-   "change": 0,
+   "change": 0.88,
    "before": {
-    "capture": "2026-12-31T14:21:10Z",
-    "forecast": -8,
-    "path": "receipts/2026-12/20261231T12-montreal-openweather.json"
-   },
-   "after": {
     "capture": "2026-12-31T20:24:42Z",
     "forecast": -8,
     "path": "receipts/2026-12/20261231T18-montreal-openweather.json"
+   },
+   "after": {
+    "capture": "2027-01-01T02:20:14Z",
+    "forecast": -7.12,
+    "path": "receipts/2027-01/20270101T00-montreal-openweather.json"
+   }
+  }
+ },
+ {
+  "month": "2027-01",
+  "day": 1,
+  "period": "Evening",
+  "eligible": 0,
+  "matched": 0,
+  "sum_error": 0,
+  "sum_absolute": 0,
+  "largest_revision": {
+   "valid": "2027-01-02T00:00:00Z",
+   "change": 0.54,
+   "before": {
+    "capture": "2026-12-31T20:24:42Z",
+    "forecast": -9.28,
+    "path": "receipts/2026-12/20261231T18-montreal-openweather.json"
+   },
+   "after": {
+    "capture": "2027-01-01T02:20:14Z",
+    "forecast": -8.74,
+    "path": "receipts/2027-01/20270101T00-montreal-openweather.json"
    }
   }
  },
@@ -491,17 +514,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-01T12:00:00Z",
-   "change": -0.63,
+   "valid": "2027-01-01T15:00:00Z",
+   "change": 0.81,
    "before": {
-    "capture": "2026-12-31T06:12:20Z",
-    "forecast": -10.91,
-    "path": "receipts/2026-12/20261231T06-montreal-openweather.json"
+    "capture": "2026-12-31T20:24:42Z",
+    "forecast": -9.84,
+    "path": "receipts/2026-12/20261231T18-montreal-openweather.json"
    },
    "after": {
-    "capture": "2026-12-31T14:21:10Z",
-    "forecast": -11.54,
-    "path": "receipts/2026-12/20261231T12-montreal-openweather.json"
+    "capture": "2027-01-01T02:20:14Z",
+    "forecast": -9.03,
+    "path": "receipts/2027-01/20270101T00-montreal-openweather.json"
    }
   }
  },
@@ -515,16 +538,16 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2027-01-01T06:00:00Z",
-   "change": -1.05,
+   "change": 3.84,
    "before": {
-    "capture": "2026-12-31T06:12:20Z",
-    "forecast": -9.94,
-    "path": "receipts/2026-12/20261231T06-montreal-openweather.json"
+    "capture": "2026-12-31T20:24:42Z",
+    "forecast": -10.99,
+    "path": "receipts/2026-12/20261231T18-montreal-openweather.json"
    },
    "after": {
-    "capture": "2026-12-31T14:21:10Z",
-    "forecast": -10.99,
-    "path": "receipts/2026-12/20261231T12-montreal-openweather.json"
+    "capture": "2027-01-01T02:20:14Z",
+    "forecast": -7.15,
+    "path": "receipts/2027-01/20270101T00-montreal-openweather.json"
    }
   }
  },
@@ -652,17 +675,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-02T03:00:00Z",
-   "change": -1.49,
+   "valid": "2027-01-04T00:00:00Z",
+   "change": -1.63,
    "before": {
-    "capture": "2026-12-30T06:13:42Z",
-    "forecast": -7.87,
-    "path": "receipts/2026-12/20261230T06-montreal-openweather.json"
+    "capture": "2026-12-31T20:24:42Z",
+    "forecast": -7.41,
+    "path": "receipts/2026-12/20261231T18-montreal-openweather.json"
    },
    "after": {
-    "capture": "2026-12-30T14:16:36Z",
-    "forecast": -9.36,
-    "path": "receipts/2026-12/20261230T12-montreal-openweather.json"
+    "capture": "2027-01-01T02:20:14Z",
+    "forecast": -9.04,
+    "path": "receipts/2027-01/20270101T00-montreal-openweather.json"
    }
   }
  },

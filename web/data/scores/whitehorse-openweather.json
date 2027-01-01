@@ -3,7 +3,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Afternoon",
-  "eligible": 156,
+  "eligible": 160,
   "matched": 152,
   "sum_error": -549.54,
   "sum_absolute": 575.96,
@@ -95,7 +95,7 @@
   "month": "2026-12",
   "day": 2,
   "period": "Afternoon",
-  "eligible": 148,
+  "eligible": 152,
   "matched": 144,
   "sum_error": -778.99,
   "sum_absolute": 788.59,
@@ -187,7 +187,7 @@
   "month": "2026-12",
   "day": 3,
   "period": "Afternoon",
-  "eligible": 140,
+  "eligible": 144,
   "matched": 136,
   "sum_error": -809.22,
   "sum_absolute": 810.98,
@@ -279,7 +279,7 @@
   "month": "2026-12",
   "day": 4,
   "period": "Afternoon",
-  "eligible": 132,
+  "eligible": 136,
   "matched": 128,
   "sum_error": -749.15,
   "sum_absolute": 759.69,
@@ -371,7 +371,7 @@
   "month": "2026-12",
   "day": 5,
   "period": "Afternoon",
-  "eligible": 124,
+  "eligible": 128,
   "matched": 120,
   "sum_error": -692.03,
   "sum_absolute": 704.95,
@@ -462,6 +462,29 @@
  {
   "month": "2027-01",
   "day": 1,
+  "period": "Afternoon",
+  "eligible": 0,
+  "matched": 0,
+  "sum_error": 0,
+  "sum_absolute": 0,
+  "largest_revision": {
+   "valid": "2027-01-01T21:00:00Z",
+   "change": 1.59,
+   "before": {
+    "capture": "2026-12-31T20:24:58Z",
+    "forecast": -13.97,
+    "path": "receipts/2026-12/20261231T18-whitehorse-openweather.json"
+   },
+   "after": {
+    "capture": "2027-01-01T02:20:49Z",
+    "forecast": -12.38,
+    "path": "receipts/2027-01/20270101T00-whitehorse-openweather.json"
+   }
+  }
+ },
+ {
+  "month": "2027-01",
+  "day": 1,
   "period": "Morning",
   "eligible": 0,
   "matched": 0,
@@ -492,16 +515,16 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2027-01-01T09:00:00Z",
-   "change": 0.84,
+   "change": 3.38,
    "before": {
-    "capture": "2026-12-31T14:22:10Z",
-    "forecast": -17.49,
-    "path": "receipts/2026-12/20261231T12-whitehorse-openweather.json"
-   },
-   "after": {
     "capture": "2026-12-31T20:24:58Z",
     "forecast": -16.65,
     "path": "receipts/2026-12/20261231T18-whitehorse-openweather.json"
+   },
+   "after": {
+    "capture": "2027-01-01T02:20:49Z",
+    "forecast": -13.27,
+    "path": "receipts/2027-01/20270101T00-whitehorse-openweather.json"
    }
   }
  },

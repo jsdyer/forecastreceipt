@@ -3,7 +3,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Afternoon",
-  "eligible": 156,
+  "eligible": 160,
   "matched": 152,
   "sum_error": -16.97,
   "sum_absolute": 139.61,
@@ -94,12 +94,35 @@
  {
   "month": "2027-01",
   "day": 1,
-  "period": "Morning",
+  "period": "Afternoon",
   "eligible": 0,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": null
+ },
+ {
+  "month": "2027-01",
+  "day": 1,
+  "period": "Morning",
+  "eligible": 0,
+  "matched": 0,
+  "sum_error": 0,
+  "sum_absolute": 0,
+  "largest_revision": {
+   "valid": "2027-01-01T18:00:00Z",
+   "change": 0.3,
+   "before": {
+    "capture": "2026-12-31T20:24:18Z",
+    "forecast": 3.6,
+    "path": "receipts/2026-12/20261231T18-langley-metoffice-global-spot.json"
+   },
+   "after": {
+    "capture": "2027-01-01T02:19:08Z",
+    "forecast": 3.9,
+    "path": "receipts/2027-01/20270101T00-langley-metoffice-global-spot.json"
+   }
+  }
  },
  {
   "month": "2027-01",

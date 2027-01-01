@@ -26,7 +26,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Evening",
-  "eligible": 153,
+  "eligible": 157,
   "matched": 153,
   "sum_error": -200.95,
   "sum_absolute": 354.49,
@@ -95,6 +95,29 @@
   "month": "2027-01",
   "day": 1,
   "period": "Afternoon",
+  "eligible": 0,
+  "matched": 0,
+  "sum_error": 0,
+  "sum_absolute": 0,
+  "largest_revision": {
+   "valid": "2027-01-01T18:00:00Z",
+   "change": 0.07,
+   "before": {
+    "capture": "2026-12-31T20:24:26Z",
+    "forecast": -4.41,
+    "path": "receipts/2026-12/20261231T18-calgary-metoffice-global-spot.json"
+   },
+   "after": {
+    "capture": "2027-01-01T02:19:13Z",
+    "forecast": -4.34,
+    "path": "receipts/2027-01/20270101T00-calgary-metoffice-global-spot.json"
+   }
+  }
+ },
+ {
+  "month": "2027-01",
+  "day": 1,
+  "period": "Evening",
   "eligible": 0,
   "matched": 0,
   "sum_error": 0,

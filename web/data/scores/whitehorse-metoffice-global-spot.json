@@ -3,7 +3,7 @@
   "month": "2026-12",
   "day": 1,
   "period": "Afternoon",
-  "eligible": 156,
+  "eligible": 160,
   "matched": 152,
   "sum_error": -258.64,
   "sum_absolute": 340.7,
@@ -94,12 +94,35 @@
  {
   "month": "2027-01",
   "day": 1,
-  "period": "Morning",
+  "period": "Afternoon",
   "eligible": 0,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": null
+ },
+ {
+  "month": "2027-01",
+  "day": 1,
+  "period": "Morning",
+  "eligible": 0,
+  "matched": 0,
+  "sum_error": 0,
+  "sum_absolute": 0,
+  "largest_revision": {
+   "valid": "2027-01-01T15:00:00Z",
+   "change": 0.4,
+   "before": {
+    "capture": "2026-12-31T20:24:59Z",
+    "forecast": -12.26,
+    "path": "receipts/2026-12/20261231T18-whitehorse-metoffice-global-spot.json"
+   },
+   "after": {
+    "capture": "2027-01-01T02:20:50Z",
+    "forecast": -11.86,
+    "path": "receipts/2027-01/20270101T00-whitehorse-metoffice-global-spot.json"
+   }
+  }
  },
  {
   "month": "2027-01",

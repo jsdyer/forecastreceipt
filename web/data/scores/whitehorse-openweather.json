@@ -463,7 +463,7 @@
   "month": "2027-01",
   "day": 1,
   "period": "Afternoon",
-  "eligible": 0,
+  "eligible": 8,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -491,17 +491,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-02T03:00:00Z",
-   "change": 2.23,
+   "valid": "2027-01-02T06:00:00Z",
+   "change": 4.23,
    "before": {
-    "capture": "2027-01-01T14:26:11Z",
-    "forecast": -12.86,
-    "path": "receipts/2027-01/20270101T12-whitehorse-openweather.json"
+    "capture": "2027-01-01T19:49:10Z",
+    "forecast": -14.08,
+    "path": "receipts/2027-01/20270101T18-whitehorse-openweather.json"
    },
    "after": {
-    "capture": "2027-01-01T19:49:10Z",
-    "forecast": -10.63,
-    "path": "receipts/2027-01/20270101T18-whitehorse-openweather.json"
+    "capture": "2027-01-02T02:21:21Z",
+    "forecast": -9.85,
+    "path": "receipts/2027-01/20270102T00-whitehorse-openweather.json"
    }
   }
  },
@@ -555,7 +555,7 @@
   "month": "2027-01",
   "day": 2,
   "period": "Afternoon",
-  "eligible": 0,
+  "eligible": 8,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -647,22 +647,22 @@
   "month": "2027-01",
   "day": 3,
   "period": "Afternoon",
-  "eligible": 0,
+  "eligible": 8,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-02T21:00:00Z",
-   "change": -1.76,
+   "valid": "2027-01-05T00:00:00Z",
+   "change": 2.05,
    "before": {
-    "capture": "2026-12-31T02:24:09Z",
-    "forecast": -16.31,
-    "path": "receipts/2026-12/20261231T00-whitehorse-openweather.json"
+    "capture": "2027-01-01T19:49:10Z",
+    "forecast": -23.41,
+    "path": "receipts/2027-01/20270101T18-whitehorse-openweather.json"
    },
    "after": {
-    "capture": "2026-12-31T06:12:26Z",
-    "forecast": -18.07,
-    "path": "receipts/2026-12/20261231T06-whitehorse-openweather.json"
+    "capture": "2027-01-02T02:21:21Z",
+    "forecast": -21.36,
+    "path": "receipts/2027-01/20270102T00-whitehorse-openweather.json"
    }
   }
  },
@@ -739,7 +739,7 @@
   "month": "2027-01",
   "day": 4,
   "period": "Afternoon",
-  "eligible": 0,
+  "eligible": 8,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -831,7 +831,7 @@
   "month": "2027-01",
   "day": 5,
   "period": "Afternoon",
-  "eligible": 0,
+  "eligible": 8,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,

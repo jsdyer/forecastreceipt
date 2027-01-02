@@ -95,7 +95,7 @@
   "month": "2027-01",
   "day": 1,
   "period": "Afternoon",
-  "eligible": 4,
+  "eligible": 8,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -118,7 +118,7 @@
   "month": "2027-01",
   "day": 1,
   "period": "Evening",
-  "eligible": 0,
+  "eligible": 4,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -146,17 +146,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-01T12:00:00Z",
-   "change": -0.39,
+   "valid": "2027-01-02T12:00:00Z",
+   "change": 0.42,
    "before": {
-    "capture": "2026-12-31T14:22:13Z",
-    "forecast": -8.69,
-    "path": "receipts/2026-12/20261231T12-yellowknife-metoffice-global-spot.json"
+    "capture": "2027-01-01T19:49:14Z",
+    "forecast": -9.52,
+    "path": "receipts/2027-01/20270101T18-yellowknife-metoffice-global-spot.json"
    },
    "after": {
-    "capture": "2026-12-31T20:25:03Z",
-    "forecast": -9.08,
-    "path": "receipts/2026-12/20261231T18-yellowknife-metoffice-global-spot.json"
+    "capture": "2027-01-02T02:21:23Z",
+    "forecast": -9.1,
+    "path": "receipts/2027-01/20270102T00-yellowknife-metoffice-global-spot.json"
    }
   }
  },

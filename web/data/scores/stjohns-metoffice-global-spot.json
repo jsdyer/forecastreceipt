@@ -118,22 +118,22 @@
   "month": "2027-01",
   "day": 1,
   "period": "Evening",
-  "eligible": 4,
+  "eligible": 8,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-02T00:00:00Z",
-   "change": 0.23,
+   "valid": "2027-01-03T00:00:00Z",
+   "change": -0.3,
    "before": {
-    "capture": "2027-01-01T14:26:09Z",
-    "forecast": 1.18,
-    "path": "receipts/2027-01/20270101T12-stjohns-metoffice-global-spot.json"
+    "capture": "2027-01-02T02:21:18Z",
+    "forecast": 0.06,
+    "path": "receipts/2027-01/20270102T00-stjohns-metoffice-global-spot.json"
    },
    "after": {
-    "capture": "2027-01-01T19:49:09Z",
-    "forecast": 1.41,
-    "path": "receipts/2027-01/20270101T18-stjohns-metoffice-global-spot.json"
+    "capture": "2027-01-02T06:03:16Z",
+    "forecast": -0.24,
+    "path": "receipts/2027-01/20270102T06-stjohns-metoffice-global-spot.json"
    }
   }
  },
@@ -164,7 +164,7 @@
   "month": "2027-01",
   "day": 1,
   "period": "Overnight",
-  "eligible": 8,
+  "eligible": 12,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,

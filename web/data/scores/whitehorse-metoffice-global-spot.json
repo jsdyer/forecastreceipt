@@ -118,7 +118,7 @@
   "month": "2027-01",
   "day": 1,
   "period": "Evening",
-  "eligible": 0,
+  "eligible": 8,
   "matched": 0,
   "sum_error": 0,
   "sum_absolute": 0,
@@ -146,17 +146,17 @@
   "sum_error": 0,
   "sum_absolute": 0,
   "largest_revision": {
-   "valid": "2027-01-01T18:00:00Z",
-   "change": 1.26,
+   "valid": "2027-01-02T15:00:00Z",
+   "change": -2.65,
    "before": {
-    "capture": "2027-01-01T06:46:53Z",
-    "forecast": -10.65,
-    "path": "receipts/2027-01/20270101T06-whitehorse-metoffice-global-spot.json"
+    "capture": "2027-01-02T02:21:21Z",
+    "forecast": -13.17,
+    "path": "receipts/2027-01/20270102T00-whitehorse-metoffice-global-spot.json"
    },
    "after": {
-    "capture": "2027-01-01T14:26:11Z",
-    "forecast": -9.39,
-    "path": "receipts/2027-01/20270101T12-whitehorse-metoffice-global-spot.json"
+    "capture": "2027-01-02T06:03:43Z",
+    "forecast": -15.82,
+    "path": "receipts/2027-01/20270102T06-whitehorse-metoffice-global-spot.json"
    }
   }
  },
@@ -170,16 +170,16 @@
   "sum_absolute": 0,
   "largest_revision": {
    "valid": "2027-01-02T09:00:00Z",
-   "change": -1.11,
+   "change": -3.08,
    "before": {
-    "capture": "2027-01-01T14:26:11Z",
-    "forecast": -12.45,
-    "path": "receipts/2027-01/20270101T12-whitehorse-metoffice-global-spot.json"
+    "capture": "2027-01-02T02:21:21Z",
+    "forecast": -12.88,
+    "path": "receipts/2027-01/20270102T00-whitehorse-metoffice-global-spot.json"
    },
    "after": {
-    "capture": "2027-01-01T19:49:11Z",
-    "forecast": -13.56,
-    "path": "receipts/2027-01/20270101T18-whitehorse-metoffice-global-spot.json"
+    "capture": "2027-01-02T06:03:43Z",
+    "forecast": -15.96,
+    "path": "receipts/2027-01/20270102T06-whitehorse-metoffice-global-spot.json"
    }
   }
  }

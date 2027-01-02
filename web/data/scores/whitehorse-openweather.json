@@ -532,7 +532,7 @@
   "month": "2027-01",
   "day": 1,
   "period": "Overnight",
-  "eligible": 8,
+  "eligible": 16,
   "matched": 8,
   "sum_error": -38.8,
   "sum_absolute": 38.8,
@@ -624,7 +624,7 @@
   "month": "2027-01",
   "day": 2,
   "period": "Overnight",
-  "eligible": 8,
+  "eligible": 16,
   "matched": 8,
   "sum_error": -39.68,
   "sum_absolute": 39.68,
@@ -675,17 +675,17 @@
   "sum_error": -33.46,
   "sum_absolute": 33.46,
   "largest_revision": {
-   "valid": "2027-01-03T03:00:00Z",
-   "change": -2.49,
+   "valid": "2027-01-05T03:00:00Z",
+   "change": -3.02,
    "before": {
-    "capture": "2026-12-31T02:24:09Z",
-    "forecast": -20.11,
-    "path": "receipts/2026-12/20261231T00-whitehorse-openweather.json"
+    "capture": "2027-01-02T06:03:43Z",
+    "forecast": -21.79,
+    "path": "receipts/2027-01/20270102T06-whitehorse-openweather.json"
    },
    "after": {
-    "capture": "2026-12-31T06:12:26Z",
-    "forecast": -22.6,
-    "path": "receipts/2026-12/20261231T06-whitehorse-openweather.json"
+    "capture": "2027-01-02T13:37:43Z",
+    "forecast": -24.81,
+    "path": "receipts/2027-01/20270102T12-whitehorse-openweather.json"
    }
   }
  },
@@ -716,7 +716,7 @@
   "month": "2027-01",
   "day": 3,
   "period": "Overnight",
-  "eligible": 8,
+  "eligible": 16,
   "matched": 8,
   "sum_error": -58.2,
   "sum_absolute": 58.2,
@@ -808,7 +808,7 @@
   "month": "2027-01",
   "day": 4,
   "period": "Overnight",
-  "eligible": 8,
+  "eligible": 16,
   "matched": 8,
   "sum_error": -56.5,
   "sum_absolute": 56.5,
@@ -900,7 +900,7 @@
   "month": "2027-01",
   "day": 5,
   "period": "Overnight",
-  "eligible": 8,
+  "eligible": 16,
   "matched": 8,
   "sum_error": -48.09,
   "sum_absolute": 48.09,

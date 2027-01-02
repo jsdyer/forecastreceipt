@@ -123,17 +123,17 @@
   "sum_error": 11.21,
   "sum_absolute": 11.21,
   "largest_revision": {
-   "valid": "2027-01-02T00:00:00Z",
-   "change": 0.24,
+   "valid": "2027-01-03T03:00:00Z",
+   "change": 1.11,
    "before": {
-    "capture": "2027-01-01T14:26:42Z",
-    "forecast": -8.91,
-    "path": "receipts/2027-01/20270101T12-iqaluit-metoffice-global-spot.json"
+    "capture": "2027-01-02T06:03:48Z",
+    "forecast": -18.6,
+    "path": "receipts/2027-01/20270102T06-iqaluit-metoffice-global-spot.json"
    },
    "after": {
-    "capture": "2027-01-01T19:49:42Z",
-    "forecast": -8.67,
-    "path": "receipts/2027-01/20270101T18-iqaluit-metoffice-global-spot.json"
+    "capture": "2027-01-02T13:38:12Z",
+    "forecast": -17.49,
+    "path": "receipts/2027-01/20270102T12-iqaluit-metoffice-global-spot.json"
    }
   }
  },
@@ -141,22 +141,22 @@
   "month": "2027-01",
   "day": 1,
   "period": "Morning",
-  "eligible": 8,
+  "eligible": 12,
   "matched": 8,
   "sum_error": -6.18,
   "sum_absolute": 6.18,
   "largest_revision": {
-   "valid": "2027-01-02T12:00:00Z",
-   "change": -0.46,
+   "valid": "2027-01-02T15:00:00Z",
+   "change": 0.49,
    "before": {
-    "capture": "2027-01-02T02:21:54Z",
-    "forecast": -12.19,
-    "path": "receipts/2027-01/20270102T00-iqaluit-metoffice-global-spot.json"
+    "capture": "2027-01-02T06:03:48Z",
+    "forecast": -13.87,
+    "path": "receipts/2027-01/20270102T06-iqaluit-metoffice-global-spot.json"
    },
    "after": {
-    "capture": "2027-01-02T06:03:48Z",
-    "forecast": -12.65,
-    "path": "receipts/2027-01/20270102T06-iqaluit-metoffice-global-spot.json"
+    "capture": "2027-01-02T13:38:12Z",
+    "forecast": -13.38,
+    "path": "receipts/2027-01/20270102T12-iqaluit-metoffice-global-spot.json"
    }
   }
  },
@@ -164,7 +164,7 @@
   "month": "2027-01",
   "day": 1,
   "period": "Overnight",
-  "eligible": 12,
+  "eligible": 16,
   "matched": 8,
   "sum_error": 6.89,
   "sum_absolute": 13.17,

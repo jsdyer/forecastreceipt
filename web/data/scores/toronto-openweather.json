@@ -468,17 +468,17 @@
   "sum_error": -1.43,
   "sum_absolute": 6.27,
   "largest_revision": {
-   "valid": "2027-01-01T21:00:00Z",
-   "change": 1.12,
+   "valid": "2027-01-02T18:00:00Z",
+   "change": -1.44,
    "before": {
-    "capture": "2027-01-01T14:25:07Z",
-    "forecast": 2.78,
-    "path": "receipts/2027-01/20270101T12-toronto-openweather.json"
+    "capture": "2027-01-02T06:02:40Z",
+    "forecast": 0.41,
+    "path": "receipts/2027-01/20270102T06-toronto-openweather.json"
    },
    "after": {
-    "capture": "2027-01-01T19:48:07Z",
-    "forecast": 3.9,
-    "path": "receipts/2027-01/20270101T18-toronto-openweather.json"
+    "capture": "2027-01-02T13:37:10Z",
+    "forecast": -1.03,
+    "path": "receipts/2027-01/20270102T12-toronto-openweather.json"
    }
   }
  },
@@ -509,22 +509,22 @@
   "month": "2027-01",
   "day": 1,
   "period": "Morning",
-  "eligible": 8,
+  "eligible": 12,
   "matched": 8,
   "sum_error": -3.33,
   "sum_absolute": 5.97,
   "largest_revision": {
-   "valid": "2027-01-01T15:00:00Z",
-   "change": -1.09,
+   "valid": "2027-01-02T15:00:00Z",
+   "change": -2.02,
    "before": {
-    "capture": "2027-01-01T06:46:38Z",
-    "forecast": 4.06,
-    "path": "receipts/2027-01/20270101T06-toronto-openweather.json"
+    "capture": "2027-01-02T06:02:40Z",
+    "forecast": -0.04,
+    "path": "receipts/2027-01/20270102T06-toronto-openweather.json"
    },
    "after": {
-    "capture": "2027-01-01T14:25:07Z",
-    "forecast": 2.97,
-    "path": "receipts/2027-01/20270101T12-toronto-openweather.json"
+    "capture": "2027-01-02T13:37:10Z",
+    "forecast": -2.06,
+    "path": "receipts/2027-01/20270102T12-toronto-openweather.json"
    }
   }
  },
@@ -532,22 +532,22 @@
   "month": "2027-01",
   "day": 1,
   "period": "Overnight",
-  "eligible": 12,
+  "eligible": 16,
   "matched": 8,
   "sum_error": -3.68,
   "sum_absolute": 3.68,
   "largest_revision": {
-   "valid": "2027-01-02T09:00:00Z",
-   "change": -2.02,
+   "valid": "2027-01-03T06:00:00Z",
+   "change": 2.3,
    "before": {
-    "capture": "2027-01-01T06:46:38Z",
-    "forecast": 0.77,
-    "path": "receipts/2027-01/20270101T06-toronto-openweather.json"
+    "capture": "2027-01-02T06:02:40Z",
+    "forecast": -5.3,
+    "path": "receipts/2027-01/20270102T06-toronto-openweather.json"
    },
    "after": {
-    "capture": "2027-01-01T14:25:07Z",
-    "forecast": -1.25,
-    "path": "receipts/2027-01/20270101T12-toronto-openweather.json"
+    "capture": "2027-01-02T13:37:10Z",
+    "forecast": -3,
+    "path": "receipts/2027-01/20270102T12-toronto-openweather.json"
    }
   }
  },
@@ -560,17 +560,17 @@
   "sum_error": -1.47,
   "sum_absolute": 6.83,
   "largest_revision": {
-   "valid": "2027-01-01T21:00:00Z",
-   "change": 1.83,
+   "valid": "2027-01-03T21:00:00Z",
+   "change": 2.98,
    "before": {
-    "capture": "2026-12-31T06:12:18Z",
-    "forecast": 1.4,
-    "path": "receipts/2026-12/20261231T06-toronto-openweather.json"
+    "capture": "2027-01-02T06:02:40Z",
+    "forecast": -3.11,
+    "path": "receipts/2027-01/20270102T06-toronto-openweather.json"
    },
    "after": {
-    "capture": "2026-12-31T14:21:08Z",
-    "forecast": 3.23,
-    "path": "receipts/2026-12/20261231T12-toronto-openweather.json"
+    "capture": "2027-01-02T13:37:10Z",
+    "forecast": -0.13,
+    "path": "receipts/2027-01/20270102T12-toronto-openweather.json"
    }
   }
  },
@@ -601,7 +601,7 @@
   "month": "2027-01",
   "day": 2,
   "period": "Morning",
-  "eligible": 8,
+  "eligible": 12,
   "matched": 8,
   "sum_error": -4.45,
   "sum_absolute": 4.45,
@@ -624,22 +624,22 @@
   "month": "2027-01",
   "day": 2,
   "period": "Overnight",
-  "eligible": 12,
+  "eligible": 16,
   "matched": 8,
   "sum_error": -9.53,
   "sum_absolute": 9.53,
   "largest_revision": {
-   "valid": "2027-01-02T09:00:00Z",
-   "change": 1.94,
+   "valid": "2027-01-04T06:00:00Z",
+   "change": 3.58,
    "before": {
-    "capture": "2026-12-31T20:24:38Z",
-    "forecast": -1.17,
-    "path": "receipts/2026-12/20261231T18-toronto-openweather.json"
+    "capture": "2027-01-02T06:02:40Z",
+    "forecast": -7.67,
+    "path": "receipts/2027-01/20270102T06-toronto-openweather.json"
    },
    "after": {
-    "capture": "2027-01-01T02:19:46Z",
-    "forecast": 0.77,
-    "path": "receipts/2027-01/20270101T00-toronto-openweather.json"
+    "capture": "2027-01-02T13:37:10Z",
+    "forecast": -4.09,
+    "path": "receipts/2027-01/20270102T12-toronto-openweather.json"
    }
   }
  },
@@ -693,7 +693,7 @@
   "month": "2027-01",
   "day": 3,
   "period": "Morning",
-  "eligible": 8,
+  "eligible": 12,
   "matched": 8,
   "sum_error": -14.11,
   "sum_absolute": 14.11,
@@ -716,7 +716,7 @@
   "month": "2027-01",
   "day": 3,
   "period": "Overnight",
-  "eligible": 12,
+  "eligible": 16,
   "matched": 8,
   "sum_error": -13.55,
   "sum_absolute": 13.55,
@@ -785,7 +785,7 @@
   "month": "2027-01",
   "day": 4,
   "period": "Morning",
-  "eligible": 8,
+  "eligible": 12,
   "matched": 8,
   "sum_error": -14.25,
   "sum_absolute": 14.25,
@@ -808,7 +808,7 @@
   "month": "2027-01",
   "day": 4,
   "period": "Overnight",
-  "eligible": 12,
+  "eligible": 16,
   "matched": 8,
   "sum_error": -16.29,
   "sum_absolute": 16.29,
@@ -877,7 +877,7 @@
   "month": "2027-01",
   "day": 5,
   "period": "Morning",
-  "eligible": 8,
+  "eligible": 12,
   "matched": 8,
   "sum_error": -22.89,
   "sum_absolute": 22.89,
@@ -900,7 +900,7 @@
   "month": "2027-01",
   "day": 5,
   "period": "Overnight",
-  "eligible": 12,
+  "eligible": 16,
   "matched": 8,
   "sum_error": -22.14,
   "sum_absolute": 22.14,

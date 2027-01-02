@@ -164,7 +164,7 @@
   "month": "2027-01",
   "day": 1,
   "period": "Overnight",
-  "eligible": 8,
+  "eligible": 16,
   "matched": 8,
   "sum_error": -8.27,
   "sum_absolute": 8.27,
